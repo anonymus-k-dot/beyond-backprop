@@ -48,7 +48,8 @@ Newest first.
 - **Decisions:** licence holder and this repo's git author name set to the full name
   "Shaik Mohammed Navab Alisha" (repo-local `git config user.name`); commits keep the email
   already in git config, which is visible publicly.
-- **Status:** committed and remote added; push waits for the user's go-ahead.
+- **Status:** committed (`d08627c`) and remote added. The user is pushing it themselves
+  (`git push -u origin main`). Mark this DONE once the repo shows the files on GitHub.
 
 ### P7 — Documentation for handover (2026-11-28) — DONE
 
