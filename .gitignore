@@ -1,0 +1,19 @@
+# MNIST is downloaded automatically by common.load_mnist()
+data/
+
+# working files, smoke tests and superseded runs
+scratch/
+results/tune_old_120s/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
