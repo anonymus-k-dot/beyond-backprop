@@ -1,0 +1,73 @@
+{
+  "parameters": 500000,
+  "neurons": 142992,
+  "device": "cuda",
+  "corpus_sha256": "56f234d77b7dd1f005fd365bb17769cfe346c3c84295b69bc069c8ccb83be03d",
+  "train_turns": 36629,
+  "validation_smoothing_grid": {
+    "0.25": 6.3471137304717296,
+    "1": 6.085957568562944,
+    "4": 5.954064763089376,
+    "16": 5.905538003934251,
+    "64": 5.893720586809224
+  },
+  "valid": {
+    "turns": 5712,
+    "targets": 84665,
+    "unknown_rate": 0.011740388590326582,
+    "bits_per_token": {
+      "unigram": 8.060198563146752,
+      "local_only": 5.891703622936152,
+      "true_prompt": 5.893720586809224,
+      "shifted_prompt": 5.896074824070984
+    }
+  },
+  "test": {
+    "turns": 5242,
+    "targets": 78835,
+    "unknown_rate": 0.011936322699308683,
+    "bits_per_token": {
+      "unigram": 8.091852015912046,
+      "local_only": 5.92079453147038,
+      "true_prompt": 5.92268136039922,
+      "shifted_prompt": 5.925808946813356
+    }
+  },
+  "probes": [
+    {
+      "prompt": "Hello, how are you?",
+      "reply": "That's great! You are a lot of the world!",
+      "exact_training_reply": false
+    },
+    {
+      "prompt": "I lost my job yesterday.",
+      "reply": "Oh yea, it happens to the best of luck to you!",
+      "exact_training_reply": false
+    },
+    {
+      "prompt": "I just adopted a puppy!",
+      "reply": "I am sorry, that sounds like it would be nice. Did you make it up to them.",
+      "exact_training_reply": false
+    },
+    {
+      "prompt": "I feel nervous about my exam.",
+      "reply": "That's amazing. I am sure she is the worst! What kind of them.",
+      "exact_training_reply": false
+    },
+    {
+      "prompt": "My friend forgot my birthday.",
+      "reply": "I hate it when people are you guys going through",
+      "exact_training_reply": false
+    },
+    {
+      "prompt": "What should I cook tonight?",
+      "reply": "Sounds like a lot of fun! Did you manage to get it?",
+      "exact_training_reply": false
+    }
+  ],
+  "generation_check": {
+    "n": 64,
+    "distinct": 63,
+    "exact_training_reply": 13
+  }
+}

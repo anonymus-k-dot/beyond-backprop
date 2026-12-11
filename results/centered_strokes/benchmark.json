@@ -1,0 +1,1228 @@
+{
+  "data_seed": 13029,
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "training_pairs": [
+    4,
+    8,
+    16,
+    32,
+    64,
+    128,
+    256
+  ],
+  "test_pairs": 1024,
+  "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "torch_version": "2.14.0+cu130",
+  "images_per_pair": 4,
+  "fixed_pixel_oracle_correct": 4096,
+  "runs": [
+    {
+      "seed": 0,
+      "training_pairs": 4,
+      "mode": "crossed",
+      "test": {
+        "correct": 2825,
+        "images": 4096,
+        "all_four_correct": 232,
+        "quartets": 1024
+      }
+    },
+    {
+      "seed": 0,
+      "training_pairs": 4,
+      "mode": "raw",
+      "test": {
+        "correct": 4083,
+        "images": 4096,
+        "all_four_correct": 1012,
+        "quartets": 1024
+      }
+    },
+    {
+      "seed": 0,
+      "training_pairs": 4,
+      "mode": "gap",
+      "test": {
+        "correct": 3939,
+        "images": 4096,
+        "all_four_correct": 872,
+        "quartets": 1024
+      }
+    },
+    {
+      "seed": 0,
+      "training_pairs": 8,
+      "mode": "crossed",
+      "test": {
+        "correct": 3799,
+        "images": 4096,
+        "all_four_correct": 746,
+        "quartets": 1024
+      }
+    },
+    {
+      "seed": 0,
+      "training_pairs": 8,
+      "mode": "raw",
+      "test": {
+        "correct": 4085,
+        "images": 4096,
+        "all_four_correct": 1013,
+        "quartets": 1024
+      }
+    },
+    {
+      "seed": 0,
+      "training_pairs": 8,
+      "mode": "gap",
+      "test": {
+        "correct": 4064,
+        "images": 4096,
+        "all_four_correct": 992,
+        "quartets": 1024
+      }
+    },
+    {
+      "seed": 0,
+      "training_pairs": 16,
+      "mode": "crossed",
+      "test": {
+        "correct": 4065,
+        "images": 4096,
+        "all_four_correct": 993,
+        "quartets": 1024
+      }
+    },
+    {
+      "seed": 0,
+      "training_pairs": 16,
+      "mode": "raw",
+      "test": {
+        "correct": 4091,
+        "images": 4096,
+        "all_four_correct": 1019,
+        "quartets": 1024
+      }
+    },
+    {
+      "seed": 0,
+      "training_pairs": 16,
+      "mode": "gap",
+      "test": {
+        "correct": 4085,
+        "images": 4096,
+        "all_four_correct": 1013,
+        "quartets": 1024
+      }
+    },
+    {
+      "seed": 0,
+      "training_pairs": 32,
+      "mode": "crossed",
+      "test": {
+        "correct": 4093,
+        "images": 4096,
+        "all_four_correct": 1021,
+        "quartets": 1024
+      }
+    },
+    {
+      "seed": 0,
+      "training_pairs": 32,
+      "mode": "raw",
+      "test": {
+        "correct": 4096,
+        "images": 4096,
+        "all_four_correct": 1024,
+        "quartets": 1024
+      }
+    },
+    {
+      "seed": 0,
+      "training_pairs": 32,
+      "mode": "gap",
+      "test": {
+        "correct": 4094,
+        "images": 4096,
+        "all_four_correct": 1022,
+        "quartets": 1024
+      }
+    },
+    {
+      "seed": 0,
+      "training_pairs": 64,
+      "mode": "crossed",
+      "test": {
+        "correct": 4092,
+        "images": 4096,
+        "all_four_correct": 1020,
+        "quartets": 1024
+      }
+    },
+    {
+      "seed": 0,
+      "training_pairs": 64,
+      "mode": "raw",
+      "test": {
+        "correct": 4096,
+        "images": 4096,
+        "all_four_correct": 1024,
+        "quartets": 1024
+      }
+    },
+    {
+      "seed": 0,
+      "training_pairs": 64,
+      "mode": "gap",
+      "test": {
+        "correct": 4093,
+        "images": 4096,
+        "all_four_correct": 1021,
+        "quartets": 1024
+      }
+    },
+    {
+      "seed": 0,
+      "training_pairs": 128,
+      "mode": "crossed",
+      "test": {
+        "correct": 4095,
+        "images": 4096,
+        "all_four_correct": 1023,
+        "quartets": 1024
+      }
+    },
+    {
+      "seed": 0,
+      "training_pairs": 128,
+      "mode": "raw",
+      "test": {
+        "correct": 4096,
+        "images": 4096,
+        "all_four_correct": 1024,
+        "quartets": 1024
+      }
+    },
+    {
+      "seed": 0,
+      "training_pairs": 128,
+      "mode": "gap",
+      "test": {
+        "correct": 4093,
+        "images": 4096,
+        "all_four_correct": 1021,
+        "quartets": 1024
+      }
+    },
+    {
+      "seed": 0,
+      "training_pairs": 256,
+      "mode": "crossed",
+      "test": {
+        "correct": 4095,
+        "images": 4096,
+        "all_four_correct": 1023,
+        "quartets": 1024
+      }
+    },
+    {
+      "seed": 0,
+      "training_pairs": 256,
+      "mode": "raw",
+      "test": {
+        "correct": 4096,
+        "images": 4096,
+        "all_four_correct": 1024,
+        "quartets": 1024
+      }
+    },
+    {
+      "seed": 0,
+      "training_pairs": 256,
+      "mode": "gap",
+      "test": {
+        "correct": 4094,
+        "images": 4096,
+        "all_four_correct": 1022,
+        "quartets": 1024
+      }
+    },
+    {
+      "seed": 1,
+      "training_pairs": 4,
+      "mode": "crossed",
+      "test": {
+        "correct": 3565,
+        "images": 4096,
+        "all_four_correct": 584,
+        "quartets": 1024
+      }
+    },
+    {
+      "seed": 1,
+      "training_pairs": 4,
+      "mode": "raw",
+      "test": {
+        "correct": 4020,
+        "images": 4096,
+        "all_four_correct": 950,
+        "quartets": 1024
+      }
+    },
+    {
+      "seed": 1,
+      "training_pairs": 4,
+      "mode": "gap",
+      "test": {
+        "correct": 4069,
+        "images": 4096,
+        "all_four_correct": 998,
+        "quartets": 1024
+      }
+    },
+    {
+      "seed": 1,
+      "training_pairs": 8,
+      "mode": "crossed",
+      "test": {
+        "correct": 3935,
+        "images": 4096,
+        "all_four_correct": 866,
+        "quartets": 1024
+      }
+    },
+    {
+      "seed": 1,
+      "training_pairs": 8,
+      "mode": "raw",
+      "test": {
+        "correct": 4090,
+        "images": 4096,
+        "all_four_correct": 1018,
+        "quartets": 1024
+      }
+    },
+    {
+      "seed": 1,
+      "training_pairs": 8,
+      "mode": "gap",
+      "test": {
+        "correct": 4071,
+        "images": 4096,
+        "all_four_correct": 999,
+        "quartets": 1024
+      }
+    },
+    {
+      "seed": 1,
+      "training_pairs": 16,
+      "mode": "crossed",
+      "test": {
+        "correct": 4080,
+        "images": 4096,
+        "all_four_correct": 1008,
+        "quartets": 1024
+      }
+    },
+    {
+      "seed": 1,
+      "training_pairs": 16,
+      "mode": "raw",
+      "test": {
+        "correct": 4096,
+        "images": 4096,
+        "all_four_correct": 1024,
+        "quartets": 1024
+      }
+    },
+    {
+      "seed": 1,
+      "training_pairs": 16,
+      "mode": "gap",
+      "test": {
+        "correct": 4089,
+        "images": 4096,
+        "all_four_correct": 1017,
+        "quartets": 1024
+      }
+    },
+    {
+      "seed": 1,
+      "training_pairs": 32,
+      "mode": "crossed",
+      "test": {
+        "correct": 4087,
+        "images": 4096,
+        "all_four_correct": 1015,
+        "quartets": 1024
+      }
+    },
+    {
+      "seed": 1,
+      "training_pairs": 32,
+      "mode": "raw",
+      "test": {
+        "correct": 4096,
+        "images": 4096,
+        "all_four_correct": 1024,
+        "quartets": 1024
+      }
+    },
+    {
+      "seed": 1,
+      "training_pairs": 32,
+      "mode": "gap",
+      "test": {
+        "correct": 4093,
+        "images": 4096,
+        "all_four_correct": 1021,
+        "quartets": 1024
+      }
+    },
+    {
+      "seed": 1,
+      "training_pairs": 64,
+      "mode": "crossed",
+      "test": {
+        "correct": 4090,
+        "images": 4096,
+        "all_four_correct": 1018,
+        "quartets": 1024
+      }
+    },
+    {
+      "seed": 1,
+      "training_pairs": 64,
+      "mode": "raw",
+      "test": {
+        "correct": 4096,
+        "images": 4096,
+        "all_four_correct": 1024,
+        "quartets": 1024
+      }
+    },
+    {
+      "seed": 1,
+      "training_pairs": 64,
+      "mode": "gap",
+      "test": {
+        "correct": 4086,
+        "images": 4096,
+        "all_four_correct": 1014,
+        "quartets": 1024
+      }
+    },
+    {
+      "seed": 1,
+      "training_pairs": 128,
+      "mode": "crossed",
+      "test": {
+        "correct": 4091,
+        "images": 4096,
+        "all_four_correct": 1019,
+        "quartets": 1024
+      }
+    },
+    {
+      "seed": 1,
+      "training_pairs": 128,
+      "mode": "raw",
+      "test": {
+        "correct": 4096,
+        "images": 4096,
+        "all_four_correct": 1024,
+        "quartets": 1024
+      }
+    },
+    {
+      "seed": 1,
+      "training_pairs": 128,
+      "mode": "gap",
+      "test": {
+        "correct": 4087,
+        "images": 4096,
+        "all_four_correct": 1015,
+        "quartets": 1024
+      }
+    },
+    {
+      "seed": 1,
+      "training_pairs": 256,
+      "mode": "crossed",
+      "test": {
+        "correct": 4092,
+        "images": 4096,
+        "all_four_correct": 1020,
+        "quartets": 1024
+      }
+    },
+    {
+      "seed": 1,
+      "training_pairs": 256,
+      "mode": "raw",
+      "test": {
+        "correct": 4096,
+        "images": 4096,
+        "all_four_correct": 1024,
+        "quartets": 1024
+      }
+    },
+    {
+      "seed": 1,
+      "training_pairs": 256,
+      "mode": "gap",
+      "test": {
+        "correct": 4095,
+        "images": 4096,
+        "all_four_correct": 1023,
+        "quartets": 1024
+      }
+    },
+    {
+      "seed": 2,
+      "training_pairs": 4,
+      "mode": "crossed",
+      "test": {
+        "correct": 3814,
+        "images": 4096,
+        "all_four_correct": 781,
+        "quartets": 1024
+      }
+    },
+    {
+      "seed": 2,
+      "training_pairs": 4,
+      "mode": "raw",
+      "test": {
+        "correct": 3998,
+        "images": 4096,
+        "all_four_correct": 938,
+        "quartets": 1024
+      }
+    },
+    {
+      "seed": 2,
+      "training_pairs": 4,
+      "mode": "gap",
+      "test": {
+        "correct": 4058,
+        "images": 4096,
+        "all_four_correct": 987,
+        "quartets": 1024
+      }
+    },
+    {
+      "seed": 2,
+      "training_pairs": 8,
+      "mode": "crossed",
+      "test": {
+        "correct": 4013,
+        "images": 4096,
+        "all_four_correct": 942,
+        "quartets": 1024
+      }
+    },
+    {
+      "seed": 2,
+      "training_pairs": 8,
+      "mode": "raw",
+      "test": {
+        "correct": 4088,
+        "images": 4096,
+        "all_four_correct": 1016,
+        "quartets": 1024
+      }
+    },
+    {
+      "seed": 2,
+      "training_pairs": 8,
+      "mode": "gap",
+      "test": {
+        "correct": 4087,
+        "images": 4096,
+        "all_four_correct": 1015,
+        "quartets": 1024
+      }
+    },
+    {
+      "seed": 2,
+      "training_pairs": 16,
+      "mode": "crossed",
+      "test": {
+        "correct": 4080,
+        "images": 4096,
+        "all_four_correct": 1008,
+        "quartets": 1024
+      }
+    },
+    {
+      "seed": 2,
+      "training_pairs": 16,
+      "mode": "raw",
+      "test": {
+        "correct": 4096,
+        "images": 4096,
+        "all_four_correct": 1024,
+        "quartets": 1024
+      }
+    },
+    {
+      "seed": 2,
+      "training_pairs": 16,
+      "mode": "gap",
+      "test": {
+        "correct": 4086,
+        "images": 4096,
+        "all_four_correct": 1014,
+        "quartets": 1024
+      }
+    },
+    {
+      "seed": 2,
+      "training_pairs": 32,
+      "mode": "crossed",
+      "test": {
+        "correct": 4092,
+        "images": 4096,
+        "all_four_correct": 1020,
+        "quartets": 1024
+      }
+    },
+    {
+      "seed": 2,
+      "training_pairs": 32,
+      "mode": "raw",
+      "test": {
+        "correct": 4096,
+        "images": 4096,
+        "all_four_correct": 1024,
+        "quartets": 1024
+      }
+    },
+    {
+      "seed": 2,
+      "training_pairs": 32,
+      "mode": "gap",
+      "test": {
+        "correct": 4095,
+        "images": 4096,
+        "all_four_correct": 1023,
+        "quartets": 1024
+      }
+    },
+    {
+      "seed": 2,
+      "training_pairs": 64,
+      "mode": "crossed",
+      "test": {
+        "correct": 4094,
+        "images": 4096,
+        "all_four_correct": 1022,
+        "quartets": 1024
+      }
+    },
+    {
+      "seed": 2,
+      "training_pairs": 64,
+      "mode": "raw",
+      "test": {
+        "correct": 4096,
+        "images": 4096,
+        "all_four_correct": 1024,
+        "quartets": 1024
+      }
+    },
+    {
+      "seed": 2,
+      "training_pairs": 64,
+      "mode": "gap",
+      "test": {
+        "correct": 4096,
+        "images": 4096,
+        "all_four_correct": 1024,
+        "quartets": 1024
+      }
+    },
+    {
+      "seed": 2,
+      "training_pairs": 128,
+      "mode": "crossed",
+      "test": {
+        "correct": 4093,
+        "images": 4096,
+        "all_four_correct": 1021,
+        "quartets": 1024
+      }
+    },
+    {
+      "seed": 2,
+      "training_pairs": 128,
+      "mode": "raw",
+      "test": {
+        "correct": 4096,
+        "images": 4096,
+        "all_four_correct": 1024,
+        "quartets": 1024
+      }
+    },
+    {
+      "seed": 2,
+      "training_pairs": 128,
+      "mode": "gap",
+      "test": {
+        "correct": 4095,
+        "images": 4096,
+        "all_four_correct": 1023,
+        "quartets": 1024
+      }
+    },
+    {
+      "seed": 2,
+      "training_pairs": 256,
+      "mode": "crossed",
+      "test": {
+        "correct": 4089,
+        "images": 4096,
+        "all_four_correct": 1017,
+        "quartets": 1024
+      }
+    },
+    {
+      "seed": 2,
+      "training_pairs": 256,
+      "mode": "raw",
+      "test": {
+        "correct": 4096,
+        "images": 4096,
+        "all_four_correct": 1024,
+        "quartets": 1024
+      }
+    },
+    {
+      "seed": 2,
+      "training_pairs": 256,
+      "mode": "gap",
+      "test": {
+        "correct": 4092,
+        "images": 4096,
+        "all_four_correct": 1020,
+        "quartets": 1024
+      }
+    },
+    {
+      "seed": 3,
+      "training_pairs": 4,
+      "mode": "crossed",
+      "test": {
+        "correct": 3837,
+        "images": 4096,
+        "all_four_correct": 804,
+        "quartets": 1024
+      }
+    },
+    {
+      "seed": 3,
+      "training_pairs": 4,
+      "mode": "raw",
+      "test": {
+        "correct": 4075,
+        "images": 4096,
+        "all_four_correct": 1006,
+        "quartets": 1024
+      }
+    },
+    {
+      "seed": 3,
+      "training_pairs": 4,
+      "mode": "gap",
+      "test": {
+        "correct": 4060,
+        "images": 4096,
+        "all_four_correct": 988,
+        "quartets": 1024
+      }
+    },
+    {
+      "seed": 3,
+      "training_pairs": 8,
+      "mode": "crossed",
+      "test": {
+        "correct": 3994,
+        "images": 4096,
+        "all_four_correct": 923,
+        "quartets": 1024
+      }
+    },
+    {
+      "seed": 3,
+      "training_pairs": 8,
+      "mode": "raw",
+      "test": {
+        "correct": 4091,
+        "images": 4096,
+        "all_four_correct": 1019,
+        "quartets": 1024
+      }
+    },
+    {
+      "seed": 3,
+      "training_pairs": 8,
+      "mode": "gap",
+      "test": {
+        "correct": 4076,
+        "images": 4096,
+        "all_four_correct": 1004,
+        "quartets": 1024
+      }
+    },
+    {
+      "seed": 3,
+      "training_pairs": 16,
+      "mode": "crossed",
+      "test": {
+        "correct": 4058,
+        "images": 4096,
+        "all_four_correct": 986,
+        "quartets": 1024
+      }
+    },
+    {
+      "seed": 3,
+      "training_pairs": 16,
+      "mode": "raw",
+      "test": {
+        "correct": 4096,
+        "images": 4096,
+        "all_four_correct": 1024,
+        "quartets": 1024
+      }
+    },
+    {
+      "seed": 3,
+      "training_pairs": 16,
+      "mode": "gap",
+      "test": {
+        "correct": 4080,
+        "images": 4096,
+        "all_four_correct": 1008,
+        "quartets": 1024
+      }
+    },
+    {
+      "seed": 3,
+      "training_pairs": 32,
+      "mode": "crossed",
+      "test": {
+        "correct": 4087,
+        "images": 4096,
+        "all_four_correct": 1015,
+        "quartets": 1024
+      }
+    },
+    {
+      "seed": 3,
+      "training_pairs": 32,
+      "mode": "raw",
+      "test": {
+        "correct": 4096,
+        "images": 4096,
+        "all_four_correct": 1024,
+        "quartets": 1024
+      }
+    },
+    {
+      "seed": 3,
+      "training_pairs": 32,
+      "mode": "gap",
+      "test": {
+        "correct": 4093,
+        "images": 4096,
+        "all_four_correct": 1021,
+        "quartets": 1024
+      }
+    },
+    {
+      "seed": 3,
+      "training_pairs": 64,
+      "mode": "crossed",
+      "test": {
+        "correct": 4094,
+        "images": 4096,
+        "all_four_correct": 1022,
+        "quartets": 1024
+      }
+    },
+    {
+      "seed": 3,
+      "training_pairs": 64,
+      "mode": "raw",
+      "test": {
+        "correct": 4096,
+        "images": 4096,
+        "all_four_correct": 1024,
+        "quartets": 1024
+      }
+    },
+    {
+      "seed": 3,
+      "training_pairs": 64,
+      "mode": "gap",
+      "test": {
+        "correct": 4094,
+        "images": 4096,
+        "all_four_correct": 1022,
+        "quartets": 1024
+      }
+    },
+    {
+      "seed": 3,
+      "training_pairs": 128,
+      "mode": "crossed",
+      "test": {
+        "correct": 4091,
+        "images": 4096,
+        "all_four_correct": 1019,
+        "quartets": 1024
+      }
+    },
+    {
+      "seed": 3,
+      "training_pairs": 128,
+      "mode": "raw",
+      "test": {
+        "correct": 4096,
+        "images": 4096,
+        "all_four_correct": 1024,
+        "quartets": 1024
+      }
+    },
+    {
+      "seed": 3,
+      "training_pairs": 128,
+      "mode": "gap",
+      "test": {
+        "correct": 4092,
+        "images": 4096,
+        "all_four_correct": 1020,
+        "quartets": 1024
+      }
+    },
+    {
+      "seed": 3,
+      "training_pairs": 256,
+      "mode": "crossed",
+      "test": {
+        "correct": 4093,
+        "images": 4096,
+        "all_four_correct": 1021,
+        "quartets": 1024
+      }
+    },
+    {
+      "seed": 3,
+      "training_pairs": 256,
+      "mode": "raw",
+      "test": {
+        "correct": 4096,
+        "images": 4096,
+        "all_four_correct": 1024,
+        "quartets": 1024
+      }
+    },
+    {
+      "seed": 3,
+      "training_pairs": 256,
+      "mode": "gap",
+      "test": {
+        "correct": 4092,
+        "images": 4096,
+        "all_four_correct": 1020,
+        "quartets": 1024
+      }
+    },
+    {
+      "seed": 4,
+      "training_pairs": 4,
+      "mode": "crossed",
+      "test": {
+        "correct": 3568,
+        "images": 4096,
+        "all_four_correct": 586,
+        "quartets": 1024
+      }
+    },
+    {
+      "seed": 4,
+      "training_pairs": 4,
+      "mode": "raw",
+      "test": {
+        "correct": 4011,
+        "images": 4096,
+        "all_four_correct": 955,
+        "quartets": 1024
+      }
+    },
+    {
+      "seed": 4,
+      "training_pairs": 4,
+      "mode": "gap",
+      "test": {
+        "correct": 4030,
+        "images": 4096,
+        "all_four_correct": 960,
+        "quartets": 1024
+      }
+    },
+    {
+      "seed": 4,
+      "training_pairs": 8,
+      "mode": "crossed",
+      "test": {
+        "correct": 3998,
+        "images": 4096,
+        "all_four_correct": 929,
+        "quartets": 1024
+      }
+    },
+    {
+      "seed": 4,
+      "training_pairs": 8,
+      "mode": "raw",
+      "test": {
+        "correct": 4096,
+        "images": 4096,
+        "all_four_correct": 1024,
+        "quartets": 1024
+      }
+    },
+    {
+      "seed": 4,
+      "training_pairs": 8,
+      "mode": "gap",
+      "test": {
+        "correct": 4080,
+        "images": 4096,
+        "all_four_correct": 1008,
+        "quartets": 1024
+      }
+    },
+    {
+      "seed": 4,
+      "training_pairs": 16,
+      "mode": "crossed",
+      "test": {
+        "correct": 4080,
+        "images": 4096,
+        "all_four_correct": 1008,
+        "quartets": 1024
+      }
+    },
+    {
+      "seed": 4,
+      "training_pairs": 16,
+      "mode": "raw",
+      "test": {
+        "correct": 4096,
+        "images": 4096,
+        "all_four_correct": 1024,
+        "quartets": 1024
+      }
+    },
+    {
+      "seed": 4,
+      "training_pairs": 16,
+      "mode": "gap",
+      "test": {
+        "correct": 4089,
+        "images": 4096,
+        "all_four_correct": 1017,
+        "quartets": 1024
+      }
+    },
+    {
+      "seed": 4,
+      "training_pairs": 32,
+      "mode": "crossed",
+      "test": {
+        "correct": 4082,
+        "images": 4096,
+        "all_four_correct": 1010,
+        "quartets": 1024
+      }
+    },
+    {
+      "seed": 4,
+      "training_pairs": 32,
+      "mode": "raw",
+      "test": {
+        "correct": 4096,
+        "images": 4096,
+        "all_four_correct": 1024,
+        "quartets": 1024
+      }
+    },
+    {
+      "seed": 4,
+      "training_pairs": 32,
+      "mode": "gap",
+      "test": {
+        "correct": 4093,
+        "images": 4096,
+        "all_four_correct": 1021,
+        "quartets": 1024
+      }
+    },
+    {
+      "seed": 4,
+      "training_pairs": 64,
+      "mode": "crossed",
+      "test": {
+        "correct": 4093,
+        "images": 4096,
+        "all_four_correct": 1021,
+        "quartets": 1024
+      }
+    },
+    {
+      "seed": 4,
+      "training_pairs": 64,
+      "mode": "raw",
+      "test": {
+        "correct": 4096,
+        "images": 4096,
+        "all_four_correct": 1024,
+        "quartets": 1024
+      }
+    },
+    {
+      "seed": 4,
+      "training_pairs": 64,
+      "mode": "gap",
+      "test": {
+        "correct": 4093,
+        "images": 4096,
+        "all_four_correct": 1021,
+        "quartets": 1024
+      }
+    },
+    {
+      "seed": 4,
+      "training_pairs": 128,
+      "mode": "crossed",
+      "test": {
+        "correct": 4091,
+        "images": 4096,
+        "all_four_correct": 1019,
+        "quartets": 1024
+      }
+    },
+    {
+      "seed": 4,
+      "training_pairs": 128,
+      "mode": "raw",
+      "test": {
+        "correct": 4096,
+        "images": 4096,
+        "all_four_correct": 1024,
+        "quartets": 1024
+      }
+    },
+    {
+      "seed": 4,
+      "training_pairs": 128,
+      "mode": "gap",
+      "test": {
+        "correct": 4091,
+        "images": 4096,
+        "all_four_correct": 1019,
+        "quartets": 1024
+      }
+    },
+    {
+      "seed": 4,
+      "training_pairs": 256,
+      "mode": "crossed",
+      "test": {
+        "correct": 4095,
+        "images": 4096,
+        "all_four_correct": 1023,
+        "quartets": 1024
+      }
+    },
+    {
+      "seed": 4,
+      "training_pairs": 256,
+      "mode": "raw",
+      "test": {
+        "correct": 4096,
+        "images": 4096,
+        "all_four_correct": 1024,
+        "quartets": 1024
+      }
+    },
+    {
+      "seed": 4,
+      "training_pairs": 256,
+      "mode": "gap",
+      "test": {
+        "correct": 4094,
+        "images": 4096,
+        "all_four_correct": 1022,
+        "quartets": 1024
+      }
+    }
+  ],
+  "mean_accuracy_pct": {
+    "4": {
+      "crossed": 85.9814453125,
+      "raw": 98.5693359375,
+      "gap": 98.41796875
+    },
+    "8": {
+      "crossed": 96.3818359375,
+      "raw": 99.853515625,
+      "gap": 99.501953125
+    },
+    "16": {
+      "crossed": 99.4287109375,
+      "raw": 99.9755859375,
+      "gap": 99.7509765625
+    },
+    "32": {
+      "crossed": 99.8095703125,
+      "raw": 100.0,
+      "gap": 99.94140625
+    },
+    "64": {
+      "crossed": 99.9169921875,
+      "raw": 100.0,
+      "gap": 99.912109375
+    },
+    "128": {
+      "crossed": 99.9072265625,
+      "raw": 100.0,
+      "gap": 99.892578125
+    },
+    "256": {
+      "crossed": 99.921875,
+      "raw": 100.0,
+      "gap": 99.9365234375
+    }
+  },
+  "mean_across_budgets_pct": {
+    "crossed": 97.33537946428571,
+    "raw": 99.77120535714286,
+    "gap": 99.62193080357143
+  },
+  "first_90pct_pairs": {
+    "crossed": 8,
+    "raw": 4,
+    "gap": 4
+  }
+}

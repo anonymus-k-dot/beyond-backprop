@@ -1,0 +1,36 @@
+{
+  "queries": 154136,
+  "neurons": 231235,
+  "seed": 2601,
+  "injected": 2312,
+  "changed_coefficients_per_pass": [
+    1873,
+    439
+  ],
+  "stages": {
+    "original": {
+      "wrong_queries": 0,
+      "wrong_neurons": 0,
+      "wrong_activations": 0,
+      "mean_lookup_loss": 0.0
+    },
+    "faulted": {
+      "wrong_queries": 3387,
+      "wrong_neurons": 2312,
+      "wrong_activations": 3443,
+      "mean_lookup_loss": 0.021974100794103908
+    },
+    "partial_repair": {
+      "wrong_queries": 531,
+      "wrong_neurons": 439,
+      "wrong_activations": 533,
+      "mean_lookup_loss": 0.0034450096019100016
+    },
+    "final_repair": {
+      "wrong_queries": 0,
+      "wrong_neurons": 0,
+      "wrong_activations": 0,
+      "mean_lookup_loss": 0.0
+    }
+  }
+}

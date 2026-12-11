@@ -1,0 +1,3204 @@
+{
+  "first_birth": [
+    {
+      "dataset": "fashion",
+      "seed": 0,
+      "per_class": 8,
+      "relative_weight_change_on_shuffle": 0.8337484583285063,
+      "noise": {
+        "target_mse": 0.5971663985939065,
+        "best_ridge_gain": 0.02042793940156351
+      },
+      "synth": {
+        "target_mse": 0.3614369627827757,
+        "best_ridge_gain": 0.024818648553435248
+      },
+      "shuffle": {
+        "target_mse": 0.5128303370086429,
+        "best_ridge_gain": 0.013703967653826638
+      }
+    },
+    {
+      "dataset": "fashion",
+      "seed": 0,
+      "per_class": 64,
+      "relative_weight_change_on_shuffle": 0.445892610827663,
+      "noise": {
+        "target_mse": 0.6166264412298567,
+        "best_ridge_gain": 0.006605758142148976
+      },
+      "synth": {
+        "target_mse": 0.4756054640501039,
+        "best_ridge_gain": 0.008128254981354478
+      },
+      "shuffle": {
+        "target_mse": 0.5196322784426558,
+        "best_ridge_gain": 0.00636052530561805
+      }
+    },
+    {
+      "dataset": "fashion",
+      "seed": 1,
+      "per_class": 8,
+      "relative_weight_change_on_shuffle": 0.9139614853928463,
+      "noise": {
+        "target_mse": 0.6209385296521589,
+        "best_ridge_gain": 0.015134756525942757
+      },
+      "synth": {
+        "target_mse": 0.3257225711150159,
+        "best_ridge_gain": 0.021790034570267416
+      },
+      "shuffle": {
+        "target_mse": 0.5097149466966825,
+        "best_ridge_gain": 0.010627478460153278
+      }
+    },
+    {
+      "dataset": "fashion",
+      "seed": 1,
+      "per_class": 64,
+      "relative_weight_change_on_shuffle": 0.5012088858636173,
+      "noise": {
+        "target_mse": 0.617985933155066,
+        "best_ridge_gain": 0.006464890227041206
+      },
+      "synth": {
+        "target_mse": 0.446641624323209,
+        "best_ridge_gain": 0.00770512688955027
+      },
+      "shuffle": {
+        "target_mse": 0.4873432966351275,
+        "best_ridge_gain": 0.0034697285653156273
+      }
+    },
+    {
+      "dataset": "fashion",
+      "seed": 2,
+      "per_class": 8,
+      "relative_weight_change_on_shuffle": 0.9008555712365779,
+      "noise": {
+        "target_mse": 0.6716423414290138,
+        "best_ridge_gain": 0.010210397857795674
+      },
+      "synth": {
+        "target_mse": 0.3675530590612922,
+        "best_ridge_gain": 0.023148313807072055
+      },
+      "shuffle": {
+        "target_mse": 0.4960490397431118,
+        "best_ridge_gain": 0.011979805378580243
+      }
+    },
+    {
+      "dataset": "fashion",
+      "seed": 2,
+      "per_class": 64,
+      "relative_weight_change_on_shuffle": 0.5169419721016631,
+      "noise": {
+        "target_mse": 0.6377734687940478,
+        "best_ridge_gain": 0.008207075379575574
+      },
+      "synth": {
+        "target_mse": 0.4695941595554065,
+        "best_ridge_gain": 0.007580705500326124
+      },
+      "shuffle": {
+        "target_mse": 0.5097486258471395,
+        "best_ridge_gain": 0.005992623717615353
+      }
+    },
+    {
+      "dataset": "mnist",
+      "seed": 0,
+      "per_class": 8,
+      "relative_weight_change_on_shuffle": 0.9400895816444389,
+      "noise": {
+        "target_mse": 0.5593051853916791,
+        "best_ridge_gain": 0.012864976288772218
+      },
+      "synth": {
+        "target_mse": 0.3191054496986077,
+        "best_ridge_gain": 0.02771601919050241
+      },
+      "shuffle": {
+        "target_mse": 0.524323008359633,
+        "best_ridge_gain": 0.014857529346777108
+      }
+    },
+    {
+      "dataset": "mnist",
+      "seed": 0,
+      "per_class": 64,
+      "relative_weight_change_on_shuffle": 0.38019747873570064,
+      "noise": {
+        "target_mse": 0.5562302153242028,
+        "best_ridge_gain": 0.006037773324787868
+      },
+      "synth": {
+        "target_mse": 0.4592901679892225,
+        "best_ridge_gain": 0.008051533238338486
+      },
+      "shuffle": {
+        "target_mse": 0.49393214157053933,
+        "best_ridge_gain": 0.004745336468346093
+      }
+    },
+    {
+      "dataset": "mnist",
+      "seed": 1,
+      "per_class": 8,
+      "relative_weight_change_on_shuffle": 0.7049562019882126,
+      "noise": {
+        "target_mse": 0.6154877185745372,
+        "best_ridge_gain": 0.01533368741936619
+      },
+      "synth": {
+        "target_mse": 0.3427174555933179,
+        "best_ridge_gain": 0.02241442290461748
+      },
+      "shuffle": {
+        "target_mse": 0.5308284141616205,
+        "best_ridge_gain": 0.01558497668064153
+      }
+    },
+    {
+      "dataset": "mnist",
+      "seed": 1,
+      "per_class": 64,
+      "relative_weight_change_on_shuffle": 0.4065925259759186,
+      "noise": {
+        "target_mse": 0.568852970288909,
+        "best_ridge_gain": 0.006845990003219164
+      },
+      "synth": {
+        "target_mse": 0.476135939342198,
+        "best_ridge_gain": 0.006827531995118668
+      },
+      "shuffle": {
+        "target_mse": 0.5130987399187349,
+        "best_ridge_gain": 0.006008047535227125
+      }
+    },
+    {
+      "dataset": "mnist",
+      "seed": 2,
+      "per_class": 8,
+      "relative_weight_change_on_shuffle": 0.7994905782136881,
+      "noise": {
+        "target_mse": 0.6617792822657278,
+        "best_ridge_gain": 0.015071193153783212
+      },
+      "synth": {
+        "target_mse": 0.37080499316690857,
+        "best_ridge_gain": 0.021323320140763193
+      },
+      "shuffle": {
+        "target_mse": 0.5882736762687287,
+        "best_ridge_gain": 0.01654852531726882
+      }
+    },
+    {
+      "dataset": "mnist",
+      "seed": 2,
+      "per_class": 64,
+      "relative_weight_change_on_shuffle": 0.42220168850413764,
+      "noise": {
+        "target_mse": 0.5999052117054771,
+        "best_ridge_gain": 0.0045274460231880705
+      },
+      "synth": {
+        "target_mse": 0.4963673428561838,
+        "best_ridge_gain": 0.004357266148593111
+      },
+      "shuffle": {
+        "target_mse": 0.5408619848238041,
+        "best_ridge_gain": 0.003141778232608314
+      }
+    }
+  ],
+  "fixed_width": [
+    {
+      "dataset": "fashion",
+      "mode": "fixed_width",
+      "seed": 0,
+      "per_class": 8,
+      "fit_seconds": 0.25639270000101533,
+      "fit_peak_mib": 32.7236328125,
+      "train_index_sha256": "531e672333bb5899251b02f1050d3b971272e50408574ad3512066bac978e002",
+      "trace": [
+        {
+          "proposals": 12,
+          "gain": 0.010113518828802607,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.3944880883800374
+        },
+        {
+          "proposals": 12,
+          "gain": 0.015175916265639043,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.37981217211439844
+        },
+        {
+          "proposals": 12,
+          "gain": 0.013150624741374977,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.36716154737302326
+        },
+        {
+          "proposals": 12,
+          "gain": 0.013355657932282917,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.3543058894407403
+        },
+        {
+          "proposals": 12,
+          "gain": 0.013466720097974444,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.34133916934276565
+        },
+        {
+          "proposals": 12,
+          "gain": 0.010064759513479654,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.3317744098292861
+        },
+        {
+          "proposals": 12,
+          "gain": 0.007765040225242485,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.3245093696040437
+        },
+        {
+          "proposals": 12,
+          "gain": 0.014918542393660549,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.310090827210383
+        },
+        {
+          "proposals": 12,
+          "gain": 0.010552872968925755,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.3000379542414575
+        },
+        {
+          "proposals": 12,
+          "gain": 0.009236192243825485,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.29130176199763164
+        },
+        {
+          "proposals": 12,
+          "gain": 0.009222824172360113,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.28257893782527155
+        },
+        {
+          "proposals": 12,
+          "gain": 0.01300974591818798,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.27006919190708406
+        },
+        {
+          "proposals": 12,
+          "gain": 0.007331422088222838,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.263237769818861
+        },
+        {
+          "proposals": 12,
+          "gain": 0.007760704644384484,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.2559770651744776
+        },
+        {
+          "proposals": 12,
+          "gain": 0.007463029498462396,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.2490140356760156
+        },
+        {
+          "proposals": 12,
+          "gain": 0.010065110611146738,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.23944892506487
+        },
+        {
+          "proposals": 12,
+          "gain": 0.005656516815171701,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.23429240824969852
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0074723904741345135,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.2273200177755631
+        },
+        {
+          "proposals": 12,
+          "gain": 0.006323612259708422,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.22149640551585492
+        },
+        {
+          "proposals": 12,
+          "gain": 0.004801808005070265,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.21719459751078518
+        },
+        {
+          "proposals": 12,
+          "gain": 0.006354400591910468,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.21134019691887462
+        },
+        {
+          "proposals": 12,
+          "gain": 0.004435968288664394,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.20740422863021116
+        },
+        {
+          "proposals": 12,
+          "gain": 0.006725207767429969,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.20117902086278083
+        },
+        {
+          "proposals": 12,
+          "gain": 0.006253849455963222,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.19542517140681495
+        },
+        {
+          "proposals": 12,
+          "gain": 0.004655945341796188,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.19126922606501884
+        },
+        {
+          "proposals": 12,
+          "gain": 0.005619255687765271,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.18614997037725423
+        },
+        {
+          "proposals": 12,
+          "gain": 0.004789329269445409,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.18186064110780947
+        },
+        {
+          "proposals": 12,
+          "gain": 0.004383215228107382,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.1779774258797029
+        },
+        {
+          "proposals": 12,
+          "gain": 0.004450347725629985,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.17402707815407392
+        },
+        {
+          "proposals": 12,
+          "gain": 0.00329906112173565,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.17122801703233664
+        },
+        {
+          "proposals": 12,
+          "gain": 0.00913661154156185,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.16259140549077283
+        },
+        {
+          "proposals": 12,
+          "gain": 0.004397358121276351,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.158694047369496
+        }
+      ],
+      "live": 32,
+      "depth": 11,
+      "parent_edges": 118,
+      "train_correct": 80,
+      "test_correct": 5798,
+      "test_total": 10000,
+      "prediction_sha256": "30381ce3ea16c1619910be7229ab01318f1c2037f6f30300ee57952eb7f1e2b9"
+    },
+    {
+      "dataset": "fashion",
+      "mode": "fixed_width",
+      "seed": 0,
+      "per_class": 64,
+      "fit_seconds": 0.10437760000058915,
+      "fit_peak_mib": 35.814453125,
+      "train_index_sha256": "f26794ee1766cdc2de64b9e34631ba7ade88e8b67690f3dda1ee33f6cdc42ac5",
+      "trace": [
+        {
+          "proposals": 12,
+          "gain": 0.004507770129459869,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.49285741535459765
+        },
+        {
+          "proposals": 12,
+          "gain": 0.002276980310253212,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.49108043504434445
+        },
+        {
+          "proposals": 12,
+          "gain": 0.007198824209968543,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.484381610834376
+        },
+        {
+          "proposals": 12,
+          "gain": 0.004959052833016778,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.4799225580013593
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0031349146785493672,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.47728764332280976
+        },
+        {
+          "proposals": 12,
+          "gain": 0.003579368548389575,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.4742082747744202
+        },
+        {
+          "proposals": 12,
+          "gain": 0.005459048857014845,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.4692492259174054
+        },
+        {
+          "proposals": 12,
+          "gain": 0.003438918145179647,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.46631030777222576
+        },
+        {
+          "proposals": 12,
+          "gain": 0.003975385562640166,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.4628349222095855
+        },
+        {
+          "proposals": 12,
+          "gain": 0.003255129230368457,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.4600797929792171
+        },
+        {
+          "proposals": 12,
+          "gain": 0.004888569477792992,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.45569122350142405
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0024428901860240994,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.4537483333154
+        },
+        {
+          "proposals": 12,
+          "gain": 0.002265802602036018,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.45198253071336386
+        },
+        {
+          "proposals": 12,
+          "gain": 0.002699769331733236,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.4497827613816305
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0040068067544663626,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.44627595462716374
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0034420792511017356,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.44333387537606184
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0021275534760063124,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.44170632190005554
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0029145134871486887,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.4392918084129067
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0027551244923481075,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.4370366839205584
+        },
+        {
+          "proposals": 12,
+          "gain": 0.004332131186961457,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.43320455273359704
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0035551730314328615,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.43014937970216427
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0027333701641434134,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.4279160095380205
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0031159065198754442,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.42530010301814525
+        },
+        {
+          "proposals": 12,
+          "gain": 0.002548954972608802,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.42325114804553654
+        },
+        {
+          "proposals": 12,
+          "gain": 0.002874933797639546,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.4208762142478969
+        },
+        {
+          "proposals": 12,
+          "gain": 0.002426152318133952,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.4189500619297628
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0020273869904899816,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.4174226749392729
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0033718042201984428,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.4145508707190745
+        },
+        {
+          "proposals": 12,
+          "gain": 0.002230425285460343,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.4128204454336141
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0019966912494699257,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.4113237541841442
+        },
+        {
+          "proposals": 12,
+          "gain": 0.002233174856163373,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.40959057932798054
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0036124345455297233,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.40647814478245103
+        }
+      ],
+      "live": 32,
+      "depth": 13,
+      "parent_edges": 118,
+      "train_correct": 525,
+      "test_correct": 7248,
+      "test_total": 10000,
+      "prediction_sha256": "f15d907c3548d73f16aee04537c9b5beab39c6ce5f9e7abee89e171288472c4c"
+    },
+    {
+      "dataset": "fashion",
+      "mode": "fixed_width",
+      "seed": 1,
+      "per_class": 8,
+      "fit_seconds": 0.09504349999770056,
+      "fit_peak_mib": 32.7236328125,
+      "train_index_sha256": "73c611c0617f4506b8888d8250b8d0c8858d4ff96437655466d6b83a47306a1c",
+      "trace": [
+        {
+          "proposals": 12,
+          "gain": 0.00981139867388439,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.34794417855787413
+        },
+        {
+          "proposals": 12,
+          "gain": 0.010947631042550863,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.3374965475153233
+        },
+        {
+          "proposals": 12,
+          "gain": 0.01543214167365353,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.3225644058416698
+        },
+        {
+          "proposals": 12,
+          "gain": 0.01109141896513083,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.311972986876539
+        },
+        {
+          "proposals": 12,
+          "gain": 0.011066983181217602,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.3014060036953215
+        },
+        {
+          "proposals": 12,
+          "gain": 0.009047792384504162,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.29285821131081724
+        },
+        {
+          "proposals": 12,
+          "gain": 0.00690209213531155,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.2864561191755058
+        },
+        {
+          "proposals": 12,
+          "gain": 0.010425230033775032,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.2765308891417309
+        },
+        {
+          "proposals": 12,
+          "gain": 0.010140681864854227,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.2668902072768769
+        },
+        {
+          "proposals": 12,
+          "gain": 0.010021260416971912,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.2573689468599053
+        },
+        {
+          "proposals": 12,
+          "gain": 0.008222442657198976,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.24964650420270632
+        },
+        {
+          "proposals": 12,
+          "gain": 0.00829110859645176,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.24185539560625435
+        },
+        {
+          "proposals": 12,
+          "gain": 0.008201579575044953,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.23415381603120955
+        },
+        {
+          "proposals": 12,
+          "gain": 0.007117674474840967,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.22753614155636823
+        },
+        {
+          "proposals": 12,
+          "gain": 0.004532713517992175,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.22350342803837595
+        },
+        {
+          "proposals": 12,
+          "gain": 0.006735012484854865,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.21726841555352155
+        },
+        {
+          "proposals": 12,
+          "gain": 0.008949269518243938,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.20881914603527768
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0044441624230527835,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.20487498361222448
+        },
+        {
+          "proposals": 12,
+          "gain": 0.004332187067146945,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.20104279654507745
+        },
+        {
+          "proposals": 12,
+          "gain": 0.007028576359600833,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.19451422018547757
+        },
+        {
+          "proposals": 12,
+          "gain": 0.004785721380953264,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.19022849880452414
+        },
+        {
+          "proposals": 12,
+          "gain": 0.003671436631803613,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.18705706217272
+        },
+        {
+          "proposals": 12,
+          "gain": 0.00518798860423029,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.18236907356849014
+        },
+        {
+          "proposals": 12,
+          "gain": 0.00432503914224259,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.17854403442624728
+        },
+        {
+          "proposals": 12,
+          "gain": 0.004643794849873807,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.17440023957637524
+        },
+        {
+          "proposals": 12,
+          "gain": 0.004225132512616974,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.17067510706375877
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0043335690994383055,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.16684153796432005
+        },
+        {
+          "proposals": 12,
+          "gain": 0.005263125289729127,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.16207841267459136
+        },
+        {
+          "proposals": 12,
+          "gain": 0.006328998153726535,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.1562494145208655
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0046845231580506345,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.15206489136281387
+        },
+        {
+          "proposals": 12,
+          "gain": 0.003620428698974239,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.14894446266383848
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0039288910750096585,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.14551557158882955
+        }
+      ],
+      "live": 32,
+      "depth": 12,
+      "parent_edges": 118,
+      "train_correct": 80,
+      "test_correct": 5744,
+      "test_total": 10000,
+      "prediction_sha256": "0a69629e92c9af390985ab5ed65668fcdd715bff80ed2cf521ab9a41f309378c"
+    },
+    {
+      "dataset": "fashion",
+      "mode": "fixed_width",
+      "seed": 1,
+      "per_class": 64,
+      "fit_seconds": 0.10161309999966761,
+      "fit_peak_mib": 35.814453125,
+      "train_index_sha256": "f417e37893b2c5a8febf1e3af598a5c4d14c54b93f0e82669a2f19c4930ab130",
+      "trace": [
+        {
+          "proposals": 12,
+          "gain": 0.006771412363097315,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.5225807216387504
+        },
+        {
+          "proposals": 12,
+          "gain": 0.004726484108811411,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.518354237529939
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0064385752088768605,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.5124156623210622
+        },
+        {
+          "proposals": 12,
+          "gain": 0.007542553871897287,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.5053731084491649
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0034685871017924317,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.5024045213473723
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0034996139013120297,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.49940490744606053
+        },
+        {
+          "proposals": 12,
+          "gain": 0.00439647666360412,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.49550843078245627
+        },
+        {
+          "proposals": 12,
+          "gain": 0.005796910954273356,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.490211519828183
+        },
+        {
+          "proposals": 12,
+          "gain": 0.005494464419846506,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.48521705540833643
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0036266771690250978,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.4820903782393114
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0032386849205838122,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.4793516933187275
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0024916534898714758,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.4773600398288559
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0029926411268578644,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.47486739870199796
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0028074199807287003,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.4725599787212692
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0029021151616469933,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.47015786355962247
+        },
+        {
+          "proposals": 12,
+          "gain": 0.003754903692394545,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.4669029598672279
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0029728481337336185,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.4644301117334941
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0027032829199923783,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.4622268288135019
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0026185977370276874,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.46010823107647414
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0017403453665118295,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.4588678857099622
+        },
+        {
+          "proposals": 12,
+          "gain": 0.002283443739958584,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.45708444197000353
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0024151357815906677,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.4551693061884128
+        },
+        {
+          "proposals": 12,
+          "gain": 0.002229477897116147,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.4534398282912968
+        },
+        {
+          "proposals": 12,
+          "gain": 0.002153772064689765,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.4517860562266072
+        },
+        {
+          "proposals": 12,
+          "gain": 0.002833387308786161,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.4494526689178208
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0023179432073056807,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.4476347257105153
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0019757430422706695,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.4461589826682449
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0032207832071348306,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.4434381994611101
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0016748909544781357,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.4422633085066318
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0022608192871009128,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.44050248921953084
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0019953237565891514,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.4390071654629421
+        },
+        {
+          "proposals": 12,
+          "gain": 0.004216307287592491,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.4352908581753495
+        }
+      ],
+      "live": 32,
+      "depth": 12,
+      "parent_edges": 118,
+      "train_correct": 519,
+      "test_correct": 7356,
+      "test_total": 10000,
+      "prediction_sha256": "663981323505c8eaf7aac0ba568153c1786bbc27f4202d677ac3d989db3b31da"
+    },
+    {
+      "dataset": "fashion",
+      "mode": "fixed_width",
+      "seed": 2,
+      "per_class": 8,
+      "fit_seconds": 0.09853879999718629,
+      "fit_peak_mib": 32.7236328125,
+      "train_index_sha256": "488a32efa04e73a23b1464383aa7bd9762dab9666a2f06447d4e7e0d7de506f1",
+      "trace": [
+        {
+          "proposals": 12,
+          "gain": 0.011883958324003048,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.3217031942510302
+        },
+        {
+          "proposals": 12,
+          "gain": 0.012424759642095827,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.30977843460893445
+        },
+        {
+          "proposals": 12,
+          "gain": 0.007906992507460684,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.3023714421014737
+        },
+        {
+          "proposals": 12,
+          "gain": 0.009590105990214547,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.2932813361112591
+        },
+        {
+          "proposals": 12,
+          "gain": 0.009024709167604056,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.2847566269436551
+        },
+        {
+          "proposals": 12,
+          "gain": 0.01108550005735722,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.2741711268862977
+        },
+        {
+          "proposals": 12,
+          "gain": 0.01336144417520802,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.26130968271108934
+        },
+        {
+          "proposals": 12,
+          "gain": 0.012225907420628662,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.24958377529046005
+        },
+        {
+          "proposals": 12,
+          "gain": 0.007274760563696955,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.24280901472676272
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0069292662528588666,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.23637974847390358
+        },
+        {
+          "proposals": 12,
+          "gain": 0.010564141140133175,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.22631560733377035
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0057029949471044455,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.22111261238666596
+        },
+        {
+          "proposals": 12,
+          "gain": 0.004542396947658212,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.21707021543900773
+        },
+        {
+          "proposals": 12,
+          "gain": 0.00788723219368986,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.20968298324531762
+        },
+        {
+          "proposals": 12,
+          "gain": 0.008206772984833625,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.20197621026048432
+        },
+        {
+          "proposals": 12,
+          "gain": 0.006685542786030286,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.19579066747445503
+        },
+        {
+          "proposals": 12,
+          "gain": 0.006152209496745687,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.19013845797770904
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0041740768261874705,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.18646438115152186
+        },
+        {
+          "proposals": 12,
+          "gain": 0.006978218194143952,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.1799861629573784
+        },
+        {
+          "proposals": 12,
+          "gain": 0.005328473020888971,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.17515768993648945
+        },
+        {
+          "proposals": 12,
+          "gain": 0.004958218156532566,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.17069947177995684
+        },
+        {
+          "proposals": 12,
+          "gain": 0.008632045026131404,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.16256742675382602
+        },
+        {
+          "proposals": 12,
+          "gain": 0.004560498282169425,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.1585069284716572
+        },
+        {
+          "proposals": 12,
+          "gain": 0.005705018320468156,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.15330191015118916
+        },
+        {
+          "proposals": 12,
+          "gain": 0.003991617574705562,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.1498102925764834
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0032498949649953507,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.1470603976114882
+        },
+        {
+          "proposals": 12,
+          "gain": 0.003559552093616642,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.14400084551787143
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0029988588589649904,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.141501986658906
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0022859451325410196,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.13971604152636463
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0032351368634975816,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.13698090466286642
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0037822959944360302,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.1336986086684302
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0029345876095404353,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.13126402105888935
+        }
+      ],
+      "live": 32,
+      "depth": 14,
+      "parent_edges": 118,
+      "train_correct": 80,
+      "test_correct": 5675,
+      "test_total": 10000,
+      "prediction_sha256": "16f0a3ba20e8d546673c673c356a88de046ee9d2d839c727f9f6f79320ede274"
+    },
+    {
+      "dataset": "fashion",
+      "mode": "fixed_width",
+      "seed": 2,
+      "per_class": 64,
+      "fit_seconds": 0.10172459999739658,
+      "fit_peak_mib": 35.814453125,
+      "train_index_sha256": "2ca07846dc91b667cd9a319d06743180b41e7823fd9b3fda15eb0e41e96845fb",
+      "trace": [
+        {
+          "proposals": 12,
+          "gain": 0.010941827519227884,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.5034044349845745
+        },
+        {
+          "proposals": 12,
+          "gain": 0.005915728879023591,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.4979887061055511
+        },
+        {
+          "proposals": 12,
+          "gain": 0.003359916836164699,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.4951287892693864
+        },
+        {
+          "proposals": 12,
+          "gain": 0.00409517158891459,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.4915336176804719
+        },
+        {
+          "proposals": 12,
+          "gain": 0.005495013375342264,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.4865386043051295
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0033274160244507996,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.4837111882806789
+        },
+        {
+          "proposals": 12,
+          "gain": 0.004478625576164817,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.47973256270451403
+        },
+        {
+          "proposals": 12,
+          "gain": 0.005232877950599862,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.4749996847539142
+        },
+        {
+          "proposals": 12,
+          "gain": 0.004101734858746407,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.4713979498951679
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0033386932625430674,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.4685592566326248
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0036991087610024425,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.4653601478716224
+        },
+        {
+          "proposals": 12,
+          "gain": 0.003759942400036642,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.46210020547158587
+        },
+        {
+          "proposals": 12,
+          "gain": 0.002818682185717969,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.4597815232858678
+        },
+        {
+          "proposals": 12,
+          "gain": 0.002525847287868624,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.45775567599799916
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0031336278003235036,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.4551220481976758
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0024057962538923333,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.4532162519437837
+        },
+        {
+          "proposals": 12,
+          "gain": 0.00289229033406171,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.4508239616097218
+        },
+        {
+          "proposals": 12,
+          "gain": 0.00339300908432245,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.4479309525253994
+        },
+        {
+          "proposals": 12,
+          "gain": 0.003430039246642432,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.44500091327875724
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0021506652064560896,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.4433502480723009
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0037907537214624328,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.4400594943508384
+        },
+        {
+          "proposals": 12,
+          "gain": 0.003753663301850978,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.43680583104898707
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0038308196199701413,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.4334750114290169
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0019143507201110853,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.4320606607089057
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0021941552963747214,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.43036650541253074
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0027587087589721368,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.4281077966535588
+        },
+        {
+          "proposals": 12,
+          "gain": 0.005322543422893426,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.42328525323066557
+        },
+        {
+          "proposals": 12,
+          "gain": 0.004736127064431499,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.4190491261662341
+        },
+        {
+          "proposals": 12,
+          "gain": 0.002013801750744688,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.4175353244154894
+        },
+        {
+          "proposals": 12,
+          "gain": 0.002080637963110237,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.4159546864523792
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0035869655765249577,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.41286772087585416
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0016729931906145146,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.41169472768523935
+        }
+      ],
+      "live": 32,
+      "depth": 13,
+      "parent_edges": 118,
+      "train_correct": 522,
+      "test_correct": 7194,
+      "test_total": 10000,
+      "prediction_sha256": "a72086e779a22749a0c225e06c98db50cc7987d308e47c6d4cb0802fa03a456e"
+    },
+    {
+      "dataset": "mnist",
+      "mode": "fixed_width",
+      "seed": 0,
+      "per_class": 8,
+      "fit_seconds": 0.09418149999692105,
+      "fit_peak_mib": 32.7236328125,
+      "train_index_sha256": "36b97d520cf53e16730dd8e75cab61f92e773b55f94e0323a208ccbdfa5e7570",
+      "trace": [
+        {
+          "proposals": 12,
+          "gain": 0.02765668667113818,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.37200277412516997
+        },
+        {
+          "proposals": 12,
+          "gain": 0.008388881828362794,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.36411389229680724
+        },
+        {
+          "proposals": 12,
+          "gain": 0.011308584631678333,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.3533053076651289
+        },
+        {
+          "proposals": 12,
+          "gain": 0.010551162213270592,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.3432541454518582
+        },
+        {
+          "proposals": 12,
+          "gain": 0.015393081190193088,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.3283610642616646
+        },
+        {
+          "proposals": 12,
+          "gain": 0.012491287695709122,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.31636977656595533
+        },
+        {
+          "proposals": 12,
+          "gain": 0.010968849682621594,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.30590092688333353
+        },
+        {
+          "proposals": 12,
+          "gain": 0.009667587710292665,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.2967333391730409
+        },
+        {
+          "proposals": 12,
+          "gain": 0.007552269622074814,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.2896810695509662
+        },
+        {
+          "proposals": 12,
+          "gain": 0.006638690575209807,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.28354237897575624
+        },
+        {
+          "proposals": 12,
+          "gain": 0.017670886990233572,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.2663714919855224
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0064646082302264,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.26040688375529597
+        },
+        {
+          "proposals": 12,
+          "gain": 0.010674062769542568,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.2502328209857536
+        },
+        {
+          "proposals": 12,
+          "gain": 0.006820875944147769,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.24391194504160577
+        },
+        {
+          "proposals": 12,
+          "gain": 0.008081199701409155,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.2363307453401955
+        },
+        {
+          "proposals": 12,
+          "gain": 0.007011795343961248,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.22981894999623445
+        },
+        {
+          "proposals": 12,
+          "gain": 0.006369752349015638,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.22394919764721927
+        },
+        {
+          "proposals": 12,
+          "gain": 0.012459151169131382,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.2119900464780863
+        },
+        {
+          "proposals": 12,
+          "gain": 0.006152752280632545,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.20633729419745372
+        },
+        {
+          "proposals": 12,
+          "gain": 0.008703282003362971,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.1981340121940896
+        },
+        {
+          "proposals": 12,
+          "gain": 0.007972070175148848,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.19066194201894093
+        },
+        {
+          "proposals": 12,
+          "gain": 0.008575644798331224,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.18258629722061107
+        },
+        {
+          "proposals": 12,
+          "gain": 0.005486161732656944,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.17760013548795378
+        },
+        {
+          "proposals": 12,
+          "gain": 0.00848318994416245,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.16961694554378903
+        },
+        {
+          "proposals": 12,
+          "gain": 0.003825307262143697,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.16629163828164403
+        },
+        {
+          "proposals": 12,
+          "gain": 0.005959133785172556,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.16083250449647157
+        },
+        {
+          "proposals": 12,
+          "gain": 0.004301679285221236,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.1570308252112494
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0038443193794570666,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.15368650583179227
+        },
+        {
+          "proposals": 12,
+          "gain": 0.004213946498324643,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.14997255933346693
+        },
+        {
+          "proposals": 12,
+          "gain": 0.006376007532595824,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.14409655180086917
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0040609467005477086,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.1405356051003207
+        },
+        {
+          "proposals": 12,
+          "gain": 0.004553588584844895,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.13648201651547603
+        }
+      ],
+      "live": 32,
+      "depth": 15,
+      "parent_edges": 118,
+      "train_correct": 80,
+      "test_correct": 4869,
+      "test_total": 10000,
+      "prediction_sha256": "5611f42b1f695e51c3eee84f08d59b1ae01b5f82c40d0f7c9b77700ce9810abf"
+    },
+    {
+      "dataset": "mnist",
+      "mode": "fixed_width",
+      "seed": 0,
+      "per_class": 64,
+      "fit_seconds": 0.10185230000206502,
+      "fit_peak_mib": 35.814453125,
+      "train_index_sha256": "e9b9d329d514c2c2a39c1e9e31c2e7f02cf0a3044e363d6b7cd17361ce863715",
+      "trace": [
+        {
+          "proposals": 12,
+          "gain": 0.011961103092526194,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.5425801815059244
+        },
+        {
+          "proposals": 12,
+          "gain": 0.006821624567197404,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.536258556938727
+        },
+        {
+          "proposals": 12,
+          "gain": 0.002498810363514492,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.5342597465752125
+        },
+        {
+          "proposals": 12,
+          "gain": 0.003345916965380379,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.5314138296098322
+        },
+        {
+          "proposals": 12,
+          "gain": 0.004149354141437955,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.5277644754683942
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0029594466093681875,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.525305028859026
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0028409636527479275,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.522964065206278
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0035951093456696717,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.5198689558606083
+        },
+        {
+          "proposals": 12,
+          "gain": 0.004042977900684802,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.5163259779599235
+        },
+        {
+          "proposals": 12,
+          "gain": 0.004678728942111134,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.5121472490178124
+        },
+        {
+          "proposals": 12,
+          "gain": 0.003473721294257558,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.5091735277235548
+        },
+        {
+          "proposals": 12,
+          "gain": 0.004887070448814831,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.5047864572747399
+        },
+        {
+          "proposals": 12,
+          "gain": 0.003752923463898335,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.5015335338108418
+        },
+        {
+          "proposals": 12,
+          "gain": 0.003212784872244358,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.4988207489385975
+        },
+        {
+          "proposals": 12,
+          "gain": 0.00386311881589897,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.49545763012269856
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0025368306336772655,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.49342079948902123
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0023944916228973577,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.49152630786612383
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0033453618269419475,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.4886809460391816
+        },
+        {
+          "proposals": 12,
+          "gain": 0.004930434507526477,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.48425051153165494
+        },
+        {
+          "proposals": 12,
+          "gain": 0.004065906996435273,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.48068460453521983
+        },
+        {
+          "proposals": 12,
+          "gain": 0.00300423671353714,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.4781803678216828
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0031555163845858234,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.47552485143709694
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0034708677965248403,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.4725539836405721
+        },
+        {
+          "proposals": 12,
+          "gain": 0.004022828967185062,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.46903115467338696
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0022229754390991644,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.46730817923428764
+        },
+        {
+          "proposals": 12,
+          "gain": 0.003665010128851412,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.46414316910543607
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0036370708727074957,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.46100609823272887
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0029599741043018204,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.4585461241284271
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0019982029383301208,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.45704792119009685
+        },
+        {
+          "proposals": 12,
+          "gain": 0.003447116808612446,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.4541008043814845
+        },
+        {
+          "proposals": 12,
+          "gain": 0.00195580658972737,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.45264499779175726
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0021956304661892747,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.4509493673255678
+        }
+      ],
+      "live": 32,
+      "depth": 12,
+      "parent_edges": 118,
+      "train_correct": 552,
+      "test_correct": 7292,
+      "test_total": 10000,
+      "prediction_sha256": "4fbe39f863f016827fe50c26b52c72ac0a7f2f6976b4f32872d5c586e698681c"
+    },
+    {
+      "dataset": "mnist",
+      "mode": "fixed_width",
+      "seed": 1,
+      "per_class": 8,
+      "fit_seconds": 0.09185770000476623,
+      "fit_peak_mib": 32.7236328125,
+      "train_index_sha256": "4f1e798c8622ac74007d6305231ba86fe7d6a547a25d3461f1744596080b0a06",
+      "trace": [
+        {
+          "proposals": 12,
+          "gain": 0.011928773286321054,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.3946923591009283
+        },
+        {
+          "proposals": 12,
+          "gain": 0.02077666622728792,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.3744156928736405
+        },
+        {
+          "proposals": 12,
+          "gain": 0.014081340622775192,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.36083435225086535
+        },
+        {
+          "proposals": 12,
+          "gain": 0.01253406554575293,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.34880028670511243
+        },
+        {
+          "proposals": 12,
+          "gain": 0.009499097982336967,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.3398011887227754
+        },
+        {
+          "proposals": 12,
+          "gain": 0.01474215296205759,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.32555903576071804
+        },
+        {
+          "proposals": 12,
+          "gain": 0.011891734408111873,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.31416730135260634
+        },
+        {
+          "proposals": 12,
+          "gain": 0.008607967180707003,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.3060593341718993
+        },
+        {
+          "proposals": 12,
+          "gain": 0.012740689082181903,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.29381864508971717
+        },
+        {
+          "proposals": 12,
+          "gain": 0.010396660367809929,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.283921984721907
+        },
+        {
+          "proposals": 12,
+          "gain": 0.009683610871514349,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.27473837385039296
+        },
+        {
+          "proposals": 12,
+          "gain": 0.009163250019194996,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.2660751238311976
+        },
+        {
+          "proposals": 12,
+          "gain": 0.009706580437596814,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.25686854339360066
+        },
+        {
+          "proposals": 12,
+          "gain": 0.01035727636569124,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.24701126702790877
+        },
+        {
+          "proposals": 12,
+          "gain": 0.007949847115379305,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.23956141991252938
+        },
+        {
+          "proposals": 12,
+          "gain": 0.00881265353733242,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.23124876637519703
+        },
+        {
+          "proposals": 12,
+          "gain": 0.009228094924439519,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.22252067145075727
+        },
+        {
+          "proposals": 12,
+          "gain": 0.007484676487292169,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.2155359949634649
+        },
+        {
+          "proposals": 12,
+          "gain": 0.008904887979583763,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.20713110698388162
+        },
+        {
+          "proposals": 12,
+          "gain": 0.006148652073089415,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.201482454910792
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0050914601927484595,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.19689099471804378
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0061987901179666426,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.19119220460007635
+        },
+        {
+          "proposals": 12,
+          "gain": 0.006598499489187601,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.1850937051108879
+        },
+        {
+          "proposals": 12,
+          "gain": 0.006025733289920382,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.17956797182096662
+        },
+        {
+          "proposals": 12,
+          "gain": 0.004857888112184851,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.17521008370877922
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0053965491294505645,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.17031353457932996
+        },
+        {
+          "proposals": 12,
+          "gain": 0.004553175562340094,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.16626035901698907
+        },
+        {
+          "proposals": 12,
+          "gain": 0.006206356361155782,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.16055400265583417
+        },
+        {
+          "proposals": 12,
+          "gain": 0.004959541631417265,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.1560944610244195
+        },
+        {
+          "proposals": 12,
+          "gain": 0.004033126788244758,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.15256133423617285
+        },
+        {
+          "proposals": 12,
+          "gain": 0.004193629236106958,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.14886770500006535
+        },
+        {
+          "proposals": 12,
+          "gain": 0.004536883554802335,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.14483082144526305
+        }
+      ],
+      "live": 32,
+      "depth": 13,
+      "parent_edges": 118,
+      "train_correct": 80,
+      "test_correct": 4973,
+      "test_total": 10000,
+      "prediction_sha256": "4d0f1f34fa6b3a957aa521e58c3541fc4014b20a73bc6a2e28fdb2b8604b6c48"
+    },
+    {
+      "dataset": "mnist",
+      "mode": "fixed_width",
+      "seed": 1,
+      "per_class": 64,
+      "fit_seconds": 0.10279889999947045,
+      "fit_peak_mib": 35.814453125,
+      "train_index_sha256": "74a6cc33a4a029799feba86340e007203b79fe515510d4364fac0f8559290e46",
+      "trace": [
+        {
+          "proposals": 12,
+          "gain": 0.00864210719658564,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.5506111435406567
+        },
+        {
+          "proposals": 12,
+          "gain": 0.003867850565223541,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.5472432929754332
+        },
+        {
+          "proposals": 12,
+          "gain": 0.007155810601895044,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.540587482373538
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0035433529891907437,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.5375441293843473
+        },
+        {
+          "proposals": 12,
+          "gain": 0.004541592473380147,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.5335025369109672
+        },
+        {
+          "proposals": 12,
+          "gain": 0.005780826645748765,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.5282217102652185
+        },
+        {
+          "proposals": 12,
+          "gain": 0.005498761807169939,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.5232229484580485
+        },
+        {
+          "proposals": 12,
+          "gain": 0.003596639827368874,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.5201263086306797
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0037505438029929047,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.5168757648276866
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0034621076521873097,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.5139136571754994
+        },
+        {
+          "proposals": 12,
+          "gain": 0.003991919938925733,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.5104217372365737
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0034865904135901894,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.5074351468229835
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0023541929574138983,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.5055809538655696
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0032426138891150096,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.5028383399764547
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0032066472173862552,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.5001316927590685
+        },
+        {
+          "proposals": 12,
+          "gain": 0.004184102612893106,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.4964475901461756
+        },
+        {
+          "proposals": 12,
+          "gain": 0.003086470586692959,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.4938611195594826
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0024599371334140647,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.4919011824260685
+        },
+        {
+          "proposals": 12,
+          "gain": 0.004356323818792292,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.4880448586072763
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0020419769662481354,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.48650288164102806
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0028211404696450075,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.484181741171383
+        },
+        {
+          "proposals": 12,
+          "gain": 0.002146273503820936,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.48253546766756217
+        },
+        {
+          "proposals": 12,
+          "gain": 0.003335836840935131,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.479699630826627
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0027017768912730817,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.47749785393535366
+        },
+        {
+          "proposals": 12,
+          "gain": 0.00260926070003172,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.47538859323532207
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0029652891821016353,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.4729233040532204
+        },
+        {
+          "proposals": 12,
+          "gain": 0.003296259364683409,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.470127044688537
+        },
+        {
+          "proposals": 12,
+          "gain": 0.002294895587011409,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.4683321491015256
+        },
+        {
+          "proposals": 12,
+          "gain": 0.00474310884012249,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.4640890402614035
+        },
+        {
+          "proposals": 12,
+          "gain": 0.001987421119652117,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.4626016191417514
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0032121161083166552,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.45988950303343473
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0029806009092746212,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.4574089021241602
+        }
+      ],
+      "live": 32,
+      "depth": 13,
+      "parent_edges": 118,
+      "train_correct": 535,
+      "test_correct": 7625,
+      "test_total": 10000,
+      "prediction_sha256": "7507e5967a2e24ea1117053fd3561371deb153451c7885ef000fe905e6293622"
+    },
+    {
+      "dataset": "mnist",
+      "mode": "fixed_width",
+      "seed": 2,
+      "per_class": 8,
+      "fit_seconds": 0.09458119999908376,
+      "fit_peak_mib": 32.7236328125,
+      "train_index_sha256": "ff2492564587913f5ac7c1dbf4bc1e69a6f6b5d4e7a2ad9a8999fe76019c9a42",
+      "trace": [
+        {
+          "proposals": 12,
+          "gain": 0.0165797239713881,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.3335393705344787
+        },
+        {
+          "proposals": 12,
+          "gain": 0.01597730518125021,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.31806206535322845
+        },
+        {
+          "proposals": 12,
+          "gain": 0.011937079003075524,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.30662498635015295
+        },
+        {
+          "proposals": 12,
+          "gain": 0.009983327433296321,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.29714165891685673
+        },
+        {
+          "proposals": 12,
+          "gain": 0.011095942097528554,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.2865457168193282
+        },
+        {
+          "proposals": 12,
+          "gain": 0.009739611776220215,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.27730610504310804
+        },
+        {
+          "proposals": 12,
+          "gain": 0.00917281711187851,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.2686332879312295
+        },
+        {
+          "proposals": 12,
+          "gain": 0.009513483945008522,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.259619803986221
+        },
+        {
+          "proposals": 12,
+          "gain": 0.008422366732056331,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.25169743725416455
+        },
+        {
+          "proposals": 12,
+          "gain": 0.012243725562956673,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.23995371169120702
+        },
+        {
+          "proposals": 12,
+          "gain": 0.011335783391049056,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.229117928300158
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0073206508344031635,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.22229727746575478
+        },
+        {
+          "proposals": 12,
+          "gain": 0.00813026991454778,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.2146670075512072
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0084512059261637,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.2067158016250431
+        },
+        {
+          "proposals": 12,
+          "gain": 0.00986465981739952,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.19735114180764377
+        },
+        {
+          "proposals": 12,
+          "gain": 0.00722088318269773,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.19063025862494543
+        },
+        {
+          "proposals": 12,
+          "gain": 0.007500900007708636,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.18362935861723753
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0074288684117661125,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.17670049020547157
+        },
+        {
+          "proposals": 12,
+          "gain": 0.006402684720951109,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.1707978054845212
+        },
+        {
+          "proposals": 12,
+          "gain": 0.007350231770003857,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.1639475737145177
+        },
+        {
+          "proposals": 12,
+          "gain": 0.005248760344928905,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.15919881336958921
+        },
+        {
+          "proposals": 12,
+          "gain": 0.005586988129427885,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.15411182524016145
+        },
+        {
+          "proposals": 12,
+          "gain": 0.004240827591668991,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.15037099764849268
+        },
+        {
+          "proposals": 12,
+          "gain": 0.005026729252823224,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.14584426839567008
+        },
+        {
+          "proposals": 12,
+          "gain": 0.00371282358036179,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.1426314448153078
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0048460464415406735,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.13828539837376677
+        },
+        {
+          "proposals": 12,
+          "gain": 0.003993287584607362,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.13479211078915934
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0035466818655570044,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.1317454289236016
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0034724579786857583,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.12877297094491647
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0028767255589205345,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.12639624538599542
+        },
+        {
+          "proposals": 12,
+          "gain": 0.004567877357869015,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.12232836802812593
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0033541704521238285,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.11947419757600261
+        }
+      ],
+      "live": 32,
+      "depth": 12,
+      "parent_edges": 118,
+      "train_correct": 80,
+      "test_correct": 5141,
+      "test_total": 10000,
+      "prediction_sha256": "8133bb3a15e36522b0f67e839a6ce8a74a2ce3c6f51e2c5a5a04e13d3ea85672"
+    },
+    {
+      "dataset": "mnist",
+      "mode": "fixed_width",
+      "seed": 2,
+      "per_class": 64,
+      "fit_seconds": 0.10103259999596048,
+      "fit_peak_mib": 35.814453125,
+      "train_index_sha256": "ae2e86aec78b8fea586c8a2f730096f1caa55f8c567e89121833b73cde9260ad",
+      "trace": [
+        {
+          "proposals": 12,
+          "gain": 0.005085279604492682,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.546561702899772
+        },
+        {
+          "proposals": 12,
+          "gain": 0.003632455374701159,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.5434292475250708
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0025683665847768384,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.5413608809402939
+        },
+        {
+          "proposals": 12,
+          "gain": 0.00474731435637895,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.5371135665839151
+        },
+        {
+          "proposals": 12,
+          "gain": 0.004001860051372408,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.5336117065325425
+        },
+        {
+          "proposals": 12,
+          "gain": 0.003176377381810086,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.5309353291507326
+        },
+        {
+          "proposals": 12,
+          "gain": 0.00406762242185664,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.5273677067288757
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0037310498911262723,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.5241366568377495
+        },
+        {
+          "proposals": 12,
+          "gain": 0.004117370183914617,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.5205192866538348
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0033545049857800113,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.517664781668055
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0032427308764678164,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.5149220507915871
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0034762483220907065,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.5119458024694966
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0036470332005589354,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.5087987692689374
+        },
+        {
+          "proposals": 12,
+          "gain": 0.003377226817547505,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.50592154245139
+        },
+        {
+          "proposals": 12,
+          "gain": 0.003506511629623359,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.5029150308217667
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0033641120279236706,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.5000509187938427
+        },
+        {
+          "proposals": 12,
+          "gain": 0.00276710604702889,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.497783812746814
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0031905086185926345,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.4950933041282213
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0032179492235789573,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.49237535490464246
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0032524105714815178,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.4896229443331609
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0027305430160007972,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.48739240131715994
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0035894214566069317,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.484302979860553
+        },
+        {
+          "proposals": 12,
+          "gain": 0.002707939923622549,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.4820950399369304
+        },
+        {
+          "proposals": 12,
+          "gain": 0.004239023397926662,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.47835601653900417
+        },
+        {
+          "proposals": 12,
+          "gain": 0.00303702503795153,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.47581899150105295
+        },
+        {
+          "proposals": 12,
+          "gain": 0.002248689985657715,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.4740703015153951
+        },
+        {
+          "proposals": 12,
+          "gain": 0.004325071838556462,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.4702452296768387
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0026582935558652253,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.46808693612097346
+        },
+        {
+          "proposals": 12,
+          "gain": 0.002233040067551724,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.4663538960534218
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0017359330161772406,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.46511796303724456
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0019110391802302457,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.46370692385701445
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0017037345099185765,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.4625031893470959
+        }
+      ],
+      "live": 32,
+      "depth": 12,
+      "parent_edges": 118,
+      "train_correct": 532,
+      "test_correct": 7495,
+      "test_total": 10000,
+      "prediction_sha256": "65ff0300e3cbf51dd230d8bcf7d90fffd1e5b6121af9fdff55236c84f2593bc0"
+    }
+  ],
+  "fashion_curves": {
+    "ncn": {
+      "mean": [
+        40.994,
+        44.666,
+        43.233999999999995,
+        51.254,
+        61.544000000000004,
+        68.862,
+        72.21400000000001
+      ],
+      "primary": 54.68114285714285,
+      "primary_by_seed": [
+        51.87,
+        55.33571428571429,
+        55.78142857142858,
+        55.550000000000004,
+        54.86857142857143
+      ]
+    },
+    "raw": {
+      "mean": [
+        50.132000000000005,
+        60.72600000000001,
+        67.63,
+        71.5,
+        74.71400000000001,
+        77.84400000000001,
+        79.316
+      ],
+      "primary": 68.83742857142856,
+      "primary_by_seed": [
+        68.49285714285715,
+        67.72714285714285,
+        68.75428571428571,
+        70.84857142857143,
+        68.36428571428571
+      ]
+    },
+    "independent": {
+      "mean": [
+        49.34400000000001,
+        59.444,
+        67.042,
+        71.43400000000001,
+        74.4,
+        76.956,
+        78.684
+      ],
+      "primary": 68.18628571428572,
+      "primary_by_seed": [
+        67.65,
+        67.59142857142858,
+        67.42999999999999,
+        70.00285714285714,
+        68.25714285714285
+      ]
+    },
+    "cnn": {
+      "mean": [
+        45.852,
+        55.20399999999999,
+        64.49600000000001,
+        68.256,
+        72.09,
+        74.90599999999999,
+        75.888
+      ],
+      "primary": 65.24171428571428,
+      "primary_by_seed": [
+        62.58428571428572,
+        63.96428571428572,
+        66.86428571428573,
+        65.88857142857144,
+        66.90714285714284
+      ]
+    }
+  }
+}

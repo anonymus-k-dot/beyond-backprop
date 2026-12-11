@@ -1,0 +1,449 @@
+{
+  "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "torch_version": "2.14.0+cu130",
+  "summary": {
+    "noise": {
+      "train_gain": 0.010644323645598702,
+      "test_error_reduction": -0.005670301781330693,
+      "accuracy_gain_pp": -0.22166666666666668,
+      "lower_test_error": 6,
+      "higher_accuracy": 6
+    },
+    "synth": {
+      "train_gain": 0.015321764826661578,
+      "test_error_reduction": -0.027133124508728002,
+      "accuracy_gain_pp": -0.6241666666666666,
+      "lower_test_error": 6,
+      "higher_accuracy": 4
+    },
+    "shuffle": {
+      "train_gain": 0.009418360221831516,
+      "test_error_reduction": -0.010342273163744716,
+      "accuracy_gain_pp": -0.435,
+      "lower_test_error": 5,
+      "higher_accuracy": 3
+    }
+  },
+  "runs": [
+    {
+      "dataset": "fashion",
+      "seed": 0,
+      "per_class": 8,
+      "relative_weight_change_on_shuffle": 0.8337484583285063,
+      "baseline": {
+        "test_error": 0.7196456949761354,
+        "correct": 6244,
+        "total": 10000
+      },
+      "noise": {
+        "target_mse": 0.5971663985939065,
+        "best_ridge_gain": 0.02042793940156351,
+        "winner": 0,
+        "test_error": 0.7231311168011493,
+        "correct": 6217,
+        "total": 10000
+      },
+      "synth": {
+        "target_mse": 0.3614369627827757,
+        "best_ridge_gain": 0.024818648553435248,
+        "winner": 9,
+        "test_error": 0.8123716266201698,
+        "correct": 6050,
+        "total": 10000
+      },
+      "shuffle": {
+        "target_mse": 0.5128303370086429,
+        "best_ridge_gain": 0.013703967653826638,
+        "winner": 10,
+        "test_error": 0.7465687718611733,
+        "correct": 6167,
+        "total": 10000
+      }
+    },
+    {
+      "dataset": "fashion",
+      "seed": 0,
+      "per_class": 64,
+      "relative_weight_change_on_shuffle": 0.445892610827663,
+      "baseline": {
+        "test_error": 0.5257198427672405,
+        "correct": 7109,
+        "total": 10000
+      },
+      "noise": {
+        "target_mse": 0.6166264412298567,
+        "best_ridge_gain": 0.006605758142148976,
+        "winner": 10,
+        "test_error": 0.520578514566958,
+        "correct": 7133,
+        "total": 10000
+      },
+      "synth": {
+        "target_mse": 0.4756054640501039,
+        "best_ridge_gain": 0.008128254981354478,
+        "winner": 10,
+        "test_error": 0.5177747331246113,
+        "correct": 7142,
+        "total": 10000
+      },
+      "shuffle": {
+        "target_mse": 0.5196322784426558,
+        "best_ridge_gain": 0.00636052530561805,
+        "winner": 10,
+        "test_error": 0.5196913311221198,
+        "correct": 7109,
+        "total": 10000
+      }
+    },
+    {
+      "dataset": "fashion",
+      "seed": 1,
+      "per_class": 8,
+      "relative_weight_change_on_shuffle": 0.9139614853928463,
+      "baseline": {
+        "test_error": 0.7160162602145523,
+        "correct": 6208,
+        "total": 10000
+      },
+      "noise": {
+        "target_mse": 0.6209385296521589,
+        "best_ridge_gain": 0.015134756525942757,
+        "winner": 2,
+        "test_error": 0.7203396017011175,
+        "correct": 6220,
+        "total": 10000
+      },
+      "synth": {
+        "target_mse": 0.3257225711150159,
+        "best_ridge_gain": 0.021790034570267416,
+        "winner": 11,
+        "test_error": 0.736200175677293,
+        "correct": 6164,
+        "total": 10000
+      },
+      "shuffle": {
+        "target_mse": 0.5097149466966825,
+        "best_ridge_gain": 0.010627478460153278,
+        "winner": 4,
+        "test_error": 0.733988632286564,
+        "correct": 6172,
+        "total": 10000
+      }
+    },
+    {
+      "dataset": "fashion",
+      "seed": 1,
+      "per_class": 64,
+      "relative_weight_change_on_shuffle": 0.5012088858636173,
+      "baseline": {
+        "test_error": 0.5346496555256869,
+        "correct": 7038,
+        "total": 10000
+      },
+      "noise": {
+        "target_mse": 0.617985933155066,
+        "best_ridge_gain": 0.006464890227041206,
+        "winner": 0,
+        "test_error": 0.5298632976761138,
+        "correct": 7048,
+        "total": 10000
+      },
+      "synth": {
+        "target_mse": 0.446641624323209,
+        "best_ridge_gain": 0.00770512688955027,
+        "winner": 11,
+        "test_error": 0.5303490900386749,
+        "correct": 7087,
+        "total": 10000
+      },
+      "shuffle": {
+        "target_mse": 0.4873432966351275,
+        "best_ridge_gain": 0.0034697285653156273,
+        "winner": 6,
+        "test_error": 0.5317505791213853,
+        "correct": 7078,
+        "total": 10000
+      }
+    },
+    {
+      "dataset": "fashion",
+      "seed": 2,
+      "per_class": 8,
+      "relative_weight_change_on_shuffle": 0.9008555712365779,
+      "baseline": {
+        "test_error": 0.7628860771681029,
+        "correct": 5815,
+        "total": 10000
+      },
+      "noise": {
+        "target_mse": 0.6716423414290138,
+        "best_ridge_gain": 0.010210397857795674,
+        "winner": 6,
+        "test_error": 0.766367292822836,
+        "correct": 5809,
+        "total": 10000
+      },
+      "synth": {
+        "target_mse": 0.3675530590612922,
+        "best_ridge_gain": 0.023148313807072055,
+        "winner": 7,
+        "test_error": 0.846118641714078,
+        "correct": 5611,
+        "total": 10000
+      },
+      "shuffle": {
+        "target_mse": 0.4960490397431118,
+        "best_ridge_gain": 0.011979805378580243,
+        "winner": 0,
+        "test_error": 0.7782611435529592,
+        "correct": 5781,
+        "total": 10000
+      }
+    },
+    {
+      "dataset": "fashion",
+      "seed": 2,
+      "per_class": 64,
+      "relative_weight_change_on_shuffle": 0.5169419721016631,
+      "baseline": {
+        "test_error": 0.5515286667822539,
+        "correct": 6834,
+        "total": 10000
+      },
+      "noise": {
+        "target_mse": 0.6377734687940478,
+        "best_ridge_gain": 0.008207075379575574,
+        "winner": 6,
+        "test_error": 0.5455087500615338,
+        "correct": 6841,
+        "total": 10000
+      },
+      "synth": {
+        "target_mse": 0.4695941595554065,
+        "best_ridge_gain": 0.007580705500326124,
+        "winner": 10,
+        "test_error": 0.5469834323691687,
+        "correct": 6883,
+        "total": 10000
+      },
+      "shuffle": {
+        "target_mse": 0.5097486258471395,
+        "best_ridge_gain": 0.005992623717615353,
+        "winner": 6,
+        "test_error": 0.5488651012371852,
+        "correct": 6813,
+        "total": 10000
+      }
+    },
+    {
+      "dataset": "mnist",
+      "seed": 0,
+      "per_class": 8,
+      "relative_weight_change_on_shuffle": 0.9400895816444389,
+      "baseline": {
+        "test_error": 0.81761321009565,
+        "correct": 5613,
+        "total": 10000
+      },
+      "noise": {
+        "target_mse": 0.5593051853916791,
+        "best_ridge_gain": 0.012864976288772218,
+        "winner": 8,
+        "test_error": 0.8223161328526054,
+        "correct": 5654,
+        "total": 10000
+      },
+      "synth": {
+        "target_mse": 0.3191054496986077,
+        "best_ridge_gain": 0.02771601919050241,
+        "winner": 7,
+        "test_error": 0.8765098153315667,
+        "correct": 5410,
+        "total": 10000
+      },
+      "shuffle": {
+        "target_mse": 0.524323008359633,
+        "best_ridge_gain": 0.014857529346777108,
+        "winner": 6,
+        "test_error": 0.8451965723461609,
+        "correct": 5507,
+        "total": 10000
+      }
+    },
+    {
+      "dataset": "mnist",
+      "seed": 0,
+      "per_class": 64,
+      "relative_weight_change_on_shuffle": 0.38019747873570064,
+      "baseline": {
+        "test_error": 0.5850864052476508,
+        "correct": 7220,
+        "total": 10000
+      },
+      "noise": {
+        "target_mse": 0.5562302153242028,
+        "best_ridge_gain": 0.006037773324787868,
+        "winner": 8,
+        "test_error": 0.5831185476322297,
+        "correct": 7184,
+        "total": 10000
+      },
+      "synth": {
+        "target_mse": 0.4592901679892225,
+        "best_ridge_gain": 0.008051533238338486,
+        "winner": 8,
+        "test_error": 0.5828341256323066,
+        "correct": 7165,
+        "total": 10000
+      },
+      "shuffle": {
+        "target_mse": 0.49393214157053933,
+        "best_ridge_gain": 0.004745336468346093,
+        "winner": 3,
+        "test_error": 0.5841428302222677,
+        "correct": 7223,
+        "total": 10000
+      }
+    },
+    {
+      "dataset": "mnist",
+      "seed": 1,
+      "per_class": 8,
+      "relative_weight_change_on_shuffle": 0.7049562019882126,
+      "baseline": {
+        "test_error": 0.8034555397991378,
+        "correct": 5631,
+        "total": 10000
+      },
+      "noise": {
+        "target_mse": 0.6154877185745372,
+        "best_ridge_gain": 0.01533368741936619,
+        "winner": 7,
+        "test_error": 0.844799195795726,
+        "correct": 5495,
+        "total": 10000
+      },
+      "synth": {
+        "target_mse": 0.3427174555933179,
+        "best_ridge_gain": 0.02241442290461748,
+        "winner": 9,
+        "test_error": 0.8342645349016236,
+        "correct": 5582,
+        "total": 10000
+      },
+      "shuffle": {
+        "target_mse": 0.5308284141616205,
+        "best_ridge_gain": 0.01558497668064153,
+        "winner": 7,
+        "test_error": 0.8259908902131412,
+        "correct": 5558,
+        "total": 10000
+      }
+    },
+    {
+      "dataset": "mnist",
+      "seed": 1,
+      "per_class": 64,
+      "relative_weight_change_on_shuffle": 0.4065925259759186,
+      "baseline": {
+        "test_error": 0.5546342774893263,
+        "correct": 7526,
+        "total": 10000
+      },
+      "noise": {
+        "target_mse": 0.568852970288909,
+        "best_ridge_gain": 0.006845990003219164,
+        "winner": 7,
+        "test_error": 0.54780864938576,
+        "correct": 7543,
+        "total": 10000
+      },
+      "synth": {
+        "target_mse": 0.476135939342198,
+        "best_ridge_gain": 0.006827531995118668,
+        "winner": 9,
+        "test_error": 0.5508235909274553,
+        "correct": 7551,
+        "total": 10000
+      },
+      "shuffle": {
+        "target_mse": 0.5130987399187349,
+        "best_ridge_gain": 0.006008047535227125,
+        "winner": 7,
+        "test_error": 0.5493045347290582,
+        "correct": 7527,
+        "total": 10000
+      }
+    },
+    {
+      "dataset": "mnist",
+      "seed": 2,
+      "per_class": 8,
+      "relative_weight_change_on_shuffle": 0.7994905782136881,
+      "baseline": {
+        "test_error": 0.8480330012503005,
+        "correct": 5891,
+        "total": 10000
+      },
+      "noise": {
+        "target_mse": 0.6617792822657278,
+        "best_ridge_gain": 0.015071193153783212,
+        "winner": 0,
+        "test_error": 0.8873874643047984,
+        "correct": 5731,
+        "total": 10000
+      },
+      "synth": {
+        "target_mse": 0.37080499316690857,
+        "best_ridge_gain": 0.021323320140763193,
+        "winner": 9,
+        "test_error": 0.9109925709692765,
+        "correct": 5789,
+        "total": 10000
+      },
+      "shuffle": {
+        "target_mse": 0.5882736762687287,
+        "best_ridge_gain": 0.01654852531726882,
+        "winner": 8,
+        "test_error": 0.8793123152635701,
+        "correct": 5715,
+        "total": 10000
+      }
+    },
+    {
+      "dataset": "mnist",
+      "seed": 2,
+      "per_class": 64,
+      "relative_weight_change_on_shuffle": 0.42220168850413764,
+      "baseline": {
+        "test_error": 0.5725999213460709,
+        "correct": 7478,
+        "total": 10000
+      },
+      "noise": {
+        "target_mse": 0.5999052117054771,
+        "best_ridge_gain": 0.0045274460231880705,
+        "winner": 4,
+        "test_error": 0.5686936104372482,
+        "correct": 7466,
+        "total": 10000
+      },
+      "synth": {
+        "target_mse": 0.4963673428561838,
+        "best_ridge_gain": 0.004357266148593111,
+        "winner": 3,
+        "test_error": 0.5722437094606195,
+        "correct": 7424,
+        "total": 10000
+      },
+      "shuffle": {
+        "target_mse": 0.5408619848238041,
+        "best_ridge_gain": 0.003141778232608314,
+        "winner": 3,
+        "test_error": 0.5729031286714596,
+        "correct": 7435,
+        "total": 10000
+      }
+    }
+  ]
+}

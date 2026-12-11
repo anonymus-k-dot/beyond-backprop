@@ -1,0 +1,66 @@
+{
+  "parameters": 500000,
+  "neurons": 241296,
+  "device": "cuda",
+  "corpus_sha256": "56f234d77b7dd1f005fd365bb17769cfe346c3c84295b69bc069c8ccb83be03d",
+  "train_turns": 36629,
+  "valid": {
+    "turns": 5712,
+    "targets": 84665,
+    "unknown_rate": 0.011740388590326582,
+    "bits_per_token": {
+      "unigram": 8.060198563146752,
+      "local_only": 6.246936040714279,
+      "true_prompt": 6.387159251642337,
+      "shifted_prompt": 6.389486235862687
+    }
+  },
+  "test": {
+    "turns": 5242,
+    "targets": 78835,
+    "unknown_rate": 0.011936322699308683,
+    "bits_per_token": {
+      "unigram": 8.091852015912046,
+      "local_only": 6.268586280010899,
+      "true_prompt": 6.410716249112686,
+      "shifted_prompt": 6.4107779310748745
+    }
+  },
+  "probes": [
+    {
+      "prompt": "Hello, how are you?",
+      "reply": "That's awesome! What kind of job is it for?",
+      "exact_training_reply": false
+    },
+    {
+      "prompt": "I lost my job yesterday.",
+      "reply": "Oh no, why is that?",
+      "exact_training_reply": true
+    },
+    {
+      "prompt": "I just adopted a puppy!",
+      "reply": "That is great! I just got a new one?",
+      "exact_training_reply": false
+    },
+    {
+      "prompt": "I feel nervous about my exam.",
+      "reply": "How long have you been married?",
+      "exact_training_reply": true
+    },
+    {
+      "prompt": "My friend forgot my birthday.",
+      "reply": "Oh no! Did you end up passing it?",
+      "exact_training_reply": false
+    },
+    {
+      "prompt": "What should I cook tonight?",
+      "reply": "I am sorry to hear that.",
+      "exact_training_reply": true
+    }
+  ],
+  "generation_check": {
+    "n": 64,
+    "distinct": 61,
+    "exact_training_reply": 16
+  }
+}

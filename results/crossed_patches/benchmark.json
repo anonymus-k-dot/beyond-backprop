@@ -1,0 +1,123 @@
+{
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "units": 432,
+  "hinges": [
+    0.25,
+    0.5,
+    0.75
+  ],
+  "ridge_per_example": 0.001,
+  "sizes": {
+    "tr": 50000,
+    "va": 10000,
+    "te": 10000
+  },
+  "witness_interactions": [
+    2.0,
+    -2.0
+  ],
+  "device": "cuda",
+  "torch_version": "2.14.0+cu130",
+  "runs": [
+    {
+      "seed": 0,
+      "mode": "crossed",
+      "va_correct": 9859,
+      "te_correct": 9867,
+      "crossed_only_correct": 0,
+      "control_only_correct": 0
+    },
+    {
+      "seed": 0,
+      "mode": "raw",
+      "va_correct": 9890,
+      "te_correct": 9882,
+      "crossed_only_correct": 19,
+      "control_only_correct": 34
+    },
+    {
+      "seed": 0,
+      "mode": "gap",
+      "va_correct": 9867,
+      "te_correct": 9872,
+      "crossed_only_correct": 10,
+      "control_only_correct": 15
+    },
+    {
+      "seed": 0,
+      "mode": "independent",
+      "va_correct": 9880,
+      "te_correct": 9896,
+      "crossed_only_correct": 25,
+      "control_only_correct": 54
+    },
+    {
+      "seed": 1,
+      "mode": "crossed",
+      "va_correct": 9867,
+      "te_correct": 9874,
+      "crossed_only_correct": 0,
+      "control_only_correct": 0
+    },
+    {
+      "seed": 1,
+      "mode": "raw",
+      "va_correct": 9885,
+      "te_correct": 9874,
+      "crossed_only_correct": 30,
+      "control_only_correct": 30
+    },
+    {
+      "seed": 1,
+      "mode": "gap",
+      "va_correct": 9864,
+      "te_correct": 9880,
+      "crossed_only_correct": 16,
+      "control_only_correct": 22
+    },
+    {
+      "seed": 1,
+      "mode": "independent",
+      "va_correct": 9877,
+      "te_correct": 9891,
+      "crossed_only_correct": 30,
+      "control_only_correct": 47
+    },
+    {
+      "seed": 2,
+      "mode": "crossed",
+      "va_correct": 9863,
+      "te_correct": 9880,
+      "crossed_only_correct": 0,
+      "control_only_correct": 0
+    },
+    {
+      "seed": 2,
+      "mode": "raw",
+      "va_correct": 9880,
+      "te_correct": 9893,
+      "crossed_only_correct": 24,
+      "control_only_correct": 37
+    },
+    {
+      "seed": 2,
+      "mode": "gap",
+      "va_correct": 9871,
+      "te_correct": 9883,
+      "crossed_only_correct": 16,
+      "control_only_correct": 19
+    },
+    {
+      "seed": 2,
+      "mode": "independent",
+      "va_correct": 9886,
+      "te_correct": 9897,
+      "crossed_only_correct": 27,
+      "control_only_correct": 44
+    }
+  ]
+}

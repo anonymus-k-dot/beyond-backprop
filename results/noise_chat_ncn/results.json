@@ -1,0 +1,202 @@
+{
+  "pairs": 8,
+  "runs": [
+    {
+      "seed": 0,
+      "wins": 6,
+      "ties": 0,
+      "mean_bits_per_character": 7.496116547632409
+    },
+    {
+      "seed": 1,
+      "wins": 1,
+      "ties": 0,
+      "mean_bits_per_character": 7.435851912859479
+    },
+    {
+      "seed": 2,
+      "wins": 2,
+      "ties": 0,
+      "mean_bits_per_character": 6.456843236512419
+    },
+    {
+      "seed": 3,
+      "wins": 4,
+      "ties": 0,
+      "mean_bits_per_character": 7.097523968196309
+    },
+    {
+      "seed": 4,
+      "wins": 7,
+      "ties": 0,
+      "mean_bits_per_character": 7.2518539707922764
+    },
+    {
+      "seed": 5,
+      "wins": 1,
+      "ties": 0,
+      "mean_bits_per_character": 7.440931540560652
+    },
+    {
+      "seed": 6,
+      "wins": 5,
+      "ties": 0,
+      "mean_bits_per_character": 7.217741713219259
+    },
+    {
+      "seed": 7,
+      "wins": 3,
+      "ties": 0,
+      "mean_bits_per_character": 6.848710521079506
+    },
+    {
+      "seed": 8,
+      "wins": 3,
+      "ties": 0,
+      "mean_bits_per_character": 7.43768809463839
+    },
+    {
+      "seed": 9,
+      "wins": 5,
+      "ties": 0,
+      "mean_bits_per_character": 7.197139452218708
+    },
+    {
+      "seed": 10,
+      "wins": 6,
+      "ties": 0,
+      "mean_bits_per_character": 6.889173436409151
+    },
+    {
+      "seed": 11,
+      "wins": 2,
+      "ties": 0,
+      "mean_bits_per_character": 7.176893941235631
+    },
+    {
+      "seed": 12,
+      "wins": 5,
+      "ties": 0,
+      "mean_bits_per_character": 7.494443849215403
+    },
+    {
+      "seed": 13,
+      "wins": 3,
+      "ties": 0,
+      "mean_bits_per_character": 7.402300653374236
+    },
+    {
+      "seed": 14,
+      "wins": 4,
+      "ties": 0,
+      "mean_bits_per_character": 7.393253150561021
+    },
+    {
+      "seed": 15,
+      "wins": 4,
+      "ties": 0,
+      "mean_bits_per_character": 7.2178238485741675
+    },
+    {
+      "seed": 16,
+      "wins": 3,
+      "ties": 0,
+      "mean_bits_per_character": 7.051422599198038
+    },
+    {
+      "seed": 17,
+      "wins": 4,
+      "ties": 0,
+      "mean_bits_per_character": 7.2897399195271255
+    },
+    {
+      "seed": 18,
+      "wins": 4,
+      "ties": 0,
+      "mean_bits_per_character": 7.622726989027113
+    },
+    {
+      "seed": 19,
+      "wins": 7,
+      "ties": 0,
+      "mean_bits_per_character": 7.63438215268709
+    },
+    {
+      "seed": 20,
+      "wins": 3,
+      "ties": 0,
+      "mean_bits_per_character": 6.813100905070049
+    },
+    {
+      "seed": 21,
+      "wins": 7,
+      "ties": 0,
+      "mean_bits_per_character": 7.76955845775645
+    },
+    {
+      "seed": 22,
+      "wins": 4,
+      "ties": 0,
+      "mean_bits_per_character": 7.283382230228258
+    },
+    {
+      "seed": 23,
+      "wins": 5,
+      "ties": 0,
+      "mean_bits_per_character": 6.635471632938255
+    },
+    {
+      "seed": 24,
+      "wins": 3,
+      "ties": 0,
+      "mean_bits_per_character": 7.112215555671321
+    },
+    {
+      "seed": 25,
+      "wins": 5,
+      "ties": 0,
+      "mean_bits_per_character": 7.820067899254639
+    },
+    {
+      "seed": 26,
+      "wins": 1,
+      "ties": 0,
+      "mean_bits_per_character": 6.963371549785024
+    },
+    {
+      "seed": 27,
+      "wins": 2,
+      "ties": 0,
+      "mean_bits_per_character": 7.320040821160482
+    },
+    {
+      "seed": 28,
+      "wins": 5,
+      "ties": 0,
+      "mean_bits_per_character": 7.764568246010916
+    },
+    {
+      "seed": 29,
+      "wins": 4,
+      "ties": 0,
+      "mean_bits_per_character": 7.025075192362508
+    },
+    {
+      "seed": 30,
+      "wins": 2,
+      "ties": 0,
+      "mean_bits_per_character": 6.681715442244957
+    },
+    {
+      "seed": 31,
+      "wins": 4,
+      "ties": 0,
+      "mean_bits_per_character": 6.955372321764319
+    }
+  ],
+  "device": "cuda",
+  "parameters": 500000,
+  "mean_pair_accuracy": 0.484375,
+  "mean_bits_per_character": 7.224890679742676,
+  "uniform_bits_per_character": 6.569855608330948
+}

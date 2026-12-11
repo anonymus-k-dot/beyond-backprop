@@ -1,0 +1,1736 @@
+{
+  "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "torch_version": "2.14.0+cu130",
+  "corpus_sha256": "86c4e6aa9db7c042ec79f339dcb96d42b0075e16b8fc2e86bf0ca57e2dc565ed",
+  "corpus_bytes": 1115394,
+  "context": 8,
+  "sizes": [
+    32768,
+    8192,
+    111532
+  ],
+  "runs": [
+    {
+      "mode": "ncn",
+      "seed": 0,
+      "fit_seconds": 16.507120599999325,
+      "fit_extra_mib": 341.46240234375,
+      "checkpoint_bytes": 249395,
+      "stored_scalars": 27788,
+      "validation": {
+        "bits_per_byte": 4.269605470968587,
+        "perplexity": 19.28764999206266,
+        "top1": 0.21923828125,
+        "prediction_hash": "22368ae743a047ddfc9b079dd433b9d32fb950b446f92d35a8ea4cda9f80503d"
+      },
+      "test": {
+        "bits_per_byte": 4.288214999211787,
+        "perplexity": 19.53805566594686,
+        "top1": 0.21392066850769287,
+        "prediction_hash": "a06649b0b1b10d26bf2f3c5dd84dff83269a9e5a15480d222b8228142023457f"
+      },
+      "trace": [
+        {
+          "proposals": 12,
+          "gain": 0.00032376633624451207,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.9061533552869293
+        },
+        {
+          "proposals": 12,
+          "gain": 0.00020900760911191869,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.9059543476778176
+        },
+        {
+          "proposals": 12,
+          "gain": 0.00022043187152365404,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.9057439158062938
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0003965272910692418,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.9053573885152245
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0003090696012381179,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.9050583189139864
+        },
+        {
+          "proposals": 12,
+          "gain": 0.00020975567821848582,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.9048585632357679
+        },
+        {
+          "proposals": 12,
+          "gain": 0.00032962949228749095,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.9045389337434805
+        },
+        {
+          "proposals": 12,
+          "gain": 0.00024132012125387985,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.9043076136222266
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0003071054162126325,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.904010508206014
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0002526779851874068,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.9037678302208265
+        },
+        {
+          "proposals": 12,
+          "gain": 0.00040422886139641684,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.9033736013594301
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0003872168794112644,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.9029963844800188
+        },
+        {
+          "proposals": 12,
+          "gain": 0.00021220692960784195,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.902794177550411
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0004989120758908621,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.9023052654745202
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0002905031733988365,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.9020247623011214
+        },
+        {
+          "proposals": 12,
+          "gain": 0.00034641958405770936,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.9016883427170638
+        },
+        {
+          "proposals": 12,
+          "gain": 0.000321249003555066,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.9013770937135086
+        },
+        {
+          "proposals": 12,
+          "gain": 0.00032300377495677804,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.9010640899385517
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0002745433453370472,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.9007995465932148
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0002263101349606633,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.900583236458254
+        },
+        {
+          "proposals": 12,
+          "gain": 0.00023342814362033903,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.9003598083146338
+        },
+        {
+          "proposals": 12,
+          "gain": 0.000183864580570439,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.9001859437340634
+        },
+        {
+          "proposals": 12,
+          "gain": 0.00026270382197939393,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.8999332399120838
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0002088076843727852,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.8997344322277111
+        },
+        {
+          "proposals": 12,
+          "gain": 0.00020154560611428183,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.8995428866215969
+        },
+        {
+          "proposals": 12,
+          "gain": 0.00030496743439983913,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.8992479191871969
+        },
+        {
+          "proposals": 12,
+          "gain": 0.00027706650606683353,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.8989808526811301
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0002063293338561896,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.8987845233472739
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0003368630325386878,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.8984576603147353
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0003560720255059332,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.8981115882892293
+        },
+        {
+          "proposals": 12,
+          "gain": 0.00041581499374186026,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.8977057732954875
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0001614310876018203,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.8975543422078857
+        }
+      ],
+      "live": 32,
+      "depth": 13,
+      "parent_edges": 118,
+      "unigram_mixture": 0.1,
+      "cpu_replay": {
+        "bits_per_byte": 4.288214999211789,
+        "perplexity": 19.538055665946885,
+        "top1": 0.21392066850769287,
+        "prediction_hash": "a06649b0b1b10d26bf2f3c5dd84dff83269a9e5a15480d222b8228142023457f"
+      },
+      "sample": "To be, or :nsp iiGtefhI wh\n Tbk n odE yEe y R:Nlsf s d\nt\nwyI lKnh Rv Ywh vB ks y hndg\ny th"
+    },
+    {
+      "mode": "random",
+      "seed": 0,
+      "fit_seconds": 0.9825830000045244,
+      "fit_extra_mib": 309.46240234375,
+      "checkpoint_bytes": 249395,
+      "stored_scalars": 27788,
+      "validation": {
+        "bits_per_byte": 4.262659123865709,
+        "perplexity": 19.19500623727963,
+        "top1": 0.2158203125,
+        "prediction_hash": "b248d3a15189a311606fcde1071195e5c63370a1adb6b2d727e381fa39e73e12"
+      },
+      "test": {
+        "bits_per_byte": 4.274510844909441,
+        "perplexity": 19.353342438953298,
+        "top1": 0.21452139296345443,
+        "prediction_hash": "e7f19a428f2072ac863e2953b54c2988400d7f9d4d7a3ceaf23a5a0c094c7e45"
+      },
+      "trace": [
+        {
+          "proposals": 12,
+          "gain": 0.0003811002324329401,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.9060960213907407
+        },
+        {
+          "proposals": 12,
+          "gain": 0.00021964974569770244,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.9058863716450433
+        },
+        {
+          "proposals": 12,
+          "gain": 0.00022063649108913173,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.905675735153954
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0005152389845021193,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.9051704961694521
+        },
+        {
+          "proposals": 12,
+          "gain": 0.000333342532397102,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.9048471536370548
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0003821959438009154,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.9044749576932539
+        },
+        {
+          "proposals": 12,
+          "gain": 0.00031087367797421266,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.9041740840152798
+        },
+        {
+          "proposals": 12,
+          "gain": 0.00024286432110928667,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.9039412196941703
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0003296000270061484,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.9036216196671644
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0003089984581578424,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.9033226212090064
+        },
+        {
+          "proposals": 12,
+          "gain": 0.00044425280603145546,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.902888368402975
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0007072948086198487,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.9021910735943551
+        },
+        {
+          "proposals": 12,
+          "gain": 0.00028645039842591454,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.9019146231959293
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0004556563454547557,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.9014689668504745
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0003441522762391794,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.9011348145742354
+        },
+        {
+          "proposals": 12,
+          "gain": 0.00030532752311102524,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.9008394870511244
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0002783433416145709,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.9005711437095096
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0003790309874367643,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.9002021127220728
+        },
+        {
+          "proposals": 12,
+          "gain": 0.00030569791151378894,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.8999064148105592
+        },
+        {
+          "proposals": 12,
+          "gain": 0.00026503046810114896,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.899651384342458
+        },
+        {
+          "proposals": 12,
+          "gain": 0.00024152983922549277,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.8994198545032325
+        },
+        {
+          "proposals": 12,
+          "gain": 0.00021735856273378304,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.8992124959404988
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0002370972453075231,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.8989853986951911
+        },
+        {
+          "proposals": 12,
+          "gain": 0.00024373344259962377,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.8987516652525915
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0002583939478574049,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.8985032713047342
+        },
+        {
+          "proposals": 12,
+          "gain": 0.00038200716580144,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.8981312641389327
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0002529060117164045,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.8978883581272163
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0003005579094677739,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.8975978002177485
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0002741539476286901,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.8973336462701198
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0003438816425978195,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.896999764627522
+        },
+        {
+          "proposals": 12,
+          "gain": 0.00036659104089995957,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.8966431735866222
+        },
+        {
+          "proposals": 12,
+          "gain": 0.00021529614842420808,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.8964378774381978
+        }
+      ],
+      "live": 32,
+      "depth": 12,
+      "parent_edges": 118,
+      "unigram_mixture": 0.1
+    },
+    {
+      "mode": "ridge",
+      "seed": 0,
+      "fit_seconds": 0.013742900002398528,
+      "fit_extra_mib": 208.39990234375,
+      "checkpoint_bytes": 140437,
+      "stored_scalars": 17216,
+      "validation": {
+        "bits_per_byte": 4.3145725656060385,
+        "perplexity": 19.898290214524927,
+        "top1": 0.198974609375,
+        "prediction_hash": "d2dc4b598bf80ddf6cc4f3b4892721add660a9dc2832e1baa387aadc7785b184"
+      },
+      "test": {
+        "bits_per_byte": 4.322774965636983,
+        "perplexity": 20.011743567883578,
+        "top1": 0.20135028511996556,
+        "prediction_hash": "7eeaa1eff42dbf3a3c024bc1d3724dae65a23cd41af2a2906000ba9e2000f1e3"
+      },
+      "trace": [],
+      "live": 0,
+      "depth": 0,
+      "parent_edges": 0,
+      "unigram_mixture": 0.1
+    },
+    {
+      "mode": "gru",
+      "seed": 0,
+      "fit_seconds": 3.6830102000021725,
+      "fit_extra_mib": 45.29443359375,
+      "checkpoint_bytes": 94493,
+      "stored_scalars": 22976,
+      "validation": {
+        "bits_per_byte": 3.2541819401376078,
+        "perplexity": 9.54127416520154,
+        "top1": 0.3507080078125,
+        "prediction_hash": "ac2ae2a8a1dd740aeb362bce8f38b02a2e44044fce68557f4716eac6d2b609d8"
+      },
+      "test": {
+        "bits_per_byte": 3.2134922365526895,
+        "perplexity": 9.27593195266831,
+        "top1": 0.3606857224832335,
+        "prediction_hash": "295081e1bcf0fe0747bdf027c1057a20e6ca7f4e106d1f5557a84fca7061e45e"
+      }
+    },
+    {
+      "mode": "transformer",
+      "seed": 0,
+      "fit_seconds": 3.2150064000015846,
+      "fit_extra_mib": 6.03271484375,
+      "checkpoint_bytes": 107379,
+      "stored_scalars": 25440,
+      "validation": {
+        "bits_per_byte": 3.2433491137504964,
+        "perplexity": 9.469899491349066,
+        "top1": 0.3624267578125,
+        "prediction_hash": "667a45f8500fcd458e7c8e864a599a9b2ce66268604588089137acb850edbc9d"
+      },
+      "test": {
+        "bits_per_byte": 3.218224020148413,
+        "perplexity": 9.306405308890863,
+        "top1": 0.3615912921852024,
+        "prediction_hash": "675259d9056ebc09a84851edc45a542cac447884a1f0c99954302264541c379b"
+      }
+    },
+    {
+      "mode": "trigram",
+      "seed": 0,
+      "fit_seconds": 0.06481689999782247,
+      "fit_extra_mib": 2.27880859375,
+      "checkpoint_bytes": 65602,
+      "stored_scalars": 15199,
+      "validation": {
+        "bits_per_byte": 3.1089372710247147,
+        "perplexity": 8.62746831952004,
+        "top1": 0.369384765625,
+        "prediction_hash": "80cbc4438210859d699384152d7fd7b6c3fc41885b51dff07f11e5abd0cd8cb7"
+      },
+      "test": {
+        "bits_per_byte": 3.2142220741505287,
+        "perplexity": 9.280625693474216,
+        "top1": 0.36385073342179824,
+        "prediction_hash": "e250a58b18515f12d9462e7c444a680cc008fc4be5ddab83befe8dcf619b3e69"
+      }
+    },
+    {
+      "mode": "ncn",
+      "seed": 1,
+      "fit_seconds": 1.0742284000007203,
+      "fit_extra_mib": 309.22119140625,
+      "checkpoint_bytes": 249395,
+      "stored_scalars": 27788,
+      "validation": {
+        "bits_per_byte": 4.334603587003637,
+        "perplexity": 20.17649383289206,
+        "top1": 0.224609375,
+        "prediction_hash": "a17d6e826e5739c3f87c87e2934234d72f0b01a71565bde6fd33233044cc7091"
+      },
+      "test": {
+        "bits_per_byte": 4.349860485945655,
+        "perplexity": 20.390998055304987,
+        "top1": 0.225630312376717,
+        "prediction_hash": "1ca947ba6ce1b3f1d2cb530c471534594535839600b2731c6dd1f3d233b0ac89"
+      },
+      "trace": [
+        {
+          "proposals": 12,
+          "gain": 0.0007939342599732624,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.9048664098713394
+        },
+        {
+          "proposals": 12,
+          "gain": 0.00035381530838858463,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.9045225945629509
+        },
+        {
+          "proposals": 12,
+          "gain": 0.00034336592498537756,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.9041892286379654
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0003240199572220378,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.9038752086807434
+        },
+        {
+          "proposals": 12,
+          "gain": 0.00036085759795920994,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.9035243510827842
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0003856603108377862,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.9031486907719464
+        },
+        {
+          "proposals": 12,
+          "gain": 0.000549645048951039,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.9026090457229953
+        },
+        {
+          "proposals": 12,
+          "gain": 0.00027225918381178693,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.9023467865391834
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0005238341730461118,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.9018329523661375
+        },
+        {
+          "proposals": 12,
+          "gain": 0.00028387134934132127,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.901559081016796
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0005756281735494814,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.9009934528432467
+        },
+        {
+          "proposals": 12,
+          "gain": 0.00040615249996780794,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.9005973003432788
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0002179021706866709,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.9003893981725921
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0006132182498446762,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.8997861799227476
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0002874111718503069,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.899508768750897
+        },
+        {
+          "proposals": 12,
+          "gain": 0.00040782324690552454,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.8991109455039916
+        },
+        {
+          "proposals": 12,
+          "gain": 0.00033852432851257607,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.898782421175479
+        },
+        {
+          "proposals": 12,
+          "gain": 0.00032865613779194575,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.8984637650376872
+        },
+        {
+          "proposals": 12,
+          "gain": 0.00036582935273829357,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.8981079356849487
+        },
+        {
+          "proposals": 12,
+          "gain": 0.00043618989011392687,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.8976817457948348
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0002455857715046045,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.8974461600233304
+        },
+        {
+          "proposals": 12,
+          "gain": 0.00028698803592495025,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.8971691719874053
+        },
+        {
+          "proposals": 12,
+          "gain": 0.00046078238568263537,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.8967183896017227
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0007161195244505254,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.8960122700772722
+        },
+        {
+          "proposals": 12,
+          "gain": 0.00042633868786455054,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.8955959313894076
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0002475863406323189,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.8953583450487753
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0003447864780818575,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.8950235585706935
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0003812924494286095,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.8946522661212649
+        },
+        {
+          "proposals": 12,
+          "gain": 0.00027044679813980146,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.8943918193231251
+        },
+        {
+          "proposals": 12,
+          "gain": 0.00022838805759985804,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.8941734312655253
+        },
+        {
+          "proposals": 12,
+          "gain": 0.00047536291971541576,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.8937080683458098
+        },
+        {
+          "proposals": 12,
+          "gain": 0.00026586705193794676,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.8934522012938719
+        }
+      ],
+      "live": 32,
+      "depth": 13,
+      "parent_edges": 118,
+      "unigram_mixture": 0.1
+    },
+    {
+      "mode": "random",
+      "seed": 1,
+      "fit_seconds": 0.9931555000002845,
+      "fit_extra_mib": 309.22119140625,
+      "checkpoint_bytes": 249395,
+      "stored_scalars": 27788,
+      "validation": {
+        "bits_per_byte": 4.3145074745301875,
+        "perplexity": 19.897392469774204,
+        "top1": 0.226318359375,
+        "prediction_hash": "f611f0fc3b1404d7e77518de79d881878319481c46343030b1f499457f1b55a2"
+      },
+      "test": {
+        "bits_per_byte": 4.334201227134072,
+        "perplexity": 20.170867502143448,
+        "top1": 0.22669727073844279,
+        "prediction_hash": "5de37efabd9892727bf81adc252d00625494ef352d17017ecdf0fd8099fd49e6"
+      },
+      "trace": [
+        {
+          "proposals": 12,
+          "gain": 0.00096537781665838,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.9046949663146543
+        },
+        {
+          "proposals": 12,
+          "gain": 0.00037282335267323354,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.9043321429619812
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0005136184301413113,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.9038285245318396
+        },
+        {
+          "proposals": 12,
+          "gain": 0.00039460950030251874,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.9034439150315373
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0007140962057128659,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.9027398188258243
+        },
+        {
+          "proposals": 12,
+          "gain": 0.00040538720102940243,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.9023444316247949
+        },
+        {
+          "proposals": 12,
+          "gain": 0.00044583548279687957,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.901908596141998
+        },
+        {
+          "proposals": 12,
+          "gain": 0.000336986854725848,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.9015816092872722
+        },
+        {
+          "proposals": 12,
+          "gain": 0.00037994994443300075,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.9012116593428393
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0003112062637568565,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.9009104530790822
+        },
+        {
+          "proposals": 12,
+          "gain": 0.000732007825345144,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.9001884452537373
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0004510195698412689,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.899747425683896
+        },
+        {
+          "proposals": 12,
+          "gain": 0.00024709933548339874,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.8995103263484124
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0006659264542010154,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.8988543998942116
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0002502035082550586,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.8986141963859564
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0007070674199124542,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.897917128966044
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0004261439103853989,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.8975009850556586
+        },
+        {
+          "proposals": 12,
+          "gain": 0.00036360315731903605,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.8971473818983395
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0006240228683047046,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.896533359030035
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0004516305186326001,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.8960917285114022
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0002683384426079141,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.8958333900687945
+        },
+        {
+          "proposals": 12,
+          "gain": 0.00034707950461382276,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.8954963105641807
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0005090155394857197,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.8949972950246947
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0006550372066878519,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.894352257818007
+        },
+        {
+          "proposals": 12,
+          "gain": 0.00038558632780952664,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.8939766714901974
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0003712191995200619,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.8936154522906775
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0002889616711878741,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.8933364906194896
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0004121694634331272,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.8929343211560564
+        },
+        {
+          "proposals": 12,
+          "gain": 0.00034905524087482895,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.8925952659151816
+        },
+        {
+          "proposals": 12,
+          "gain": 0.00022115457313086288,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.8923841113420506
+        },
+        {
+          "proposals": 12,
+          "gain": 0.00039412082978057035,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.8919999905122702
+        },
+        {
+          "proposals": 12,
+          "gain": 0.00024497284232924903,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.8917650176699408
+        }
+      ],
+      "live": 32,
+      "depth": 13,
+      "parent_edges": 118,
+      "unigram_mixture": 0.1
+    },
+    {
+      "mode": "ridge",
+      "seed": 1,
+      "fit_seconds": 0.013813799996569287,
+      "fit_extra_mib": 208.39990234375,
+      "checkpoint_bytes": 140437,
+      "stored_scalars": 17216,
+      "validation": {
+        "bits_per_byte": 4.405582522214374,
+        "perplexity": 21.19397840850527,
+        "top1": 0.1956787109375,
+        "prediction_hash": "2d8094516d790304f16366d1162b9fcf8ba18bd57d21c74e1a9b15865dfd11c3"
+      },
+      "test": {
+        "bits_per_byte": 4.4400605868136465,
+        "perplexity": 21.70658080045193,
+        "top1": 0.19230355413692932,
+        "prediction_hash": "eb69f2383eac19deb5f7005eff0161ec2c798ade7bc3b47d26bb50fed4f98a97"
+      },
+      "trace": [],
+      "live": 0,
+      "depth": 0,
+      "parent_edges": 0,
+      "unigram_mixture": 0.3
+    },
+    {
+      "mode": "gru",
+      "seed": 1,
+      "fit_seconds": 1.8379194000008283,
+      "fit_extra_mib": 13.29443359375,
+      "checkpoint_bytes": 94493,
+      "stored_scalars": 22976,
+      "validation": {
+        "bits_per_byte": 3.2388185503991713,
+        "perplexity": 9.440207365065444,
+        "top1": 0.3668212890625,
+        "prediction_hash": "fff909894ebc15bd244e00023172b9a22f22ce11d69db28728e259ab1c30a7c0"
+      },
+      "test": {
+        "bits_per_byte": 3.220413483430128,
+        "perplexity": 9.32053962106054,
+        "top1": 0.3631155184162393,
+        "prediction_hash": "0da1f248d7233ada479a5fbc66ba0abcef56899665940281940fe5c8ebfc6c6d"
+      }
+    },
+    {
+      "mode": "transformer",
+      "seed": 1,
+      "fit_seconds": 3.0176038999998127,
+      "fit_extra_mib": 6.03271484375,
+      "checkpoint_bytes": 107379,
+      "stored_scalars": 25440,
+      "validation": {
+        "bits_per_byte": 3.193327838154797,
+        "perplexity": 9.14718505433822,
+        "top1": 0.36083984375,
+        "prediction_hash": "32ea0918c9d6474e95fa926b0e0e7b633c41b9040def501bc564e07ff363101e"
+      },
+      "test": {
+        "bits_per_byte": 3.1980364977443996,
+        "perplexity": 9.177088355686182,
+        "top1": 0.36010293010077826,
+        "prediction_hash": "9e221866866886680d55503287a8ac972c3511263a01aaafe4a3ff9e0c87469d"
+      }
+    },
+    {
+      "mode": "ncn",
+      "seed": 2,
+      "fit_seconds": 1.0872758999976213,
+      "fit_extra_mib": 309.22119140625,
+      "checkpoint_bytes": 249395,
+      "stored_scalars": 27788,
+      "validation": {
+        "bits_per_byte": 4.305549332153,
+        "perplexity": 19.774226153934254,
+        "top1": 0.2174072265625,
+        "prediction_hash": "7fbf61139dc073d5c1848e25ab9cc9b81a2d29112dc41e987dd353a6815cf9d6"
+      },
+      "test": {
+        "bits_per_byte": 4.318444703781024,
+        "perplexity": 19.951768196859025,
+        "top1": 0.22088727898719648,
+        "prediction_hash": "08560f42a502c616100bb165e73005a2d6c52c3e9219ec4ff098f990827aabad"
+      },
+      "trace": [
+        {
+          "proposals": 12,
+          "gain": 0.0005647157922557721,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.9068343043960013
+        },
+        {
+          "proposals": 12,
+          "gain": 0.00031549959140633776,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.9065288048045952
+        },
+        {
+          "proposals": 12,
+          "gain": 0.00043981138045291415,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.906098993424142
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0003228903450852441,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.9057861030790569
+        },
+        {
+          "proposals": 12,
+          "gain": 0.00024263235401928058,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.9055534707250377
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0003990429905684037,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.9051644277344693
+        },
+        {
+          "proposals": 12,
+          "gain": 0.000355619466652202,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.904818808267817
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0008680369258139914,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.9039607713420031
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0002847296643803742,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.9036860416776226
+        },
+        {
+          "proposals": 12,
+          "gain": 0.00036136242859639974,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.9033346792490262
+        },
+        {
+          "proposals": 12,
+          "gain": 0.00022451894706492813,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.9031201603019614
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0004404309836616849,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.9026897293182996
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0005984198764533852,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.9021013094418462
+        },
+        {
+          "proposals": 12,
+          "gain": 0.00017224591768715428,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.9019390635241591
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0002631940167652848,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.9016858695073937
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0005219283577330025,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.9011739411496608
+        },
+        {
+          "proposals": 12,
+          "gain": 0.00030302052006138353,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.9008809206295993
+        },
+        {
+          "proposals": 12,
+          "gain": 0.00033926641905527276,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.9005516542105442
+        },
+        {
+          "proposals": 12,
+          "gain": 0.000312995622004616,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.9002486585885396
+        },
+        {
+          "proposals": 12,
+          "gain": 0.00026273022983906334,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.8999959283587005
+        },
+        {
+          "proposals": 12,
+          "gain": 0.00037377723972782943,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.8996321511189728
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0003917961734960683,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.8992503549454766
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0005216629677040754,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.8987386919777725
+        },
+        {
+          "proposals": 12,
+          "gain": 0.00021721414296621317,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.8985314778348064
+        },
+        {
+          "proposals": 12,
+          "gain": 0.00035516894161600733,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.8981863088931902
+        },
+        {
+          "proposals": 12,
+          "gain": 0.00041941626914021064,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.89777689262405
+        },
+        {
+          "proposals": 12,
+          "gain": 0.00021916296509502108,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.897567729658955
+        },
+        {
+          "proposals": 12,
+          "gain": 0.00041967279826177363,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.8971580568606933
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0005169634920576117,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.8966510933686357
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0002008029649064325,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.8964602904037292
+        },
+        {
+          "proposals": 12,
+          "gain": 0.00037384804451106495,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.8960964423592181
+        },
+        {
+          "proposals": 12,
+          "gain": 0.00029452768211144826,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.8958119146771066
+        }
+      ],
+      "live": 32,
+      "depth": 11,
+      "parent_edges": 118,
+      "unigram_mixture": 0.1
+    },
+    {
+      "mode": "random",
+      "seed": 2,
+      "fit_seconds": 0.9865428999983124,
+      "fit_extra_mib": 309.22119140625,
+      "checkpoint_bytes": 249395,
+      "stored_scalars": 27788,
+      "validation": {
+        "bits_per_byte": 4.298525156422129,
+        "perplexity": 19.67818364178591,
+        "top1": 0.2232666015625,
+        "prediction_hash": "03871207e5946210af0904a03f4cb15abd3e5782ea9060b51186bd1be0c54182"
+      },
+      "test": {
+        "bits_per_byte": 4.3086404462611325,
+        "perplexity": 19.81663977356124,
+        "top1": 0.22956640246745327,
+        "prediction_hash": "d8a9156ff10b7747f374ae4efecaefdb1656402dbfdad4a4cf6baed5e6b1f69d"
+      },
+      "trace": [
+        {
+          "proposals": 12,
+          "gain": 0.0004678374356078813,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.9069311827526492
+        },
+        {
+          "proposals": 12,
+          "gain": 0.00033983215368881307,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.9066013505989605
+        },
+        {
+          "proposals": 12,
+          "gain": 0.00047831191832111065,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.9061330386806392
+        },
+        {
+          "proposals": 12,
+          "gain": 0.00035201432748350683,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.905791024353156
+        },
+        {
+          "proposals": 12,
+          "gain": 0.00049239962387612,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.9053086247292799
+        },
+        {
+          "proposals": 12,
+          "gain": 0.00031636512562531417,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.9050022596036543
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0002782674826417208,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.9047339921210127
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0009236965729429265,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.9038202955480698
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0004233591600013942,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.9034069363880685
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0003200470201188669,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.9030968893679494
+        },
+        {
+          "proposals": 12,
+          "gain": 0.00033099497155754685,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.902775894396392
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0004528867590181556,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.9023330076373738
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0006900569305796138,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.9016529507067941
+        },
+        {
+          "proposals": 12,
+          "gain": 0.000298927797565525,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.9013640229092287
+        },
+        {
+          "proposals": 12,
+          "gain": 0.00040232692409074137,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.9009716959851379
+        },
+        {
+          "proposals": 12,
+          "gain": 0.00028925124985745273,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.9006924447352805
+        },
+        {
+          "proposals": 12,
+          "gain": 0.00048245784379944464,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.900219986891481
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0003467916225227338,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.8998831952689582
+        },
+        {
+          "proposals": 12,
+          "gain": 0.00030375792796824764,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.8995894373409902
+        },
+        {
+          "proposals": 12,
+          "gain": 0.00026935321213245115,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.8993300841288576
+        },
+        {
+          "proposals": 12,
+          "gain": 0.00036694004574682365,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.8989731440831108
+        },
+        {
+          "proposals": 12,
+          "gain": 0.00041177923647139935,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.8985713648466395
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0006376998461988328,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.8979436650004405
+        },
+        {
+          "proposals": 12,
+          "gain": 0.00023672888516378227,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.8977169361152768
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0003652026561645636,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.8973617334591121
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0006084616454277687,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.8967632718136844
+        },
+        {
+          "proposals": 12,
+          "gain": 0.00029099703790301393,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.8964822747757815
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0003013192888533092,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.8961909554869281
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0004231778698506795,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.8957777776170774
+        },
+        {
+          "proposals": 12,
+          "gain": 0.000214994371241141,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.8955727832458362
+        },
+        {
+          "proposals": 12,
+          "gain": 0.00030538984523880954,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.8952773934005975
+        },
+        {
+          "proposals": 12,
+          "gain": 0.0004678780406627104,
+          "accepted": true,
+          "removed": [],
+          "objective": 0.8948195153599348
+        }
+      ],
+      "live": 32,
+      "depth": 11,
+      "parent_edges": 118,
+      "unigram_mixture": 0.1
+    },
+    {
+      "mode": "ridge",
+      "seed": 2,
+      "fit_seconds": 0.013792799996735994,
+      "fit_extra_mib": 208.39990234375,
+      "checkpoint_bytes": 140437,
+      "stored_scalars": 17216,
+      "validation": {
+        "bits_per_byte": 4.373362407008876,
+        "perplexity": 20.725893701241162,
+        "top1": 0.1988525390625,
+        "prediction_hash": "c0354b399f5fe372ac35af5c0ee2bb0ec3debbb08eddafe24035190c6c519a60"
+      },
+      "test": {
+        "bits_per_byte": 4.375457653058553,
+        "perplexity": 20.756016072860625,
+        "top1": 0.20352903202668293,
+        "prediction_hash": "6153d0b90ee381128379ae04bbd9fac6e4ce7adf2ed95e001eb4362f84a9d20c"
+      },
+      "trace": [],
+      "live": 0,
+      "depth": 0,
+      "parent_edges": 0,
+      "unigram_mixture": 0.1
+    },
+    {
+      "mode": "gru",
+      "seed": 2,
+      "fit_seconds": 1.5564047000007122,
+      "fit_extra_mib": 13.29443359375,
+      "checkpoint_bytes": 94493,
+      "stored_scalars": 22976,
+      "validation": {
+        "bits_per_byte": 3.2810224790979805,
+        "perplexity": 9.72044579146952,
+        "top1": 0.3560791015625,
+        "prediction_hash": "31e07fd660b7b6a670c483ec1f002748cf8db0b1dcbdc32a8514c38a1ab0400a"
+      },
+      "test": {
+        "bits_per_byte": 3.2298656199488085,
+        "perplexity": 9.38180568342391,
+        "top1": 0.3602822508338414,
+        "prediction_hash": "a79b1fe775f944d358e21430caef94194024789c55395e83c1d7e8b966230907"
+      }
+    },
+    {
+      "mode": "transformer",
+      "seed": 2,
+      "fit_seconds": 3.3261645000020508,
+      "fit_extra_mib": 6.03271484375,
+      "checkpoint_bytes": 107379,
+      "stored_scalars": 25440,
+      "validation": {
+        "bits_per_byte": 3.243296858352039,
+        "perplexity": 9.469556491341864,
+        "top1": 0.355224609375,
+        "prediction_hash": "9f0334ca9cb78b8fd3a482d56f2f511975152be755f90dfc6c83ab4197072ebe"
+      },
+      "test": {
+        "bits_per_byte": 3.233820016181139,
+        "perplexity": 9.40755628682904,
+        "top1": 0.35242800272567515,
+        "prediction_hash": "b02ab8ae29ea215ba268f044176f7a4cec15f7154f553e6019d533c27c1e6ee2"
+      }
+    }
+  ]
+}

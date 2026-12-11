@@ -1,0 +1,108 @@
+{
+  "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "torch_version": "2.14.0+cu130",
+  "cuda_version": "13.0",
+  "train_size": 50000,
+  "val_size": 10000,
+  "test_size": 10000,
+  "timing": "Standalone synchronized wall-clock per fit after a 1024-example warm-up. Includes sample selection, training feature extraction, channel encoding, and the ridge solve. Excludes data loading, evaluation and checkpoint comparison. Independent extraction also computes unused raw assembly scores in the current implementation.",
+  "runs": [
+    {
+      "seed": 0,
+      "mode": "crossed",
+      "train_seconds": 0.8817932000019937,
+      "va_correct": 9859,
+      "te_correct": 9867,
+      "eval_seconds": 0.2063520999981847,
+      "saved_model_test_disagreements": 0
+    },
+    {
+      "seed": 0,
+      "mode": "raw",
+      "train_seconds": 0.8184039000007033,
+      "va_correct": 9890,
+      "te_correct": 9882,
+      "eval_seconds": 0.19746590000067954
+    },
+    {
+      "seed": 0,
+      "mode": "gap",
+      "train_seconds": 0.8565101999993203,
+      "va_correct": 9867,
+      "te_correct": 9872,
+      "eval_seconds": 0.20050679999985732
+    },
+    {
+      "seed": 0,
+      "mode": "independent",
+      "train_seconds": 0.9887058999993315,
+      "va_correct": 9880,
+      "te_correct": 9896,
+      "eval_seconds": 0.28922550000061165
+    },
+    {
+      "seed": 1,
+      "mode": "crossed",
+      "train_seconds": 0.7851018999972439,
+      "va_correct": 9867,
+      "te_correct": 9874,
+      "eval_seconds": 0.20038040000144974
+    },
+    {
+      "seed": 1,
+      "mode": "raw",
+      "train_seconds": 0.7679443999986688,
+      "va_correct": 9885,
+      "te_correct": 9874,
+      "eval_seconds": 0.17157049999877927
+    },
+    {
+      "seed": 1,
+      "mode": "gap",
+      "train_seconds": 0.8114357000013115,
+      "va_correct": 9864,
+      "te_correct": 9880,
+      "eval_seconds": 0.17782809999698657
+    },
+    {
+      "seed": 1,
+      "mode": "independent",
+      "train_seconds": 0.9313825000026554,
+      "va_correct": 9877,
+      "te_correct": 9891,
+      "eval_seconds": 0.24419899999702466
+    },
+    {
+      "seed": 2,
+      "mode": "crossed",
+      "train_seconds": 0.775681799997983,
+      "va_correct": 9863,
+      "te_correct": 9880,
+      "eval_seconds": 0.1795001000027696
+    },
+    {
+      "seed": 2,
+      "mode": "raw",
+      "train_seconds": 0.7355186000022513,
+      "va_correct": 9880,
+      "te_correct": 9893,
+      "eval_seconds": 0.1695661999983713
+    },
+    {
+      "seed": 2,
+      "mode": "gap",
+      "train_seconds": 0.766449199996714,
+      "va_correct": 9871,
+      "te_correct": 9883,
+      "eval_seconds": 0.17917230000239215
+    },
+    {
+      "seed": 2,
+      "mode": "independent",
+      "train_seconds": 0.9384649999992689,
+      "va_correct": 9886,
+      "te_correct": 9897,
+      "eval_seconds": 0.24226679999992484
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "device": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "torch_version": "2.14.0+cu130",
+  "sizes": {
+    "tr": 50000,
+    "va": 10000,
+    "te": 10000
+  },
+  "rounds": 4,
+  "pairs_per_round": 108,
+  "bins": 8,
+  "runs": [
+    {
+      "seed": 0,
+      "adaptive": true,
+      "train_seconds": 11.307605499998317,
+      "va_correct": 9771,
+      "te_correct": 9756
+    },
+    {
+      "seed": 0,
+      "adaptive": false,
+      "train_seconds": 0.37292579999848385,
+      "va_correct": 9740,
+      "te_correct": 9776
+    },
+    {
+      "seed": 1,
+      "adaptive": true,
+      "train_seconds": 0.38728469999841764,
+      "va_correct": 9757,
+      "te_correct": 9779
+    },
+    {
+      "seed": 1,
+      "adaptive": false,
+      "train_seconds": 0.3682096999982605,
+      "va_correct": 9743,
+      "te_correct": 9785
+    },
+    {
+      "seed": 2,
+      "adaptive": true,
+      "train_seconds": 0.41771760000119684,
+      "va_correct": 9765,
+      "te_correct": 9777
+    },
+    {
+      "seed": 2,
+      "adaptive": false,
+      "train_seconds": 0.34676979999858304,
+      "va_correct": 9779,
+      "te_correct": 9775
+    }
+  ]
+}

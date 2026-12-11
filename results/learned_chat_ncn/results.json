@@ -1,0 +1,75 @@
+{
+  "parameters": 500000,
+  "neurons": 142992,
+  "device": "cuda",
+  "corpus_sha256": "56f234d77b7dd1f005fd365bb17769cfe346c3c84295b69bc069c8ccb83be03d",
+  "train_turns": 36629,
+  "validation_smoothing_grid": {
+    "0.25": 6.379887661556213,
+    "1": 6.112863826433788,
+    "4": 5.97780121341274,
+    "16": 5.928088275142906,
+    "64": 5.91586548738848
+  },
+  "valid": {
+    "turns": 5712,
+    "targets": 84665,
+    "unknown_rate": 0.011740388590326582,
+    "bits_per_token": {
+      "unigram": 8.060198563146752,
+      "local_only": 5.913617811985016,
+      "topic_only": 5.91586548738848,
+      "true_prompt": 5.847106909143261,
+      "shifted_prompt": 5.920660751623556
+    }
+  },
+  "test": {
+    "turns": 5242,
+    "targets": 78835,
+    "unknown_rate": 0.011936322699308683,
+    "bits_per_token": {
+      "unigram": 8.091852015912046,
+      "local_only": 5.93877016582955,
+      "topic_only": 5.941241998347734,
+      "true_prompt": 5.875460923315354,
+      "shifted_prompt": 5.954624242008771
+    }
+  },
+  "probes": [
+    {
+      "prompt": "Hello, how are you?",
+      "reply": "Oh no! How did you get?",
+      "exact_training_reply": false
+    },
+    {
+      "prompt": "I lost my job yesterday.",
+      "reply": "Oh no! I would be too, you may have a job lined up?",
+      "exact_training_reply": false
+    },
+    {
+      "prompt": "I just adopted a puppy!",
+      "reply": "Well at least you can take it to a new puppy it must have been terrible. Have you ever.",
+      "exact_training_reply": false
+    },
+    {
+      "prompt": "I feel nervous about my exam.",
+      "reply": "I'm sure they will be fine.",
+      "exact_training_reply": false
+    },
+    {
+      "prompt": "My friend forgot my birthday.",
+      "reply": "Oh no! What happened?",
+      "exact_training_reply": true
+    },
+    {
+      "prompt": "What should I cook tonight?",
+      "reply": "That is definitely something to be proud of.",
+      "exact_training_reply": true
+    }
+  ],
+  "generation_check": {
+    "n": 64,
+    "distinct": 64,
+    "exact_training_reply": 7
+  }
+}

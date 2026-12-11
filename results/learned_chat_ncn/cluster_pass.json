@@ -1,0 +1,72 @@
+{
+  "parameters": 500000,
+  "neurons": 142992,
+  "device": "cuda",
+  "corpus_sha256": "56f234d77b7dd1f005fd365bb17769cfe346c3c84295b69bc069c8ccb83be03d",
+  "train_turns": 36629,
+  "validation_smoothing_grid": {
+    "1": 7.249305163952413,
+    "4": 6.867652888276571,
+    "16": 6.6270644903646625,
+    "64": 6.530162787035046
+  },
+  "valid": {
+    "turns": 5712,
+    "targets": 84665,
+    "unknown_rate": 0.011740388590326582,
+    "bits_per_token": {
+      "unigram": 8.060198563146752,
+      "local_only": 6.499725833706584,
+      "true_prompt": 6.530162787035046,
+      "shifted_prompt": 6.5379144714636395
+    }
+  },
+  "test": {
+    "turns": 5242,
+    "targets": 78835,
+    "unknown_rate": 0.011936322699308683,
+    "bits_per_token": {
+      "unigram": 8.091852015912046,
+      "local_only": 6.528234379607557,
+      "true_prompt": 6.558481097638795,
+      "shifted_prompt": 6.568856910378398
+    }
+  },
+  "probes": [
+    {
+      "prompt": "Hello, how are you?",
+      "reply": "That is a very hard time with the kids.",
+      "exact_training_reply": false
+    },
+    {
+      "prompt": "I lost my job yesterday.",
+      "reply": "I am sorry to hear that.",
+      "exact_training_reply": true
+    },
+    {
+      "prompt": "I just adopted a puppy!",
+      "reply": "Oh nice. What are some of your favorites?",
+      "exact_training_reply": false
+    },
+    {
+      "prompt": "I feel nervous about my exam.",
+      "reply": "Oh my goodness, I am sure it is.",
+      "exact_training_reply": false
+    },
+    {
+      "prompt": "My friend forgot my birthday.",
+      "reply": "That's great. I hate it when that happens. I hope you have a great time!",
+      "exact_training_reply": false
+    },
+    {
+      "prompt": "What should I cook tonight?",
+      "reply": "I would love to have a good reason to do that.",
+      "exact_training_reply": false
+    }
+  ],
+  "generation_check": {
+    "n": 64,
+    "distinct": 63,
+    "exact_training_reply": 8
+  }
+}
