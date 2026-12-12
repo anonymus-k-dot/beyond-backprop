@@ -10,6 +10,8 @@ GUARDED_VARIANTS = ("guarded", "prototype", "guarded_prototype",
                     "shuffled_prototype", "guarded_shuffled_prototype")
 GRAPH_PROTOTYPES = ("recursive_prototype", "flat_graph_prototype",
                     "random_parent_prototype", "recursive_shuffled_prototype")
+# Keep the P32 method inventory unchanged when replaying that benchmark.
+FLAT_CONTROLS = ("flat_shuffled_prototype", "flat_random_direction")
 
 
 def pixels(images):
@@ -55,7 +57,11 @@ def gain(design, h, residual, inv):
 
 def scaffold(images, model):
     u = pixels(images) @ model["projection"]
-    return torch.cat([torch.ones_like(u[:, :1]), (u - model["mean"]) / model["scale"]], 1)
+    features = (u - model["mean"]) / model["scale"]
+    strength = model.get("sketch_strength", 1.0)
+    if strength != 1.0:
+        features = features * strength
+    return torch.cat([torch.ones_like(u[:, :1]), features], 1)
 
 
 def chart_for(base, activations, parents):
@@ -77,9 +83,13 @@ def prototype_batch(chart, residual, noise, permutation=None):
     if permutation is not None:
         requests = requests[permutation]
     direction = F.normalize(chart[:, 1:].T @ requests, dim=0)
+    return cosine_batch(chart, direction)
+
+
+def cosine_batch(chart, direction):
     # For unit vectors x and u, a gate 1 - x.u with displacement 1
     # makes the crossing emit the positive part of cosine similarity.
-    bias = chart.new_ones(1, PROPOSALS)
+    bias = chart.new_ones(1, direction.shape[1])
     a = torch.cat((bias, -direction))
     d = torch.cat((bias, torch.zeros_like(direction)))
     raw = crossing(chart @ a, chart @ d)
@@ -94,9 +104,12 @@ def graph_proposals(pixels_base, cache, residual, noise, variant, seed, step):
         rng = torch.Generator().manual_seed(320000 + 32 * seed + step)
         ids = list(cache)
         parents = [ids[i] for i in torch.randperm(len(ids), generator=rng)[:MAX_PARENTS].tolist()]
-    elif variant != "flat_graph_prototype":
+    elif variant == "flat_random_direction":
+        direction = F.normalize(noise(pixels_base.shape[1] - 1, PROPOSALS), dim=0)
+        return dict(parents=[]), cosine_batch(pixels_base, direction)
+    elif variant not in ("flat_graph_prototype", "flat_shuffled_prototype"):
         parents = select_parents(cache, residual)
-    if variant == "recursive_shuffled_prototype":
+    if variant in ("recursive_shuffled_prototype", "flat_shuffled_prototype"):
         rng = torch.Generator(device=residual.device).manual_seed(310000 + 32 * seed + step)
         permutation = torch.randperm(len(residual), generator=rng, device=residual.device)
     chart = pixels_base
@@ -154,10 +167,14 @@ def propose(chart, residual, noise, variant, seed, step):
 
 
 @torch.inference_mode()
-def fit(images, labels, seed, variant="ncn", *, max_births=None):
-    """Fit an image graph. Use max_births=1 to replay its first proposal round."""
-    if variant not in VARIANTS + GUARDED_VARIANTS + GRAPH_PROTOTYPES:
+def fit(images, labels, seed, variant="ncn", *, max_births=None, sketch_strength=1.0):
+    """Fit an image graph. Flat prototypes can attenuate standardized random features."""
+    if variant not in VARIANTS + GUARDED_VARIANTS + GRAPH_PROTOTYPES + FLAT_CONTROLS:
         raise ValueError(f"Unknown NCN variant {variant}")
+    if not isinstance(sketch_strength, (int, float)) or not 0 <= sketch_strength <= 1:
+        raise ValueError("sketch_strength must be between 0 and 1")
+    if sketch_strength != 1 and variant not in ("flat_graph_prototype", *FLAT_CONTROLS):
+        raise ValueError("Only flat graph prototypes support changing sketch_strength")
     if max_births is None:
         max_births = MAX_BIRTHS
     if not isinstance(max_births, int) or max_births < 0:
@@ -170,13 +187,15 @@ def fit(images, labels, seed, variant="ncn", *, max_births=None):
     u = pixels(images) @ proj
     model = dict(version=1, variant=variant, projection=proj, mean=u.mean(0),
                  scale=u.std(0, unbiased=False).clamp_min(.01), nodes=[])
+    if sketch_strength != 1:
+        model["sketch_strength"] = float(sketch_strength)
     base = scaffold(images, model)
     y = F.one_hot(labels.long(), 10).double()
     if variant in GUARDED_VARIANTS:
         from ncn.guarded import construct_guarded
         return construct_guarded(model, base, images, y, gen, seed, max_births)
     pixel_inputs = None
-    if variant in GRAPH_PROTOTYPES:
+    if variant in GRAPH_PROTOTYPES + FLAT_CONTROLS:
         model["pixel_mean"] = pixels(images).mean(0)
         pixel_inputs = prototype_chart(images, model["pixel_mean"])
     return construct(model, base, y, noise, seed, pixels_base=pixel_inputs, max_births=max_births)

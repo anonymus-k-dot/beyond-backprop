@@ -29,7 +29,7 @@ Last updated December 12, 2026.
 | Language and noise | Example-trained and compiled models are available in the shared chat. Noise-only English meaning accuracy was 6.25% on 16 choices. [Evidence](RESULTS.md#language-programmed-weights-and-the-noise-test) |
 | First-neuron generalization | The original lost 1.33 points at 80 labels in the initial diagnostic. Flat prototypes gained 1.13 points in the subsequent replication and 1.39 on the additional pools. |
 | Recursive prototypes | Seven methods, 532 fits. On the new pools the flat graph reached 74.27% versus 73.36% with parents. Keep the flat reference. [Results](RESULTS.md#did-recursion-improve-the-prototype) |
-| Random input features | Removing them helped at 80 labels and hurt at 640 on the reused replication split. [Diagnostic and next experiment](next.md) |
+| Random input features | On the P36 split, switching them off at 80 labels gained 2.34 points. Keep them at 640. [Results and next experiment](next.md) |
 | Repo | Local Git repository with [origin](https://github.com/anonymus-k-dot/beyond-backprop). P8 covers only the initial publication. |
 | LinkedIn posts | Drafted in a chat session only. Not posted, not saved in the repo. |
 | Active work | None. |
@@ -52,6 +52,16 @@ to win somewhere: higher accuracy, less compute, or something backprop can't do"
 ## Plan log
 
 Newest first.
+
+### P36 — Can training labels choose the strength of the random input features?
+
+Before measuring any P36 outcomes, freeze the following design. Use MNIST and Fashion-MNIST training data, P14 pools 1–4 rows 320:448 reshaped into eight balanced 640-image pools (seeds 30–37). Take the first 80 labels of each for the smaller budget. Evaluate on rows 448:512 (2,560 images per dataset). Save indices and reject overlaps with earlier NCN partitions, including the admission reserve. Older non-NCN experiments used the wider MNIST training set.
+
+For the flat graph multiply the 32 standardized input columns by 0, 0.25, 0.5 or 1. Keep the intercept, normalized prototype pixels, seeds, growth and pruning unchanged. Select by minimum mean squared score error in four balanced training folds, breaking ties toward smaller strengths. Rebuild all statistics and nodes inside each fold, then refit on all training rows. Record synchronized fitting time including selection, peak extra GPU memory, live units and evaluation metrics.
+
+Compare to full strength, zero strength and the simple budget rule (0 at 80, 1 at 640). Run shuffled requests, random unit directions and ten class means at the budget rule's strength, without tuning them. Require at least +2 points mean accuracy at 80 labels versus full strength, gains on both datasets and lower mean squared score error there. Allow at most 0.5 points loss per dataset at 640. If both policies pass, prefer the simple rule unless selection adds more than 0.5 points averaged equally across all four settings. Leave the historical default unchanged. Treat counts as descriptive because pools share evaluation rows.
+
+The [budget rule](../ncn/adaptive.py) passed. Its 80-label mean rose from 68.01% to 70.35%, with lower squared error in all 16 pairs. Four-fold selection lost 0.596 points on Fashion-MNIST at 640, exceeding the allowed 0.5. All 32 budget fits reproduced the corresponding fixed configurations. Four budget and four selected-strength checkpoints replayed every evaluation prediction on CPU. [Analysis](next.md) · [Per-fit records](../results/ncn/adaptive/results.json) · [Offline verification](../benchmarks/verify_adaptive.py)
 
 ### P35 — Find the next NCN comparison
 
@@ -378,7 +388,7 @@ Anyone continuing should know these before quoting results:
 
 ## Next steps (prioritised)
 
-1. **Test random input strength and isolate the prototype mechanism.** Follow the [P35 decision and evaluation plan](next.md) before expanding the [external comparisons](RESULTS.md#research-claim-and-next-experiment).
+1. **Find where random features start helping.** Test intermediate label counts and separate growth effects from readout effects using the [P36 follow-up](next.md#next-experiment). Then expand the [external comparisons](RESULTS.md#research-claim-and-next-experiment).
 2. **Literature check for MCN**, especially DeepAFL and SAFLe (arXiv 2512.03336), before any
    novelty claim.
 3. **Raise MCN's accuracy ceiling** (~94% at H=256): add a diversity term to direction choice;

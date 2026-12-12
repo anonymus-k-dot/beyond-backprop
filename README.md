@@ -6,14 +6,15 @@ The strongest NCN in the [final image comparison](docs/RESULTS.md#did-recursion-
 
 [Results and limitations](docs/RESULTS.md) · [Research paper](docs/NCN_PAPER.md) · [Experiment log](docs/plan.md)
 
-**Next question** — How much should the classifier rely on random input features? In a [development comparison](docs/next.md), disabling them gained 3.35 percentage points at 80 labels and lost 1.25 at 640. The next test will vary their strength on a separate partition. The reference model remains unchanged.
+**Low-label update** — In a [separate comparison](docs/next.md), disabling the random input features at 80 labels improved mean accuracy from **68.01% to 70.35%**. At 640 labels the same policy retains the full model and its **80.71%** accuracy. Compare methods within each study because the partitions differ.
 
 ## Quick start
 
-From the repository root, check the 532 archived fits and 132 overlapping baselines with Python alone.
+From the repository root, check the P32 graph comparison and P36 input-strength decision with Python alone.
 
 ```powershell
 python verify_ncn_results.py
+python -m benchmarks.verify_adaptive
 ```
 
 For the models and tests, use Python 3.11 and install the dependencies in a virtual environment.
@@ -23,18 +24,18 @@ python -m pip install -r requirements.txt
 python -m unittest discover -q
 ```
 
-## Use the reference model
+## Use the budget rule
 
 Supply floating-point images shaped `[N, 28, 28]` scaled to [0, 1] and integer labels from 0 to 9. Keep evaluation images out of fitting. The default `variant="ncn"` reproduces the original inverse.
 
 ```python
 import ncn
 
-model, trace = ncn.fit(train_images, train_labels, seed=0, variant="flat_graph_prototype")
+model, trace = ncn.fit_budgeted(train_images, train_labels, seed=0)
 predictions = ncn.scores(model, test_images).argmax(dim=1)
 ```
 
-The [first-neuron study](docs/NCN_PAPER.md#47-can-we-prevent-the-first-neuron-loss) explains the prototype and guarded variants. See the [image methods](docs/NCN.md) for the original and spatial networks.
+The rule disables the 32 random inputs at exactly 80 labels. Other counts use the full-strength reference, `ncn.fit(train_images, train_labels, seed=0, variant="flat_graph_prototype")`. Only balanced pools of 80 and 640 labels were tested. The [first-neuron study](docs/NCN_PAPER.md#47-can-we-prevent-the-first-neuron-loss) explains the prototype and guarded variants. See the [image methods](docs/NCN.md) for the original and spatial networks.
 
 ## Reproduce the comparison
 
@@ -43,6 +44,8 @@ These runs require CUDA-enabled PyTorch. Missing MNIST and Fashion-MNIST data do
 ```powershell
 python -m benchmarks.ncn_guarded_benchmark --out scratch/ncn_guarded
 python -m benchmarks.ncn_recursive_benchmark --out scratch/ncn_recursive
+python -m benchmarks.ncn_adaptive --out scratch/ncn_adaptive
+python -m benchmarks.ncn_adaptive --out scratch/ncn_adaptive --replay-budget
 ```
 
 ## Explore the repository

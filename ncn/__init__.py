@@ -6,3 +6,4 @@ from .core import (
     pixels, preimage, propose, prototype_batch, prototype_chart, readout,
     removable, rms, scaffold, scores, scores_from_base, select_parents, solve_birth,
 )
+from .adaptive import fit_adaptive, fit_budgeted
