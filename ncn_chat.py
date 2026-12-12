@@ -1,5 +1,6 @@
 """Shared terminal chat for NCN models. Run from any directory by script path."""
 import argparse
+import sys
 from dataclasses import dataclass
 from typing import Callable, Protocol
 
@@ -29,6 +30,11 @@ def learned_chat():
     return LearnedChat()
 
 
+def completion():
+    from demos.word_generation import Completion
+    return Completion()
+
+
 def noise_chat():
     from demos.noise_chat_ncn import NoiseChat
     return NoiseChat()
@@ -51,7 +57,8 @@ def dictionary():
 
 MODELS = {
     "noise-chat": ModelSpec("500k weight-scripted English chat. Say hello or tell me about yourself.", noise_chat),
-    "learned-chat": ModelSpec("Example-learned English replies. Type a message to begin.", learned_chat),
+    "learned-chat": ModelSpec("500k English dialogue. Tell me about your day or type /use text.", learned_chat),
+    "text": ModelSpec("500k English completion. Enter a sentence beginning, e.g. I went to the park", completion),
     "transformer": ModelSpec("500k NCN-written English chat Transformer. Say hello or pick a topic.", transformer),
     "weather": ModelSpec("One-hour temperature estimate. Type 'forecast' to begin.", weather),
     "conversation": ModelSpec("Talk about names, places and facts remembered this session.", conversation),
@@ -105,22 +112,32 @@ class Interface:
 
 
 if __name__ == "__main__":
+    if not sys.stdout.isatty():
+        sys.stdout.reconfigure(encoding="utf-8")
+    if not sys.stdin.isatty():
+        sys.stdin.reconfigure(encoding="utf-8")
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--model", choices=MODELS, default="weather")
+    parser.add_argument("--model", choices=MODELS, default="learned-chat")
+    parser.add_argument("--say", action="append", help="Run a turn and exit. Repeat for a conversation.")
+    parser.add_argument("--show-source", action="store_true", help="Label generated replies and session operations")
     args = parser.parse_args()
     ui = Interface(args.model)
     try:
-        print(HELP)
-        print(ui.select(args.model))
+        if not args.say:
+            print(HELP)
+            print(ui.select(args.model))
+        turns = iter(args.say) if args.say else None
         while True:
             try:
-                message = input(f"[{ui.active}] You> ")
-            except (KeyboardInterrupt, EOFError):
+                message = next(turns) if turns else input(f"[{ui.active}] You> ")
+            except (KeyboardInterrupt, EOFError, StopIteration):
                 break
             answer = ui.handle(message)
             if answer is None:
                 break
             if answer:
-                print(answer)
+                source = getattr(ui.sessions[ui.active], "last_source", None)
+                label = f"[{source or ui.active}] " if args.show_source and not message.strip().startswith("/") else ""
+                print(label + answer)
     finally:
         ui.close()

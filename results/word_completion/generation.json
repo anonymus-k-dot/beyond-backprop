@@ -1,0 +1,26 @@
+{
+  "legacy": {
+    "count": 64,
+    "distinct": 64,
+    "ended": 62,
+    "repeated_bigram": 1,
+    "exact_train_turn": 5,
+    "median_ms": 93.4
+  },
+  "beam": {
+    "count": 64,
+    "distinct": 47,
+    "ended": 64,
+    "repeated_bigram": 0,
+    "exact_train_turn": 41,
+    "median_ms": 48.42
+  },
+  "completion": {
+    "count": 64,
+    "distinct": 63,
+    "ended": 64,
+    "repeated_bigram": 0,
+    "exact_train_turn": 0,
+    "median_ms": 79.63
+  }
+}

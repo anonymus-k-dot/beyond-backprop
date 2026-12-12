@@ -1,0 +1,34 @@
+{
+  "parameters": 500000,
+  "train_turns": 36629,
+  "validation_grid": {
+    "0.25": 7.000059288081444,
+    "1": 6.7134864802871945,
+    "4": 6.5700840696787886,
+    "16": 6.51812026679484,
+    "64": 6.504859537887008
+  },
+  "corpus_sha256": "56f234d77b7dd1f005fd365bb17769cfe346c3c84295b69bc069c8ccb83be03d",
+  "device": "cuda",
+  "torch_version": "2.14.0+cu130",
+  "valid": {
+    "listener": {
+      "targets": 115699,
+      "bits_per_token": 7.594829496815746
+    },
+    "speaker": {
+      "targets": 115699,
+      "bits_per_token": 6.504859537887008
+    }
+  },
+  "test": {
+    "listener": {
+      "targets": 116500,
+      "bits_per_token": 7.578323522374689
+    },
+    "speaker": {
+      "targets": 116500,
+      "bits_per_token": 6.602674008888565
+    }
+  }
+}

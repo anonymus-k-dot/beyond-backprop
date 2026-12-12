@@ -141,7 +141,7 @@ def encode_examples(net, pairs, vocab, device):
     return [np.concatenate(v) for v in zip(*parts)], data[:,3], ends
 
 
-def fit(pairs, device):
+def fit(pairs, device, *, vocabulary=None):
     from sklearn.cluster import MiniBatchKMeans
     from sklearn.decomposition import TruncatedSVD
     from sklearn.feature_extraction.text import TfidfVectorizer
@@ -152,8 +152,9 @@ def fit(pairs, device):
         freq.update(user)
         freq.update(reply)
         df.update(set(user))
-    tokens = ["<unk>", "<start>", "<end>"]+[w for w,_ in freq.most_common(V-3)]
-    if len(tokens)!=V:
+    tokens = (["<unk>", "<start>", "<end>"]+[w for w,_ in freq.most_common(V-3)]
+              if vocabulary is None else list(vocabulary))
+    if len(tokens)!=V or len(set(tokens))!=V or tokens[:3] != ["<unk>", "<start>", "<end>"]:
         raise ValueError("Not enough distinct training words for the declared architecture")
     vocab = {w:i for i,w in enumerate(tokens)}
     net = WordTransformer().to(device)
@@ -333,18 +334,45 @@ class Decoder:
         return max(candidates)[1]
 
 
+def load_decoder(path):
+    """Load one sparse word model on CPU without its training archive."""
+    ckpt = torch.load(path, map_location="cpu", weights_only=True)
+    net = WordTransformer().eval()
+    net.load_state_dict(ckpt["weights"])
+    decoder = Decoder(net, ckpt["tokens"])
+    decoder.topic_strength = ckpt["topic_strength"]
+    return decoder
+
+
 class LearnedChat:
-    def __init__(self, seed=0, path=OUT/"model.pt"):
-        ckpt = torch.load(path,map_location="cpu",weights_only=True)
-        net = WordTransformer().eval()
-        net.load_state_dict(ckpt["weights"])
-        self.decoder = Decoder(net,ckpt["tokens"])
-        self.decoder.topic_strength = ckpt["topic_strength"]
+    def __init__(self, seed=0, path=OUT/"model.pt", *, legacy=False):
+        from demos.word_generation import Session
+        self.decoder = load_decoder(path)
         self.rng = np.random.default_rng(seed)
         self.previous = ""
+        self.legacy = legacy
+        self.session = Session()
+        self.recent = []
+        self.last_source = None
 
     def reply(self, text):
-        result = self.decoder.generate(self.previous,text,self.rng)
+        from demos.word_generation import sentence
+        text = text.strip()
+        if not text:
+            return ""
+        if self.legacy:
+            result = self.decoder.generate(self.previous,text,self.rng)
+            self.last_source = "legacy"
+        else:
+            result = self.session.answer(text)
+            if result is not None:
+                self.last_source = "session"
+                return result
+            tokens = sentence(self.decoder, "", text, self.previous, self.rng,
+                              limit=10, width=32, chat=True, avoid=self.recent)
+            result = surface(tokens)
+            self.last_source = "generated"
+            self.recent = (self.recent + [result])[-4:]
         self.previous = result
         return result
 
@@ -402,7 +430,7 @@ def experiment(archive, out):
     grid = {s:float(-np.log2(calibration.event_prob(keys,y,topic_strength=s)).mean()) for s in (.25,1,4,16,64)}
     strength = min(grid,key=grid.get)
     torch.save(dict(weights=model.state_dict(), tokens=tokens,topic_strength=strength),out/"model.pt")
-    chat = LearnedChat(path=out/"model.pt")
+    chat = LearnedChat(path=out/"model.pt", legacy=True)
     report = dict(parameters=params, neurons=CELLS, device=device, corpus_sha256=DIGEST,
                   train_turns=len(splits["train"]),validation_smoothing_grid=grid)
     for split in ("valid","test"):

@@ -12,6 +12,19 @@ The strongest NCN in the [final image comparison](docs/RESULTS.md#did-recursion-
 
 ## Quick start
 
+### Generate English text offline
+
+With the dependencies installed, run the 500,000-parameter speaker model from the repository root. The [checkpoint](results/word_completion/model.pt) is included.
+
+```powershell
+python -m demos.word_generation "I went to the park"
+python ncn_chat.py --model text
+```
+
+The first command produced “I went to the park and read a book.” The second opens a prompt for repeated completions. For dialogue, run `python ncn_chat.py`. Type `/use text` to switch to completion or `/use weather` for the previous CLI default. See [examples, training and limitations](docs/chat.md#generate-english-text).
+
+### Check the image experiments
+
 From the repository root, check the P32 graph comparison and P36 input-strength decision with Python alone.
 
 ```powershell

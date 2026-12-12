@@ -1,5 +1,7 @@
 # Text NCN
 
+For the 500,000-parameter word generator, start with [English completion and dialogue](chat.md#generate-english-text). The byte-level Shakespeare and authored grammar experiments are described below.
+
 ## Conversational NCN
 
 The conversational model supports short English exchanges about names, friends, places of residence and origin, likes, favorites and definitions. It can ask for missing information, take a short answer, recall a previous topic, correct a fact, forget a supported fact or summarize a person's facts. For a supported relationship question such as “Where does my friend live?” it can follow two links in the current session. It also handles greetings and a small set of social exchanges. Names and factual values can contain words outside its fixed output vocabulary.

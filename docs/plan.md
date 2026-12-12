@@ -54,6 +54,14 @@ to win somewhere: higher accuracy, less compute, or something backprop can't do"
 
 Newest first.
 
+### P41 — Make the 500,000-parameter English generator usable
+
+Target the example-trained word model. Preserve the original checkpoint and sampler as a baseline. Add prompt continuation, complete-sentence decoding, a direct command and session-local recall for explicit facts. Keep neural generation separate from authored dialogue operations. Compare the old and new decoders on fixed unseen-by-training conversation prompts, check termination, repetitions, exact training matches, latency and sample quality. Keep the training route gradient-free and report any additional state.
+
+The listener network tends to append sympathetic questions even to narrative prefixes. Fit a separate 500k checkpoint on the speaker side of the training conversations, using earlier dialogue as context. Use it independently for continuation. Evaluate next-token loss with the original listener vocabulary and the same sequence targets. Benchmark chat on the first 64 test conversation starters. These are development comparisons because P29 already inspected these splits.
+
+Completed the [speaker checkpoint](../results/word_completion/model.pt), batched decoding and CLI. On 116,500 speaker targets the new checkpoint scored 6.603 bits/token versus 7.578 for the listener. All 64 completion probes ended in punctuation, with 63 distinct outputs. Listener beam search was faster but reproduced 41 training replies exactly. Keep the original sampler for comparisons. [Evidence and limitations](chat.md#training-and-evaluation)
+
 ### P40 — Can NCN use the stronger patch representation?
 
 Post-hoc diagnostic after P39. Reuse its 80- and 640-label pools and evaluation rows. Freeze the independent patch templates from the existing baseline. Center the raw local similarities on training means and normalize each example. Grow up to 32 flat NCN prototypes on those vectors with no direct random inputs. Compare matched residuals with shuffled requests, ordinary ridge on the same normalized vectors (sum-loss penalty 0.6), the P39 hybrid and the original quantile-expanded patch classifier. Extract each pool's similarities once for all new methods. Treat all results as exploratory.

@@ -2,7 +2,55 @@
 
 Run the commands from the repository root. See the [research paper](NCN_PAPER.md) for the distinction between learned models, authored programs and noise controls.
 
+## Generate English text
+
+Use the **speaker** model to finish a sentence or the **listener** model to reply to a message. Each has 500,000 frozen neural scalars. They are separate checkpoints and the two tasks run independently. Both work offline after installing the repository dependencies. Inference needs neither the training archive nor a GPU.
+
+```powershell
+python -m demos.word_generation "I went to the park"
+python -m demos.word_generation "Yesterday I" --sentences 2 --seed 7 --temperature 0.7 --max-tokens 30
+python ncn_chat.py --model text
+```
+
+The generator preserves the input prefix. With the included [speaker checkpoint](../results/word_completion/model.pt) and default seed, the first example completed as “I went to the park and read a book.” Another run completed “I felt nervous about” with “going back to school.” Outputs vary with the seed. Temperature controls search randomness, with zero selecting deterministically. The limit counts new words and punctuation. Use 1–8 sentences and 5–128 new tokens, allowing at least five per sentence. Search stops after at most 32 tokens per sentence.
+
+This small English word model works best on short personal experiences. It can mix tenses, invent details, lose track of a subject or produce an awkward fragment. Punctuation alone does not establish coherence. Each prefix in interactive text mode starts a new generation.
+
 ## Shared model chat
+
+```powershell
+python ncn_chat.py --show-source
+python ncn_chat.py --show-source --say "My name is Ali." --say "I have a job interview tomorrow." --say "What is my name?"
+```
+
+The CLI opens the learned listener. Type `/use text` for sentence completion, `/use learned-chat` to return, `/reset` to clear the active session, and `/quit` to exit. `--show-source` labels neural replies as `generated` and authored operations as `session`. Explicit names, locations, preferences, corrections and greetings use the existing dialogue parser and session-local facts. Facts disappear on reset or exit. The network's weights do not change during a conversation. The Python `Interface()` constructor retains its weather default for compatibility.
+
+### Training and evaluation
+
+The [speaker trainer](../benchmarks/train_completion.py) fits the same sparse word architecture on 36,629 speaker turns from the EmpatheticDialogues training partition. It reuses the listener vocabulary, and context comes only from the preceding listener turn if one exists. The reply following the target is excluded. Training uses clustering, counts and analytical crossing displacements without backpropagation. Each checkpoint also stores the vocabulary, sparse integer destinations and the validation-selected smoothing setting. No external text index is used at generation time.
+
+The [decoder](../demos/word_generation.py) evaluates several suffixes together, scores sentence endings, blocks repeated word pairs, and uses authored lexical and punctuation heuristics. It uses the learned word distributions to choose content. In completion mode the supplied prefix provides both local history and topical cues. It can reuse common phrases from training.
+
+On 116,500 test speaker targets, the [teacher-forced comparison](../results/word_completion/results.json) gave **6.603 bits/token** for the speaker model and **7.578** for the listener. Both received identical vocabulary, ground-truth preceding words and prior listener turns, with the same topic-based scoring method and no lexical tilt. These numbers measure a different task from listener reply prediction below.
+
+The [generation check](../results/word_completion/generation.json) used 64 test conversation starters. For completion it supplied only the first four tokens of each starter. The two chat decoders received the entire starter, with session rules disabled. Each chat turn used its own seed, while completion used seed zero. Times are single-machine medians after model load.
+
+| Mode | Distinct | Final punctuation | Repeated word pair | Exact training turn | Median latency |
+|---|---:|---:|---:|---:|---:|
+| Original listener sampler | 64 | 62 | 1 | 5 | 93 ms |
+| Listener beam search | 47 | 64 | 0 | 41 | 48 ms |
+| Speaker completion | 63 | 64 | 0 | 0 | 80 ms |
+
+The listener's shorter answers are often generic or unrelated. Many common replies match complete training turns. The exact-match check uses tokenized whole turns, including the provided prefix for completion. It cannot detect partial copying. These are development checks on a previously inspected split. No human relevance rating was performed.
+
+To reproduce, place the original archive at `data/empatheticdialogues.tar.gz` using the download command below. The trainer writes a separate checkpoint in scratch. The benchmark evaluates the bundled checkpoints and saves aggregate counts and local samples in scratch.
+
+```powershell
+python -m benchmarks.train_completion --out scratch/word_completion
+python -m demos.word_generation "Yesterday I" --model scratch/word_completion/model.pt
+python -m benchmarks.word_generation --out scratch/word_check
+python -m unittest tests.test_learned_chat_ncn tests.test_word_generation
+```
 
 ### Testing the 500,000-parameter chat models
 
@@ -12,7 +60,7 @@ The English writer starts with the seeded noise-chat network and rewrites its si
 
 The noise-only control instantiates the same 250-wide, 500-cell crossing Transformer as the authored model. It draws all six matrices from seeded Gaussian noise and reads and writes printable characters. Its constructor receives only a seed and device. The evaluation compares the model's likelihood for the correct assignment of two replies to two prompts against the swapped assignment. Across 32 seeds and eight fixed prompt pairs it chose the correct assignment 48.44% of the time (chance 50%). Its mean loss was 7.225 bits per character against 6.570 for uniform guesses, averaging equally over the test replies. This small experiment tests random initialization in this architecture. Reproduce with `python -m benchmarks.evaluate_noise_chat`. [Noise-only results](../results/noise_chat_ncn/results.json)
 
-The example-trained model uses 36,629 listener turns from EmpatheticDialogues. Its 500,000 frozen scalars comprise 1,024 attention coefficients, 16,384 word priors and salience values, 196,608 word-to-topic scores and two coefficients for each of 142,992 crossing units. The checkpoint also stores the vocabulary, sparse connection destinations and smoothing setting. Four fixed attention heads read three previous reply words and a topic ID. Word associations between speakers give extra probability to continuations related to the prompt. Training uses counts, clustering and analytical weight writes. Generation samples and ranks 16 candidate replies. The previous assistant turn supplies limited context. [Dataset and authors](https://github.com/facebookresearch/EmpatheticDialogues) · [Implementation](../demos/learned_chat_ncn.py)
+The example-trained model uses 36,629 listener turns from EmpatheticDialogues. Its 500,000 frozen scalars comprise 1,024 attention coefficients, 16,384 word priors and salience values, 196,608 word-to-topic scores and two coefficients for each of 142,992 crossing units. The checkpoint also stores the vocabulary, sparse connection destinations and smoothing setting. Four fixed attention heads read three previous reply words and a topic ID. Word associations between speakers give extra probability to continuations related to the prompt. Training uses counts, clustering and analytical weight writes. The original sampler, available as `LearnedChat(legacy=True)`, ranks 16 candidate replies. The previous assistant turn supplies limited context. [Dataset and authors](https://github.com/facebookresearch/EmpatheticDialogues) · [Implementation](../demos/learned_chat_ncn.py)
 
 On 78,835 test token targets, loss was 5.875 bits per token with the correct prompt, 5.939 with prompt information disabled and 5.955 with context rotated across turns. A reply unigram scored 8.092. These scores measure next-token probabilities before sampling and reranking. On 64 first-turn test prompts, all 64 outputs were distinct and seven matched a complete training reply after tokenization. The model sometimes asks a relevant follow-up and sometimes gives an unrelated or unfinished reply. The test split was inspected during development. [Checkpoint](../results/learned_chat_ncn/model.pt) · [Results and example replies](../results/learned_chat_ncn/results.json)
 
@@ -33,7 +81,7 @@ The parser proposes eligible dialogue actions and binds variable text. Attention
 
 Rebuild with `python -m demos.transformer_chat_ncn`. Tests check the exact frozen parameter count, checkpoint replay, every compiled emission state, causal masking, disabling attention, topic-key ablation, chat recall and reset. [Compiler and model](../demos/transformer_chat_ncn.py) · [Checkpoint](../results/transformer_chat_ncn/model.pt) · [Tests](../tests/test_transformer_chat_ncn.py)
 
-Run `python ncn_chat.py` from the repository root, or pass the full path to that script from any directory. The weather model opens by default. Type `/models`, `/use dictionary`, or `/use conversation` to explore the shared interface. Switching preserves each model's in-memory session until reset or exit. Future models can register a constructor and a description in `ncn_chat.MODELS`; an adapter implements `reply(message)` and optionally `close()`.
+Run `python ncn_chat.py --model weather` from the repository root, or pass the full path to that script from any directory. Type `/models`, `/use dictionary`, or `/use conversation` to explore the shared interface. Switching preserves each model's in-memory session until reset or exit. Future models can register a constructor and a description in `ncn_chat.MODELS`. An adapter implements `reply(message)` and optionally `close()`.
 
 For weather, enter `forecast 20 22 C` (one hour ago, now, same location) or type `forecast` for guided input. The model estimates 23 °C one hour from now. The assumed rule is $T_{next}=1.5T_{now}-0.5T_{previous}$, with zero intercept. On absolute-temperature inputs, two NCN crossing units compute the positive and negative parts of the hourly change; their signed difference recovers the change exactly. The readout adds half that change to the current reading. Celsius and Fahrenheit produce equivalent forecasts. The coefficients come from this assumption, with no fitted examples. Weather accuracy has not been measured. The two readings are inputs at prediction time. Regenerate the checkpoint with `python -m demos.weather_ncn`. [Model](../demos/weather_ncn.py) · [Weights](../results/weather_ncn/model.pt) · [Interface](../ncn_chat.py)
 
