@@ -1,0 +1,935 @@
+{
+  "split": "replication",
+  "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "torch_version": "2.14.0+cu130",
+  "runs": [
+    {
+      "dataset": "fashion",
+      "labels": 80,
+      "seed": 10,
+      "metrics": {
+        "flat": {
+          "test_error": 0.628929545248351,
+          "correct": 6665,
+          "total": 10240
+        },
+        "bare": {
+          "test_error": 0.5011551928286866,
+          "correct": 7035,
+          "total": 10240
+        },
+        "centroids_sketch": {
+          "test_error": 0.6348234852055721,
+          "correct": 6509,
+          "total": 10240
+        },
+        "centroids": {
+          "test_error": 0.5395009098690382,
+          "correct": 6690,
+          "total": 10240
+        }
+      },
+      "flat_units": 31,
+      "bare_units": 32
+    },
+    {
+      "dataset": "fashion",
+      "labels": 80,
+      "seed": 11,
+      "metrics": {
+        "flat": {
+          "test_error": 0.6776788339341477,
+          "correct": 6605,
+          "total": 10240
+        },
+        "bare": {
+          "test_error": 0.5391540737182466,
+          "correct": 6623,
+          "total": 10240
+        },
+        "centroids_sketch": {
+          "test_error": 0.661395138649139,
+          "correct": 6390,
+          "total": 10240
+        },
+        "centroids": {
+          "test_error": 0.5610637830571658,
+          "correct": 6189,
+          "total": 10240
+        }
+      },
+      "flat_units": 30,
+      "bare_units": 32
+    },
+    {
+      "dataset": "fashion",
+      "labels": 80,
+      "seed": 12,
+      "metrics": {
+        "flat": {
+          "test_error": 0.6290370327275572,
+          "correct": 6814,
+          "total": 10240
+        },
+        "bare": {
+          "test_error": 0.5139268894295379,
+          "correct": 7080,
+          "total": 10240
+        },
+        "centroids_sketch": {
+          "test_error": 0.6455935553551279,
+          "correct": 6586,
+          "total": 10240
+        },
+        "centroids": {
+          "test_error": 0.5673771342194309,
+          "correct": 6347,
+          "total": 10240
+        }
+      },
+      "flat_units": 32,
+      "bare_units": 32
+    },
+    {
+      "dataset": "fashion",
+      "labels": 80,
+      "seed": 13,
+      "metrics": {
+        "flat": {
+          "test_error": 0.6710486591573273,
+          "correct": 6410,
+          "total": 10240
+        },
+        "bare": {
+          "test_error": 0.536363687705534,
+          "correct": 6711,
+          "total": 10240
+        },
+        "centroids_sketch": {
+          "test_error": 0.6781830303699623,
+          "correct": 6410,
+          "total": 10240
+        },
+        "centroids": {
+          "test_error": 0.5651619889528877,
+          "correct": 6509,
+          "total": 10240
+        }
+      },
+      "flat_units": 32,
+      "bare_units": 32
+    },
+    {
+      "dataset": "fashion",
+      "labels": 80,
+      "seed": 14,
+      "metrics": {
+        "flat": {
+          "test_error": 0.6900288004119011,
+          "correct": 6565,
+          "total": 10240
+        },
+        "bare": {
+          "test_error": 0.49386946704246687,
+          "correct": 7102,
+          "total": 10240
+        },
+        "centroids_sketch": {
+          "test_error": 0.688568645380792,
+          "correct": 6397,
+          "total": 10240
+        },
+        "centroids": {
+          "test_error": 0.5327430976777507,
+          "correct": 6689,
+          "total": 10240
+        }
+      },
+      "flat_units": 32,
+      "bare_units": 32
+    },
+    {
+      "dataset": "fashion",
+      "labels": 80,
+      "seed": 15,
+      "metrics": {
+        "flat": {
+          "test_error": 0.6609585327040337,
+          "correct": 6732,
+          "total": 10240
+        },
+        "bare": {
+          "test_error": 0.4990020798249347,
+          "correct": 7098,
+          "total": 10240
+        },
+        "centroids_sketch": {
+          "test_error": 0.7037002283204159,
+          "correct": 6419,
+          "total": 10240
+        },
+        "centroids": {
+          "test_error": 0.5370833856305316,
+          "correct": 6588,
+          "total": 10240
+        }
+      },
+      "flat_units": 32,
+      "bare_units": 32
+    },
+    {
+      "dataset": "fashion",
+      "labels": 80,
+      "seed": 16,
+      "metrics": {
+        "flat": {
+          "test_error": 0.6251426555663285,
+          "correct": 7002,
+          "total": 10240
+        },
+        "bare": {
+          "test_error": 0.5137921886426086,
+          "correct": 7132,
+          "total": 10240
+        },
+        "centroids_sketch": {
+          "test_error": 0.6345108628457097,
+          "correct": 6785,
+          "total": 10240
+        },
+        "centroids": {
+          "test_error": 0.5642100517881453,
+          "correct": 6363,
+          "total": 10240
+        }
+      },
+      "flat_units": 32,
+      "bare_units": 31
+    },
+    {
+      "dataset": "fashion",
+      "labels": 80,
+      "seed": 17,
+      "metrics": {
+        "flat": {
+          "test_error": 0.583113354001632,
+          "correct": 6876,
+          "total": 10240
+        },
+        "bare": {
+          "test_error": 0.5037614751471712,
+          "correct": 6844,
+          "total": 10240
+        },
+        "centroids_sketch": {
+          "test_error": 0.6169723867895576,
+          "correct": 6598,
+          "total": 10240
+        },
+        "centroids": {
+          "test_error": 0.5374560042850428,
+          "correct": 6610,
+          "total": 10240
+        }
+      },
+      "flat_units": 32,
+      "bare_units": 32
+    },
+    {
+      "dataset": "fashion",
+      "labels": 640,
+      "seed": 10,
+      "metrics": {
+        "flat": {
+          "test_error": 0.426492389495882,
+          "correct": 7658,
+          "total": 10240
+        },
+        "bare": {
+          "test_error": 0.43496184080941047,
+          "correct": 7370,
+          "total": 10240
+        },
+        "centroids_sketch": {
+          "test_error": 0.46921116145439457,
+          "correct": 7244,
+          "total": 10240
+        },
+        "centroids": {
+          "test_error": 0.4990673052435399,
+          "correct": 6742,
+          "total": 10240
+        }
+      },
+      "flat_units": 30,
+      "bare_units": 31
+    },
+    {
+      "dataset": "fashion",
+      "labels": 640,
+      "seed": 11,
+      "metrics": {
+        "flat": {
+          "test_error": 0.4231357776562035,
+          "correct": 7740,
+          "total": 10240
+        },
+        "bare": {
+          "test_error": 0.4302118618381992,
+          "correct": 7486,
+          "total": 10240
+        },
+        "centroids_sketch": {
+          "test_error": 0.4661428567502654,
+          "correct": 7400,
+          "total": 10240
+        },
+        "centroids": {
+          "test_error": 0.5055020143458338,
+          "correct": 6949,
+          "total": 10240
+        }
+      },
+      "flat_units": 30,
+      "bare_units": 32
+    },
+    {
+      "dataset": "fashion",
+      "labels": 640,
+      "seed": 12,
+      "metrics": {
+        "flat": {
+          "test_error": 0.4412469347389516,
+          "correct": 7484,
+          "total": 10240
+        },
+        "bare": {
+          "test_error": 0.44039287062914145,
+          "correct": 7405,
+          "total": 10240
+        },
+        "centroids_sketch": {
+          "test_error": 0.4738238738177808,
+          "correct": 7245,
+          "total": 10240
+        },
+        "centroids": {
+          "test_error": 0.5130533599664162,
+          "correct": 6801,
+          "total": 10240
+        }
+      },
+      "flat_units": 27,
+      "bare_units": 32
+    },
+    {
+      "dataset": "fashion",
+      "labels": 640,
+      "seed": 13,
+      "metrics": {
+        "flat": {
+          "test_error": 0.42691939836542425,
+          "correct": 7693,
+          "total": 10240
+        },
+        "bare": {
+          "test_error": 0.4363888718405859,
+          "correct": 7447,
+          "total": 10240
+        },
+        "centroids_sketch": {
+          "test_error": 0.45553528303522156,
+          "correct": 7464,
+          "total": 10240
+        },
+        "centroids": {
+          "test_error": 0.5025511056640153,
+          "correct": 6920,
+          "total": 10240
+        }
+      },
+      "flat_units": 32,
+      "bare_units": 32
+    },
+    {
+      "dataset": "fashion",
+      "labels": 640,
+      "seed": 14,
+      "metrics": {
+        "flat": {
+          "test_error": 0.4308351501917409,
+          "correct": 7637,
+          "total": 10240
+        },
+        "bare": {
+          "test_error": 0.43489337447128257,
+          "correct": 7505,
+          "total": 10240
+        },
+        "centroids_sketch": {
+          "test_error": 0.46901526893108375,
+          "correct": 7390,
+          "total": 10240
+        },
+        "centroids": {
+          "test_error": 0.4968479969372808,
+          "correct": 6903,
+          "total": 10240
+        }
+      },
+      "flat_units": 30,
+      "bare_units": 32
+    },
+    {
+      "dataset": "fashion",
+      "labels": 640,
+      "seed": 15,
+      "metrics": {
+        "flat": {
+          "test_error": 0.41679877700610857,
+          "correct": 7693,
+          "total": 10240
+        },
+        "bare": {
+          "test_error": 0.43138094264550253,
+          "correct": 7351,
+          "total": 10240
+        },
+        "centroids_sketch": {
+          "test_error": 0.4616905153579561,
+          "correct": 7381,
+          "total": 10240
+        },
+        "centroids": {
+          "test_error": 0.5110738578527962,
+          "correct": 6709,
+          "total": 10240
+        }
+      },
+      "flat_units": 30,
+      "bare_units": 32
+    },
+    {
+      "dataset": "fashion",
+      "labels": 640,
+      "seed": 16,
+      "metrics": {
+        "flat": {
+          "test_error": 0.42658141390178933,
+          "correct": 7669,
+          "total": 10240
+        },
+        "bare": {
+          "test_error": 0.43869056702935155,
+          "correct": 7422,
+          "total": 10240
+        },
+        "centroids_sketch": {
+          "test_error": 0.46599708140850526,
+          "correct": 7377,
+          "total": 10240
+        },
+        "centroids": {
+          "test_error": 0.5058277482787198,
+          "correct": 6931,
+          "total": 10240
+        }
+      },
+      "flat_units": 29,
+      "bare_units": 30
+    },
+    {
+      "dataset": "fashion",
+      "labels": 640,
+      "seed": 17,
+      "metrics": {
+        "flat": {
+          "test_error": 0.41694402569651595,
+          "correct": 7722,
+          "total": 10240
+        },
+        "bare": {
+          "test_error": 0.42464309808120104,
+          "correct": 7486,
+          "total": 10240
+        },
+        "centroids_sketch": {
+          "test_error": 0.46195054262203056,
+          "correct": 7408,
+          "total": 10240
+        },
+        "centroids": {
+          "test_error": 0.498875973189531,
+          "correct": 6858,
+          "total": 10240
+        }
+      },
+      "flat_units": 31,
+      "bare_units": 32
+    },
+    {
+      "dataset": "mnist",
+      "labels": 80,
+      "seed": 10,
+      "metrics": {
+        "flat": {
+          "test_error": 0.648775674200976,
+          "correct": 6837,
+          "total": 10240
+        },
+        "bare": {
+          "test_error": 0.4954901652270149,
+          "correct": 7295,
+          "total": 10240
+        },
+        "centroids_sketch": {
+          "test_error": 0.5999586428373324,
+          "correct": 6883,
+          "total": 10240
+        },
+        "centroids": {
+          "test_error": 0.4947484902362451,
+          "correct": 7013,
+          "total": 10240
+        }
+      },
+      "flat_units": 32,
+      "bare_units": 32
+    },
+    {
+      "dataset": "mnist",
+      "labels": 80,
+      "seed": 11,
+      "metrics": {
+        "flat": {
+          "test_error": 0.6661936987347901,
+          "correct": 6715,
+          "total": 10240
+        },
+        "bare": {
+          "test_error": 0.5095221045104221,
+          "correct": 7335,
+          "total": 10240
+        },
+        "centroids_sketch": {
+          "test_error": 0.5922214167552017,
+          "correct": 7074,
+          "total": 10240
+        },
+        "centroids": {
+          "test_error": 0.4933157589588567,
+          "correct": 7118,
+          "total": 10240
+        }
+      },
+      "flat_units": 32,
+      "bare_units": 32
+    },
+    {
+      "dataset": "mnist",
+      "labels": 80,
+      "seed": 12,
+      "metrics": {
+        "flat": {
+          "test_error": 0.6050152675815588,
+          "correct": 7084,
+          "total": 10240
+        },
+        "bare": {
+          "test_error": 0.45319276213323967,
+          "correct": 7633,
+          "total": 10240
+        },
+        "centroids_sketch": {
+          "test_error": 0.516739764847533,
+          "correct": 7419,
+          "total": 10240
+        },
+        "centroids": {
+          "test_error": 0.4553821844330256,
+          "correct": 7417,
+          "total": 10240
+        }
+      },
+      "flat_units": 32,
+      "bare_units": 32
+    },
+    {
+      "dataset": "mnist",
+      "labels": 80,
+      "seed": 13,
+      "metrics": {
+        "flat": {
+          "test_error": 0.628816224480938,
+          "correct": 7160,
+          "total": 10240
+        },
+        "bare": {
+          "test_error": 0.4655732085063797,
+          "correct": 7678,
+          "total": 10240
+        },
+        "centroids_sketch": {
+          "test_error": 0.5834042440200425,
+          "correct": 7156,
+          "total": 10240
+        },
+        "centroids": {
+          "test_error": 0.4817651994862473,
+          "correct": 7151,
+          "total": 10240
+        }
+      },
+      "flat_units": 32,
+      "bare_units": 32
+    },
+    {
+      "dataset": "mnist",
+      "labels": 80,
+      "seed": 14,
+      "metrics": {
+        "flat": {
+          "test_error": 0.5738492137601281,
+          "correct": 7367,
+          "total": 10240
+        },
+        "bare": {
+          "test_error": 0.4343820022837811,
+          "correct": 7950,
+          "total": 10240
+        },
+        "centroids_sketch": {
+          "test_error": 0.5010227919789774,
+          "correct": 7717,
+          "total": 10240
+        },
+        "centroids": {
+          "test_error": 0.4348089002372776,
+          "correct": 7648,
+          "total": 10240
+        }
+      },
+      "flat_units": 32,
+      "bare_units": 32
+    },
+    {
+      "dataset": "mnist",
+      "labels": 80,
+      "seed": 15,
+      "metrics": {
+        "flat": {
+          "test_error": 0.5689459964315113,
+          "correct": 7498,
+          "total": 10240
+        },
+        "bare": {
+          "test_error": 0.4736639522671293,
+          "correct": 7512,
+          "total": 10240
+        },
+        "centroids_sketch": {
+          "test_error": 0.5389000788891807,
+          "correct": 7373,
+          "total": 10240
+        },
+        "centroids": {
+          "test_error": 0.4635492170330066,
+          "correct": 7368,
+          "total": 10240
+        }
+      },
+      "flat_units": 32,
+      "bare_units": 32
+    },
+    {
+      "dataset": "mnist",
+      "labels": 80,
+      "seed": 16,
+      "metrics": {
+        "flat": {
+          "test_error": 0.6263835020189958,
+          "correct": 6970,
+          "total": 10240
+        },
+        "bare": {
+          "test_error": 0.4912219488356046,
+          "correct": 7339,
+          "total": 10240
+        },
+        "centroids_sketch": {
+          "test_error": 0.553013411772693,
+          "correct": 7174,
+          "total": 10240
+        },
+        "centroids": {
+          "test_error": 0.4710605921394381,
+          "correct": 7268,
+          "total": 10240
+        }
+      },
+      "flat_units": 32,
+      "bare_units": 32
+    },
+    {
+      "dataset": "mnist",
+      "labels": 80,
+      "seed": 17,
+      "metrics": {
+        "flat": {
+          "test_error": 0.5960726610552368,
+          "correct": 7183,
+          "total": 10240
+        },
+        "bare": {
+          "test_error": 0.4619454826962008,
+          "correct": 7597,
+          "total": 10240
+        },
+        "centroids_sketch": {
+          "test_error": 0.5593970496714616,
+          "correct": 7333,
+          "total": 10240
+        },
+        "centroids": {
+          "test_error": 0.46551732288228004,
+          "correct": 7378,
+          "total": 10240
+        }
+      },
+      "flat_units": 32,
+      "bare_units": 31
+    },
+    {
+      "dataset": "mnist",
+      "labels": 640,
+      "seed": 10,
+      "metrics": {
+        "flat": {
+          "test_error": 0.33743616801059545,
+          "correct": 8802,
+          "total": 10240
+        },
+        "bare": {
+          "test_error": 0.3343200666149133,
+          "correct": 8753,
+          "total": 10240
+        },
+        "centroids_sketch": {
+          "test_error": 0.3588671453374647,
+          "correct": 8576,
+          "total": 10240
+        },
+        "centroids": {
+          "test_error": 0.37718747985811824,
+          "correct": 8231,
+          "total": 10240
+        }
+      },
+      "flat_units": 31,
+      "bare_units": 32
+    },
+    {
+      "dataset": "mnist",
+      "labels": 640,
+      "seed": 11,
+      "metrics": {
+        "flat": {
+          "test_error": 0.33537849727451735,
+          "correct": 8817,
+          "total": 10240
+        },
+        "bare": {
+          "test_error": 0.3242907500277057,
+          "correct": 8855,
+          "total": 10240
+        },
+        "centroids_sketch": {
+          "test_error": 0.35702743012157057,
+          "correct": 8615,
+          "total": 10240
+        },
+        "centroids": {
+          "test_error": 0.37341310797850086,
+          "correct": 8324,
+          "total": 10240
+        }
+      },
+      "flat_units": 32,
+      "bare_units": 32
+    },
+    {
+      "dataset": "mnist",
+      "labels": 640,
+      "seed": 12,
+      "metrics": {
+        "flat": {
+          "test_error": 0.3345058698405158,
+          "correct": 8800,
+          "total": 10240
+        },
+        "bare": {
+          "test_error": 0.3269476694130507,
+          "correct": 8779,
+          "total": 10240
+        },
+        "centroids_sketch": {
+          "test_error": 0.3597919518988231,
+          "correct": 8505,
+          "total": 10240
+        },
+        "centroids": {
+          "test_error": 0.37959063795397335,
+          "correct": 8180,
+          "total": 10240
+        }
+      },
+      "flat_units": 31,
+      "bare_units": 32
+    },
+    {
+      "dataset": "mnist",
+      "labels": 640,
+      "seed": 13,
+      "metrics": {
+        "flat": {
+          "test_error": 0.3357084408179434,
+          "correct": 8838,
+          "total": 10240
+        },
+        "bare": {
+          "test_error": 0.32912055313242344,
+          "correct": 8785,
+          "total": 10240
+        },
+        "centroids_sketch": {
+          "test_error": 0.36143538614008497,
+          "correct": 8520,
+          "total": 10240
+        },
+        "centroids": {
+          "test_error": 0.373390626289951,
+          "correct": 8287,
+          "total": 10240
+        }
+      },
+      "flat_units": 32,
+      "bare_units": 32
+    },
+    {
+      "dataset": "mnist",
+      "labels": 640,
+      "seed": 14,
+      "metrics": {
+        "flat": {
+          "test_error": 0.33345939316042394,
+          "correct": 8824,
+          "total": 10240
+        },
+        "bare": {
+          "test_error": 0.3242833124292208,
+          "correct": 8848,
+          "total": 10240
+        },
+        "centroids_sketch": {
+          "test_error": 0.3542013380533494,
+          "correct": 8603,
+          "total": 10240
+        },
+        "centroids": {
+          "test_error": 0.3711373781770559,
+          "correct": 8334,
+          "total": 10240
+        }
+      },
+      "flat_units": 32,
+      "bare_units": 32
+    },
+    {
+      "dataset": "mnist",
+      "labels": 640,
+      "seed": 15,
+      "metrics": {
+        "flat": {
+          "test_error": 0.3356505131452392,
+          "correct": 8808,
+          "total": 10240
+        },
+        "bare": {
+          "test_error": 0.3331621111425411,
+          "correct": 8726,
+          "total": 10240
+        },
+        "centroids_sketch": {
+          "test_error": 0.35973217570631805,
+          "correct": 8577,
+          "total": 10240
+        },
+        "centroids": {
+          "test_error": 0.3830285649512128,
+          "correct": 8155,
+          "total": 10240
+        }
+      },
+      "flat_units": 31,
+      "bare_units": 32
+    },
+    {
+      "dataset": "mnist",
+      "labels": 640,
+      "seed": 16,
+      "metrics": {
+        "flat": {
+          "test_error": 0.3325843349567186,
+          "correct": 8846,
+          "total": 10240
+        },
+        "bare": {
+          "test_error": 0.3314717866379862,
+          "correct": 8770,
+          "total": 10240
+        },
+        "centroids_sketch": {
+          "test_error": 0.35959651650225033,
+          "correct": 8524,
+          "total": 10240
+        },
+        "centroids": {
+          "test_error": 0.3744808351898647,
+          "correct": 8214,
+          "total": 10240
+        }
+      },
+      "flat_units": 30,
+      "bare_units": 32
+    },
+    {
+      "dataset": "mnist",
+      "labels": 640,
+      "seed": 17,
+      "metrics": {
+        "flat": {
+          "test_error": 0.3465383572725797,
+          "correct": 8740,
+          "total": 10240
+        },
+        "bare": {
+          "test_error": 0.33716699987123083,
+          "correct": 8730,
+          "total": 10240
+        },
+        "centroids_sketch": {
+          "test_error": 0.36069800540230795,
+          "correct": 8569,
+          "total": 10240
+        },
+        "centroids": {
+          "test_error": 0.37786854120859314,
+          "correct": 8218,
+          "total": 10240
+        }
+      },
+      "flat_units": 30,
+      "bare_units": 32
+    }
+  ]
+}

@@ -15,32 +15,32 @@ class ModelSpec:
 
 
 def weather():
-    from weather_ncn import WeatherChat
+    from demos.weather_ncn import WeatherChat
     return WeatherChat()
 
 
 def transformer():
-    from transformer_chat_ncn import TransformerChat
+    from demos.transformer_chat_ncn import TransformerChat
     return TransformerChat()
 
 
 def learned_chat():
-    from learned_chat_ncn import LearnedChat
+    from demos.learned_chat_ncn import LearnedChat
     return LearnedChat()
 
 
 def noise_chat():
-    from noise_chat_ncn import NoiseChat
+    from demos.noise_chat_ncn import NoiseChat
     return NoiseChat()
 
 
 def conversation():
-    from conversation_ncn import Chat
+    from demos.conversation_ncn import Chat
     return Chat()
 
 
 def dictionary():
-    from dictionary_ncn import DB, Dictionary, DictionaryChat
+    from demos.dictionary_ncn import DB, Dictionary, DictionaryChat
 
     class DictionarySession(DictionaryChat):
         def close(self):
