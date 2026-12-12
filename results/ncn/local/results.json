@@ -1,0 +1,1588 @@
+{
+ "runs": [
+  {
+   "dataset": "fashion",
+   "labels": 80,
+   "seed": 30,
+   "train_hash": "b110d101ffd1993877fda283316cc9fc4ca679ada5bbeaff6cfeb165e0cbc9a5",
+   "evaluation_hash": "7c13a11a9b1d83f1ddb6dfcbac96d8d0593c7ec9ddf056891a3c5c00b6a3afa2",
+   "metrics": {
+    "ridge": {
+     "test_error": 0.5139457064789926,
+     "correct": 4550,
+     "total": 6300
+    },
+    "matched": {
+     "test_error": 0.49596814067820344,
+     "correct": 4405,
+     "total": 6300
+    },
+    "shuffled": {
+     "test_error": 0.5223994816729862,
+     "correct": 4388,
+     "total": 6300
+    },
+    "hybrid": {
+     "correct": 4312,
+     "total": 6300
+    },
+    "independent": {
+     "correct": 4529,
+     "total": 6300
+    }
+   },
+   "prediction_hash": "f5f63456a95f70e272700bd86f6fc3236a357c6d9c6986765f21643d47efe854"
+  },
+  {
+   "dataset": "fashion",
+   "labels": 80,
+   "seed": 31,
+   "train_hash": "16d5994ce0a96d9a99cc31d36711e12b938e50348ce4c3d6e99f3a34956ff85e",
+   "evaluation_hash": "7c13a11a9b1d83f1ddb6dfcbac96d8d0593c7ec9ddf056891a3c5c00b6a3afa2",
+   "metrics": {
+    "ridge": {
+     "test_error": 0.5006775559773633,
+     "correct": 4542,
+     "total": 6300
+    },
+    "matched": {
+     "test_error": 0.4687146189240605,
+     "correct": 4480,
+     "total": 6300
+    },
+    "shuffled": {
+     "test_error": 0.49857084906044336,
+     "correct": 4306,
+     "total": 6300
+    },
+    "hybrid": {
+     "correct": 4371,
+     "total": 6300
+    },
+    "independent": {
+     "correct": 4618,
+     "total": 6300
+    }
+   },
+   "prediction_hash": "2fdad2197debd22863267059a23adadb34edff23cfdb739c443ce5dbc9350556"
+  },
+  {
+   "dataset": "fashion",
+   "labels": 80,
+   "seed": 32,
+   "train_hash": "ca29bccbac557b6a257a71e513b50c170be8f2549e29492afa564860fcf006f3",
+   "evaluation_hash": "7c13a11a9b1d83f1ddb6dfcbac96d8d0593c7ec9ddf056891a3c5c00b6a3afa2",
+   "metrics": {
+    "ridge": {
+     "test_error": 0.5114055822817013,
+     "correct": 4496,
+     "total": 6300
+    },
+    "matched": {
+     "test_error": 0.49088291642408993,
+     "correct": 4376,
+     "total": 6300
+    },
+    "shuffled": {
+     "test_error": 0.5007392880228185,
+     "correct": 4381,
+     "total": 6300
+    },
+    "hybrid": {
+     "correct": 4541,
+     "total": 6300
+    },
+    "independent": {
+     "correct": 4699,
+     "total": 6300
+    }
+   },
+   "prediction_hash": "8bfd07aa1ca227afed8420997ca07758da04397d9227fc29f1006fa43acf088a"
+  },
+  {
+   "dataset": "fashion",
+   "labels": 80,
+   "seed": 33,
+   "train_hash": "cdfa568642d0d542bfa721ef19520e4115c73c2b078f881a0563b2f7a080a118",
+   "evaluation_hash": "7c13a11a9b1d83f1ddb6dfcbac96d8d0593c7ec9ddf056891a3c5c00b6a3afa2",
+   "metrics": {
+    "ridge": {
+     "test_error": 0.5120586088872714,
+     "correct": 4639,
+     "total": 6300
+    },
+    "matched": {
+     "test_error": 0.49354129593377394,
+     "correct": 4451,
+     "total": 6300
+    },
+    "shuffled": {
+     "test_error": 0.4954005645524054,
+     "correct": 4350,
+     "total": 6300
+    },
+    "hybrid": {
+     "correct": 4662,
+     "total": 6300
+    },
+    "independent": {
+     "correct": 4572,
+     "total": 6300
+    }
+   },
+   "prediction_hash": "19338d72196656f8adcfd5829b68c0b195488f8e8ef6ab151631ba6cb08244cc"
+  },
+  {
+   "dataset": "fashion",
+   "labels": 80,
+   "seed": 34,
+   "train_hash": "908cf598f77845ecca9aacf45d0fdd2ee7ee3b71465f14c6a0a0a0c4e0dbdcd8",
+   "evaluation_hash": "7c13a11a9b1d83f1ddb6dfcbac96d8d0593c7ec9ddf056891a3c5c00b6a3afa2",
+   "metrics": {
+    "ridge": {
+     "test_error": 0.5217648924782441,
+     "correct": 4339,
+     "total": 6300
+    },
+    "matched": {
+     "test_error": 0.5171596301102815,
+     "correct": 4242,
+     "total": 6300
+    },
+    "shuffled": {
+     "test_error": 0.5088680579654303,
+     "correct": 4247,
+     "total": 6300
+    },
+    "hybrid": {
+     "correct": 4392,
+     "total": 6300
+    },
+    "independent": {
+     "correct": 4467,
+     "total": 6300
+    }
+   },
+   "prediction_hash": "f0f82d484ad0393d2cb8aa024670c8cb4252708df0b056e4815f48210093be41"
+  },
+  {
+   "dataset": "fashion",
+   "labels": 80,
+   "seed": 35,
+   "train_hash": "02540a58608f9804c711bae73ef85d5f97ad27da496343bfc85360bf5d246ef0",
+   "evaluation_hash": "7c13a11a9b1d83f1ddb6dfcbac96d8d0593c7ec9ddf056891a3c5c00b6a3afa2",
+   "metrics": {
+    "ridge": {
+     "test_error": 0.5055898312682531,
+     "correct": 4494,
+     "total": 6300
+    },
+    "matched": {
+     "test_error": 0.4940872917330673,
+     "correct": 4442,
+     "total": 6300
+    },
+    "shuffled": {
+     "test_error": 0.5102298703701594,
+     "correct": 4399,
+     "total": 6300
+    },
+    "hybrid": {
+     "correct": 4468,
+     "total": 6300
+    },
+    "independent": {
+     "correct": 4656,
+     "total": 6300
+    }
+   },
+   "prediction_hash": "209fdd9d9767bfac5d994a61b150957056a7ecb25f38a97b3aa125ea19a46523"
+  },
+  {
+   "dataset": "fashion",
+   "labels": 80,
+   "seed": 36,
+   "train_hash": "f99f959298a70e5c542f266f60d7a85e9bcdfae30e8796751105c76422ae70c8",
+   "evaluation_hash": "7c13a11a9b1d83f1ddb6dfcbac96d8d0593c7ec9ddf056891a3c5c00b6a3afa2",
+   "metrics": {
+    "ridge": {
+     "test_error": 0.4877702040508336,
+     "correct": 4683,
+     "total": 6300
+    },
+    "matched": {
+     "test_error": 0.4629403693130586,
+     "correct": 4640,
+     "total": 6300
+    },
+    "shuffled": {
+     "test_error": 0.47628194557982884,
+     "correct": 4521,
+     "total": 6300
+    },
+    "hybrid": {
+     "correct": 4628,
+     "total": 6300
+    },
+    "independent": {
+     "correct": 4886,
+     "total": 6300
+    }
+   },
+   "prediction_hash": "69fd379c7af3e92123237c4d2df986bf1bffce68afc6635b0f645fe0bb19fe62"
+  },
+  {
+   "dataset": "fashion",
+   "labels": 80,
+   "seed": 37,
+   "train_hash": "84380f651db8e7e88986a511c778f85462e4e40964134d3e31c8e69716e96724",
+   "evaluation_hash": "7c13a11a9b1d83f1ddb6dfcbac96d8d0593c7ec9ddf056891a3c5c00b6a3afa2",
+   "metrics": {
+    "ridge": {
+     "test_error": 0.518671880499686,
+     "correct": 4505,
+     "total": 6300
+    },
+    "matched": {
+     "test_error": 0.5072223598220255,
+     "correct": 4240,
+     "total": 6300
+    },
+    "shuffled": {
+     "test_error": 0.5191177005108982,
+     "correct": 4272,
+     "total": 6300
+    },
+    "hybrid": {
+     "correct": 4320,
+     "total": 6300
+    },
+    "independent": {
+     "correct": 4582,
+     "total": 6300
+    }
+   },
+   "prediction_hash": "5f32fbd51523a315ed70fed0e35d36d09f64ac16760b8b45633b729faa509b47"
+  },
+  {
+   "dataset": "fashion",
+   "labels": 640,
+   "seed": 30,
+   "train_hash": "c6b60382e540b4d8f90d0602c24b34aecc3c19c3199f3623a40207851c15e5fd",
+   "evaluation_hash": "7c13a11a9b1d83f1ddb6dfcbac96d8d0593c7ec9ddf056891a3c5c00b6a3afa2",
+   "metrics": {
+    "ridge": {
+     "test_error": 0.3744603445994266,
+     "correct": 5055,
+     "total": 6300
+    },
+    "matched": {
+     "test_error": 0.4376447720860421,
+     "correct": 4660,
+     "total": 6300
+    },
+    "shuffled": {
+     "test_error": 0.4491128295529076,
+     "correct": 4585,
+     "total": 6300
+    },
+    "hybrid": {
+     "correct": 4972,
+     "total": 6300
+    },
+    "independent": {
+     "correct": 5015,
+     "total": 6300
+    }
+   },
+   "prediction_hash": "58716666c126b3a00e447c3389b1447f7b13709260ce06ce1cdaf92697fb1b79"
+  },
+  {
+   "dataset": "fashion",
+   "labels": 640,
+   "seed": 31,
+   "train_hash": "51edcc1fd88220f3981c2909535fcef3e29e8ebe650d8186add6ae3a77cc74ac",
+   "evaluation_hash": "7c13a11a9b1d83f1ddb6dfcbac96d8d0593c7ec9ddf056891a3c5c00b6a3afa2",
+   "metrics": {
+    "ridge": {
+     "test_error": 0.36802148299393456,
+     "correct": 4996,
+     "total": 6300
+    },
+    "matched": {
+     "test_error": 0.44135963468848105,
+     "correct": 4596,
+     "total": 6300
+    },
+    "shuffled": {
+     "test_error": 0.44019930749736963,
+     "correct": 4537,
+     "total": 6300
+    },
+    "hybrid": {
+     "correct": 4929,
+     "total": 6300
+    },
+    "independent": {
+     "correct": 5071,
+     "total": 6300
+    }
+   },
+   "prediction_hash": "e8197b5d08c14f679fc304a1946b444a657373d698f1f8dd25add1757e0d82db"
+  },
+  {
+   "dataset": "fashion",
+   "labels": 640,
+   "seed": 32,
+   "train_hash": "375425c7435d5b44386bc8bdd816c1d08775607c0283ddb6c865bcedae03322c",
+   "evaluation_hash": "7c13a11a9b1d83f1ddb6dfcbac96d8d0593c7ec9ddf056891a3c5c00b6a3afa2",
+   "metrics": {
+    "ridge": {
+     "test_error": 0.3756206793112279,
+     "correct": 5056,
+     "total": 6300
+    },
+    "matched": {
+     "test_error": 0.4372072708434994,
+     "correct": 4568,
+     "total": 6300
+    },
+    "shuffled": {
+     "test_error": 0.4356967436610016,
+     "correct": 4539,
+     "total": 6300
+    },
+    "hybrid": {
+     "correct": 4983,
+     "total": 6300
+    },
+    "independent": {
+     "correct": 5004,
+     "total": 6300
+    }
+   },
+   "prediction_hash": "1f1abea1b2e921e068704a70805d4f1bd6c57eb264f4a6980e12a9690b0ff0d4"
+  },
+  {
+   "dataset": "fashion",
+   "labels": 640,
+   "seed": 33,
+   "train_hash": "e5b01f8a12d30d7370295308608df6ffa976077474fbf2c5cfb3f648c06f8570",
+   "evaluation_hash": "7c13a11a9b1d83f1ddb6dfcbac96d8d0593c7ec9ddf056891a3c5c00b6a3afa2",
+   "metrics": {
+    "ridge": {
+     "test_error": 0.372229038999384,
+     "correct": 5038,
+     "total": 6300
+    },
+    "matched": {
+     "test_error": 0.43113242324778517,
+     "correct": 4661,
+     "total": 6300
+    },
+    "shuffled": {
+     "test_error": 0.4385617276333293,
+     "correct": 4653,
+     "total": 6300
+    },
+    "hybrid": {
+     "correct": 4956,
+     "total": 6300
+    },
+    "independent": {
+     "correct": 5036,
+     "total": 6300
+    }
+   },
+   "prediction_hash": "af93c4426ecb5816b2e754efab3635dda20fa6c3fd27e7b60acad0493a792639"
+  },
+  {
+   "dataset": "fashion",
+   "labels": 640,
+   "seed": 34,
+   "train_hash": "62040dbebacb918b5f1ee3ea62e88149c8af6e2f673a3e51dc6731cb31ccbc88",
+   "evaluation_hash": "7c13a11a9b1d83f1ddb6dfcbac96d8d0593c7ec9ddf056891a3c5c00b6a3afa2",
+   "metrics": {
+    "ridge": {
+     "test_error": 0.3735645416676332,
+     "correct": 5011,
+     "total": 6300
+    },
+    "matched": {
+     "test_error": 0.43387134402748445,
+     "correct": 4611,
+     "total": 6300
+    },
+    "shuffled": {
+     "test_error": 0.447004475973379,
+     "correct": 4514,
+     "total": 6300
+    },
+    "hybrid": {
+     "correct": 4953,
+     "total": 6300
+    },
+    "independent": {
+     "correct": 5072,
+     "total": 6300
+    }
+   },
+   "prediction_hash": "67bb1556fc4a1efa2c72ce94f444baf134764e65e9ff0854da5a7d3ae8ee1cf3"
+  },
+  {
+   "dataset": "fashion",
+   "labels": 640,
+   "seed": 35,
+   "train_hash": "1849ce950931e7f156adaca807c9a119ef28feb25a36f5c1e2cbf0134a4dc9b6",
+   "evaluation_hash": "7c13a11a9b1d83f1ddb6dfcbac96d8d0593c7ec9ddf056891a3c5c00b6a3afa2",
+   "metrics": {
+    "ridge": {
+     "test_error": 0.3671198942148006,
+     "correct": 5045,
+     "total": 6300
+    },
+    "matched": {
+     "test_error": 0.4356408571111044,
+     "correct": 4687,
+     "total": 6300
+    },
+    "shuffled": {
+     "test_error": 0.4414514110611734,
+     "correct": 4636,
+     "total": 6300
+    },
+    "hybrid": {
+     "correct": 4961,
+     "total": 6300
+    },
+    "independent": {
+     "correct": 5048,
+     "total": 6300
+    }
+   },
+   "prediction_hash": "4d7b29cacb83db0301d0ee64d9e0d3709f60dc16b602bafcac6185b029192bde"
+  },
+  {
+   "dataset": "fashion",
+   "labels": 640,
+   "seed": 36,
+   "train_hash": "4c2944cdf5824c9d7ef087a45da8fe1695ddd694eac780eb42da05f2f252a43e",
+   "evaluation_hash": "7c13a11a9b1d83f1ddb6dfcbac96d8d0593c7ec9ddf056891a3c5c00b6a3afa2",
+   "metrics": {
+    "ridge": {
+     "test_error": 0.3710483680304464,
+     "correct": 5054,
+     "total": 6300
+    },
+    "matched": {
+     "test_error": 0.4420902577873046,
+     "correct": 4640,
+     "total": 6300
+    },
+    "shuffled": {
+     "test_error": 0.4457641814896336,
+     "correct": 4644,
+     "total": 6300
+    },
+    "hybrid": {
+     "correct": 4968,
+     "total": 6300
+    },
+    "independent": {
+     "correct": 5037,
+     "total": 6300
+    }
+   },
+   "prediction_hash": "de1d2a761f46133ab1e568293e2b095810cf9eecf3a2777a4f66012dc22c3557"
+  },
+  {
+   "dataset": "fashion",
+   "labels": 640,
+   "seed": 37,
+   "train_hash": "9856fba003f24f3591d2a40e8b7a9159721a8dd25938010ebfe6e8cf31b1e697",
+   "evaluation_hash": "7c13a11a9b1d83f1ddb6dfcbac96d8d0593c7ec9ddf056891a3c5c00b6a3afa2",
+   "metrics": {
+    "ridge": {
+     "test_error": 0.3782483022651014,
+     "correct": 5053,
+     "total": 6300
+    },
+    "matched": {
+     "test_error": 0.43606141178361496,
+     "correct": 4642,
+     "total": 6300
+    },
+    "shuffled": {
+     "test_error": 0.43299820112160986,
+     "correct": 4627,
+     "total": 6300
+    },
+    "hybrid": {
+     "correct": 4992,
+     "total": 6300
+    },
+    "independent": {
+     "correct": 5020,
+     "total": 6300
+    }
+   },
+   "prediction_hash": "b5c69f69d1f50833394b73d97aee05d516e90d6eda4e7be46c9c82e529ead499"
+  },
+  {
+   "dataset": "mnist",
+   "labels": 80,
+   "seed": 30,
+   "train_hash": "6b323f25e167536bc217e9f86b508f977630cd4b81c85ab85f0f3eb4f5a1eb4f",
+   "evaluation_hash": "adccdbbcdeaae511fe6dd5d32d09c7f507b2b617292653128bbb69a51b4c5b82",
+   "metrics": {
+    "ridge": {
+     "test_error": 0.38211091108153805,
+     "correct": 5523,
+     "total": 6300
+    },
+    "matched": {
+     "test_error": 0.32839101994996955,
+     "correct": 5361,
+     "total": 6300
+    },
+    "shuffled": {
+     "test_error": 0.3913838320195111,
+     "correct": 5078,
+     "total": 6300
+    },
+    "hybrid": {
+     "correct": 4665,
+     "total": 6300
+    },
+    "independent": {
+     "correct": 5590,
+     "total": 6300
+    }
+   },
+   "prediction_hash": "1b8f3f43db1dd3287c61336c129b5785ba4fe193a8f23855cc266c917504f27d"
+  },
+  {
+   "dataset": "mnist",
+   "labels": 80,
+   "seed": 31,
+   "train_hash": "7a5284d82118d323e8cde7dfdf31a2229c09533097e5216ab9bb2eeb0ee24df1",
+   "evaluation_hash": "adccdbbcdeaae511fe6dd5d32d09c7f507b2b617292653128bbb69a51b4c5b82",
+   "metrics": {
+    "ridge": {
+     "test_error": 0.3771953305434783,
+     "correct": 5541,
+     "total": 6300
+    },
+    "matched": {
+     "test_error": 0.2944428407539022,
+     "correct": 5570,
+     "total": 6300
+    },
+    "shuffled": {
+     "test_error": 0.38315048897618437,
+     "correct": 5239,
+     "total": 6300
+    },
+    "hybrid": {
+     "correct": 4813,
+     "total": 6300
+    },
+    "independent": {
+     "correct": 5413,
+     "total": 6300
+    }
+   },
+   "prediction_hash": "9599048fe5714959a153836c45c49dc845f357124c90a9ea17ece6e4bfaa79be"
+  },
+  {
+   "dataset": "mnist",
+   "labels": 80,
+   "seed": 32,
+   "train_hash": "24973f483bb9cf331998404968610036580b9d1716453fc60b5a57adc9f72777",
+   "evaluation_hash": "adccdbbcdeaae511fe6dd5d32d09c7f507b2b617292653128bbb69a51b4c5b82",
+   "metrics": {
+    "ridge": {
+     "test_error": 0.356202018383286,
+     "correct": 5598,
+     "total": 6300
+    },
+    "matched": {
+     "test_error": 0.29665884744026194,
+     "correct": 5528,
+     "total": 6300
+    },
+    "shuffled": {
+     "test_error": 0.36908483124413216,
+     "correct": 5276,
+     "total": 6300
+    },
+    "hybrid": {
+     "correct": 5032,
+     "total": 6300
+    },
+    "independent": {
+     "correct": 5651,
+     "total": 6300
+    }
+   },
+   "prediction_hash": "5cde6538c0b8e323bd97194b9dce4538110c4882bf3b02df804c166bc92ea35c"
+  },
+  {
+   "dataset": "mnist",
+   "labels": 80,
+   "seed": 33,
+   "train_hash": "337a157a244967b3749385d74c75e86c01d049ebcd83ddcbbedc9c950fd8552c",
+   "evaluation_hash": "adccdbbcdeaae511fe6dd5d32d09c7f507b2b617292653128bbb69a51b4c5b82",
+   "metrics": {
+    "ridge": {
+     "test_error": 0.38861131888020284,
+     "correct": 5376,
+     "total": 6300
+    },
+    "matched": {
+     "test_error": 0.341767460040518,
+     "correct": 5246,
+     "total": 6300
+    },
+    "shuffled": {
+     "test_error": 0.3832061305038247,
+     "correct": 5092,
+     "total": 6300
+    },
+    "hybrid": {
+     "correct": 4780,
+     "total": 6300
+    },
+    "independent": {
+     "correct": 5445,
+     "total": 6300
+    }
+   },
+   "prediction_hash": "59e8f1ddc5a065437eb445cfbd7a73b7a198fcdd1a18436828e310be13619d8a"
+  },
+  {
+   "dataset": "mnist",
+   "labels": 80,
+   "seed": 34,
+   "train_hash": "138dfd5835ab9afd5f247080bb592fd720712bb8f151e0ab8a01683bf7195565",
+   "evaluation_hash": "adccdbbcdeaae511fe6dd5d32d09c7f507b2b617292653128bbb69a51b4c5b82",
+   "metrics": {
+    "ridge": {
+     "test_error": 0.36779627539159293,
+     "correct": 5685,
+     "total": 6300
+    },
+    "matched": {
+     "test_error": 0.29237512445103214,
+     "correct": 5605,
+     "total": 6300
+    },
+    "shuffled": {
+     "test_error": 0.3259588686933161,
+     "correct": 5470,
+     "total": 6300
+    },
+    "hybrid": {
+     "correct": 5056,
+     "total": 6300
+    },
+    "independent": {
+     "correct": 5690,
+     "total": 6300
+    }
+   },
+   "prediction_hash": "5c064d6411c61ecb7df4057f862770e881f74e5c64ea215e396f415442cea670"
+  },
+  {
+   "dataset": "mnist",
+   "labels": 80,
+   "seed": 35,
+   "train_hash": "269aa3bc41d63eadcedcff8d5ab3e0b62eadb8add999d5507a7480cbe47df68e",
+   "evaluation_hash": "adccdbbcdeaae511fe6dd5d32d09c7f507b2b617292653128bbb69a51b4c5b82",
+   "metrics": {
+    "ridge": {
+     "test_error": 0.37971164192971585,
+     "correct": 5498,
+     "total": 6300
+    },
+    "matched": {
+     "test_error": 0.3265079666543003,
+     "correct": 5363,
+     "total": 6300
+    },
+    "shuffled": {
+     "test_error": 0.3584896746533191,
+     "correct": 5261,
+     "total": 6300
+    },
+    "hybrid": {
+     "correct": 4698,
+     "total": 6300
+    },
+    "independent": {
+     "correct": 5640,
+     "total": 6300
+    }
+   },
+   "prediction_hash": "27b03067184df02c680ed352d510b7a7532f523356eee20346668b2f55fbd691"
+  },
+  {
+   "dataset": "mnist",
+   "labels": 80,
+   "seed": 36,
+   "train_hash": "a6dd49a8161183fdea551fc9750169b1ca7fe98517214a8be675de976f9b37b3",
+   "evaluation_hash": "adccdbbcdeaae511fe6dd5d32d09c7f507b2b617292653128bbb69a51b4c5b82",
+   "metrics": {
+    "ridge": {
+     "test_error": 0.3746532855311308,
+     "correct": 5571,
+     "total": 6300
+    },
+    "matched": {
+     "test_error": 0.3090685722511356,
+     "correct": 5534,
+     "total": 6300
+    },
+    "shuffled": {
+     "test_error": 0.3549139167052903,
+     "correct": 5316,
+     "total": 6300
+    },
+    "hybrid": {
+     "correct": 4803,
+     "total": 6300
+    },
+    "independent": {
+     "correct": 5657,
+     "total": 6300
+    }
+   },
+   "prediction_hash": "a6256a46a48116b35e5410c5fcb0b21a3326d154129d3423416090bc11ebbd2f"
+  },
+  {
+   "dataset": "mnist",
+   "labels": 80,
+   "seed": 37,
+   "train_hash": "931dd95da898c41c4331aff3b61d1de8123909a85ea442d318268a1fb5133b42",
+   "evaluation_hash": "adccdbbcdeaae511fe6dd5d32d09c7f507b2b617292653128bbb69a51b4c5b82",
+   "metrics": {
+    "ridge": {
+     "test_error": 0.3833823097253733,
+     "correct": 5487,
+     "total": 6300
+    },
+    "matched": {
+     "test_error": 0.3159906517837961,
+     "correct": 5461,
+     "total": 6300
+    },
+    "shuffled": {
+     "test_error": 0.3766654615574971,
+     "correct": 5290,
+     "total": 6300
+    },
+    "hybrid": {
+     "correct": 4563,
+     "total": 6300
+    },
+    "independent": {
+     "correct": 5485,
+     "total": 6300
+    }
+   },
+   "prediction_hash": "fbb059d1820e2fbc37dc90d85180a69df14a371eb6c5e0bdab11ef9242d47279"
+  },
+  {
+   "dataset": "mnist",
+   "labels": 640,
+   "seed": 30,
+   "train_hash": "96089eef3d1de904051069b906d3828dae39dc525fb9427c17d0171751420eb5",
+   "evaluation_hash": "adccdbbcdeaae511fe6dd5d32d09c7f507b2b617292653128bbb69a51b4c5b82",
+   "metrics": {
+    "ridge": {
+     "test_error": 0.21103858324028807,
+     "correct": 6009,
+     "total": 6300
+    },
+    "matched": {
+     "test_error": 0.23507651009553127,
+     "correct": 5786,
+     "total": 6300
+    },
+    "shuffled": {
+     "test_error": 0.2767272438434256,
+     "correct": 5673,
+     "total": 6300
+    },
+    "hybrid": {
+     "correct": 5474,
+     "total": 6300
+    },
+    "independent": {
+     "correct": 6010,
+     "total": 6300
+    }
+   },
+   "prediction_hash": "992e4d3c97e8a051310be1737b5ab74be6eed017fd5212f0584fc367371eb7d5"
+  },
+  {
+   "dataset": "mnist",
+   "labels": 640,
+   "seed": 31,
+   "train_hash": "0180e5a5ee6de9a79cc2b7b7fe902cbabf9c4dcd326761dee2bfef77d919505c",
+   "evaluation_hash": "adccdbbcdeaae511fe6dd5d32d09c7f507b2b617292653128bbb69a51b4c5b82",
+   "metrics": {
+    "ridge": {
+     "test_error": 0.20392565624044892,
+     "correct": 6011,
+     "total": 6300
+    },
+    "matched": {
+     "test_error": 0.22693416015811202,
+     "correct": 5812,
+     "total": 6300
+    },
+    "shuffled": {
+     "test_error": 0.2760148397109263,
+     "correct": 5699,
+     "total": 6300
+    },
+    "hybrid": {
+     "correct": 5548,
+     "total": 6300
+    },
+    "independent": {
+     "correct": 6077,
+     "total": 6300
+    }
+   },
+   "prediction_hash": "b6cd91c30ba572cffd98a9bf63c3a40473de84569fa3b114bb585b8e46eb3ce2"
+  },
+  {
+   "dataset": "mnist",
+   "labels": 640,
+   "seed": 32,
+   "train_hash": "2e10931adfbfc7a123385fad7c06c401548d8ef6a422787e1d4da7fc37140894",
+   "evaluation_hash": "adccdbbcdeaae511fe6dd5d32d09c7f507b2b617292653128bbb69a51b4c5b82",
+   "metrics": {
+    "ridge": {
+     "test_error": 0.201206804166337,
+     "correct": 5995,
+     "total": 6300
+    },
+    "matched": {
+     "test_error": 0.22584225285483336,
+     "correct": 5806,
+     "total": 6300
+    },
+    "shuffled": {
+     "test_error": 0.28805823206892434,
+     "correct": 5639,
+     "total": 6300
+    },
+    "hybrid": {
+     "correct": 5580,
+     "total": 6300
+    },
+    "independent": {
+     "correct": 6065,
+     "total": 6300
+    }
+   },
+   "prediction_hash": "6573c6e7e4a983ec375f26c8b29257d67fc9bac8fc0c3af8b90c04901633fefe"
+  },
+  {
+   "dataset": "mnist",
+   "labels": 640,
+   "seed": 33,
+   "train_hash": "886524651ddcae134e0df397129744375bb805f1ac4b8744a84d7ca2c7e6a3a4",
+   "evaluation_hash": "adccdbbcdeaae511fe6dd5d32d09c7f507b2b617292653128bbb69a51b4c5b82",
+   "metrics": {
+    "ridge": {
+     "test_error": 0.20994479901418056,
+     "correct": 5972,
+     "total": 6300
+    },
+    "matched": {
+     "test_error": 0.2334682394444725,
+     "correct": 5788,
+     "total": 6300
+    },
+    "shuffled": {
+     "test_error": 0.2979326109813382,
+     "correct": 5581,
+     "total": 6300
+    },
+    "hybrid": {
+     "correct": 5519,
+     "total": 6300
+    },
+    "independent": {
+     "correct": 6006,
+     "total": 6300
+    }
+   },
+   "prediction_hash": "f8061d86388d3916d894201880fc5ebd9327da42dc6ffc6e658f003bbf29c2e4"
+  },
+  {
+   "dataset": "mnist",
+   "labels": 640,
+   "seed": 34,
+   "train_hash": "06bb22114f294740f51a8950e7b9bb733423daf3aa57f2bd30fc410189089416",
+   "evaluation_hash": "adccdbbcdeaae511fe6dd5d32d09c7f507b2b617292653128bbb69a51b4c5b82",
+   "metrics": {
+    "ridge": {
+     "test_error": 0.20518312951719894,
+     "correct": 6003,
+     "total": 6300
+    },
+    "matched": {
+     "test_error": 0.21652655125322715,
+     "correct": 5875,
+     "total": 6300
+    },
+    "shuffled": {
+     "test_error": 0.2970065296789107,
+     "correct": 5641,
+     "total": 6300
+    },
+    "hybrid": {
+     "correct": 5580,
+     "total": 6300
+    },
+    "independent": {
+     "correct": 6054,
+     "total": 6300
+    }
+   },
+   "prediction_hash": "f5ea95db4d40c37cd6c23b3506b3c4d5fd14ec907064fd9fbf06e94843dcea67"
+  },
+  {
+   "dataset": "mnist",
+   "labels": 640,
+   "seed": 35,
+   "train_hash": "52964843a05cb362a9eb1ed14df7831fd53e90823eb66420466f27fa55c7b85f",
+   "evaluation_hash": "adccdbbcdeaae511fe6dd5d32d09c7f507b2b617292653128bbb69a51b4c5b82",
+   "metrics": {
+    "ridge": {
+     "test_error": 0.20452678413419692,
+     "correct": 6012,
+     "total": 6300
+    },
+    "matched": {
+     "test_error": 0.21806602421497817,
+     "correct": 5868,
+     "total": 6300
+    },
+    "shuffled": {
+     "test_error": 0.2816106107679203,
+     "correct": 5659,
+     "total": 6300
+    },
+    "hybrid": {
+     "correct": 5507,
+     "total": 6300
+    },
+    "independent": {
+     "correct": 6064,
+     "total": 6300
+    }
+   },
+   "prediction_hash": "816bc4060950164562b0fa9d37c0ada8182f99b8edb2a762f7954fd0e5e9fab5"
+  },
+  {
+   "dataset": "mnist",
+   "labels": 640,
+   "seed": 36,
+   "train_hash": "b0f58da7b84feded1f0c819fb936ae5a948b2762448b2449e35ccbc95aed547d",
+   "evaluation_hash": "adccdbbcdeaae511fe6dd5d32d09c7f507b2b617292653128bbb69a51b4c5b82",
+   "metrics": {
+    "ridge": {
+     "test_error": 0.19805314698522977,
+     "correct": 6033,
+     "total": 6300
+    },
+    "matched": {
+     "test_error": 0.20348901209389314,
+     "correct": 5914,
+     "total": 6300
+    },
+    "shuffled": {
+     "test_error": 0.2870872168548221,
+     "correct": 5635,
+     "total": 6300
+    },
+    "hybrid": {
+     "correct": 5579,
+     "total": 6300
+    },
+    "independent": {
+     "correct": 6080,
+     "total": 6300
+    }
+   },
+   "prediction_hash": "45ce8480f0da4eabd302f89d1530236bde9904140000f5c418ff840891a4158b"
+  },
+  {
+   "dataset": "mnist",
+   "labels": 640,
+   "seed": 37,
+   "train_hash": "19372f607c4c3ddb0c1346cee0a94028261b8aba22b6c099b9c619f49dc02c46",
+   "evaluation_hash": "adccdbbcdeaae511fe6dd5d32d09c7f507b2b617292653128bbb69a51b4c5b82",
+   "metrics": {
+    "ridge": {
+     "test_error": 0.21013252567178298,
+     "correct": 5989,
+     "total": 6300
+    },
+    "matched": {
+     "test_error": 0.22699231246038334,
+     "correct": 5833,
+     "total": 6300
+    },
+    "shuffled": {
+     "test_error": 0.2848699031694545,
+     "correct": 5680,
+     "total": 6300
+    },
+    "hybrid": {
+     "correct": 5522,
+     "total": 6300
+    },
+    "independent": {
+     "correct": 6053,
+     "total": 6300
+    }
+   },
+   "prediction_hash": "b41de51989d54aa005d29172ed99da62c97aa6f76990c8bc09c1e2629bab167f"
+  },
+  {
+   "dataset": "kmnist",
+   "labels": 80,
+   "seed": 40,
+   "train_hash": "b0462a55212514e2d3ae75bb12650ab0717de06d52f379d09190b3eaf659a5ae",
+   "evaluation_hash": "9e1c19b3fdc185411bd1a987deb6a9fda2531116aac060a84c4d878854d1c099",
+   "metrics": {
+    "ridge": {
+     "test_error": 0.6921852131462409,
+     "correct": 5772,
+     "total": 10000
+    },
+    "matched": {
+     "test_error": 0.7047253625338871,
+     "correct": 5277,
+     "total": 10000
+    },
+    "shuffled": {
+     "test_error": 0.738538000388178,
+     "correct": 5217,
+     "total": 10000
+    },
+    "hybrid": {
+     "correct": 4561,
+     "total": 10000
+    },
+    "independent": {
+     "correct": 6428,
+     "total": 10000
+    }
+   },
+   "prediction_hash": "81e3954f7a0589201528b22e32d532a625638022e0233b9d5d736b0587be665f"
+  },
+  {
+   "dataset": "kmnist",
+   "labels": 80,
+   "seed": 41,
+   "train_hash": "66c641a0b3af8630c22c45c6dcd0f7bab21af10b209f7f4a817ddbc1f30802c2",
+   "evaluation_hash": "9e1c19b3fdc185411bd1a987deb6a9fda2531116aac060a84c4d878854d1c099",
+   "metrics": {
+    "ridge": {
+     "test_error": 0.7130147983318997,
+     "correct": 5260,
+     "total": 10000
+    },
+    "matched": {
+     "test_error": 0.7517236877125784,
+     "correct": 5157,
+     "total": 10000
+    },
+    "shuffled": {
+     "test_error": 0.7849750064629012,
+     "correct": 4702,
+     "total": 10000
+    },
+    "hybrid": {
+     "correct": 4664,
+     "total": 10000
+    },
+    "independent": {
+     "correct": 5979,
+     "total": 10000
+    }
+   },
+   "prediction_hash": "958b2a161bdc43401936c545eaafa45b2fbef50e4808f42ebba9d1343078e3da"
+  },
+  {
+   "dataset": "kmnist",
+   "labels": 80,
+   "seed": 42,
+   "train_hash": "8c0f79b54e5273b9e48362a7a9ef559dca227f73346ce142f836b1289697743c",
+   "evaluation_hash": "9e1c19b3fdc185411bd1a987deb6a9fda2531116aac060a84c4d878854d1c099",
+   "metrics": {
+    "ridge": {
+     "test_error": 0.7521589340765612,
+     "correct": 4957,
+     "total": 10000
+    },
+    "matched": {
+     "test_error": 0.8025897864147755,
+     "correct": 4730,
+     "total": 10000
+    },
+    "shuffled": {
+     "test_error": 0.7974416971798038,
+     "correct": 4763,
+     "total": 10000
+    },
+    "hybrid": {
+     "correct": 4486,
+     "total": 10000
+    },
+    "independent": {
+     "correct": 5413,
+     "total": 10000
+    }
+   },
+   "prediction_hash": "ec25856999f432e5ab3f5671d45de279ae893cfd7c4b4c326dc24c02d530c331"
+  },
+  {
+   "dataset": "kmnist",
+   "labels": 80,
+   "seed": 43,
+   "train_hash": "7406c6db8e127b390d069b1e94f9275622f3d8c51e424b87567ba84934b002c5",
+   "evaluation_hash": "9e1c19b3fdc185411bd1a987deb6a9fda2531116aac060a84c4d878854d1c099",
+   "metrics": {
+    "ridge": {
+     "test_error": 0.7113599592640653,
+     "correct": 5512,
+     "total": 10000
+    },
+    "matched": {
+     "test_error": 0.7242001068992321,
+     "correct": 5405,
+     "total": 10000
+    },
+    "shuffled": {
+     "test_error": 0.7946589631101814,
+     "correct": 4887,
+     "total": 10000
+    },
+    "hybrid": {
+     "correct": 4484,
+     "total": 10000
+    },
+    "independent": {
+     "correct": 6086,
+     "total": 10000
+    }
+   },
+   "prediction_hash": "62a8a7e17bd248ccf89621a347b8edd21b0ba304b83ede6f36eee784bf308426"
+  },
+  {
+   "dataset": "kmnist",
+   "labels": 80,
+   "seed": 44,
+   "train_hash": "c5f9cb6599e9a9c72ffff4af75e2e920673c68ec46097f073d711b1f210a0f79",
+   "evaluation_hash": "9e1c19b3fdc185411bd1a987deb6a9fda2531116aac060a84c4d878854d1c099",
+   "metrics": {
+    "ridge": {
+     "test_error": 0.6857533340478049,
+     "correct": 5737,
+     "total": 10000
+    },
+    "matched": {
+     "test_error": 0.7015238474296142,
+     "correct": 5555,
+     "total": 10000
+    },
+    "shuffled": {
+     "test_error": 0.7321777547709494,
+     "correct": 5381,
+     "total": 10000
+    },
+    "hybrid": {
+     "correct": 4691,
+     "total": 10000
+    },
+    "independent": {
+     "correct": 6157,
+     "total": 10000
+    }
+   },
+   "prediction_hash": "0410b4fb67642fa47d5ef1a131167fe965df205e99a7f5813a093b1101123289"
+  },
+  {
+   "dataset": "kmnist",
+   "labels": 80,
+   "seed": 45,
+   "train_hash": "d7152b7f13fa33af32a9f826fc1226d0836cc0394fc9cb83ac9c13b63b474de9",
+   "evaluation_hash": "9e1c19b3fdc185411bd1a987deb6a9fda2531116aac060a84c4d878854d1c099",
+   "metrics": {
+    "ridge": {
+     "test_error": 0.7088076906247337,
+     "correct": 5418,
+     "total": 10000
+    },
+    "matched": {
+     "test_error": 0.7059508730938254,
+     "correct": 5417,
+     "total": 10000
+    },
+    "shuffled": {
+     "test_error": 0.7397573569897733,
+     "correct": 5063,
+     "total": 10000
+    },
+    "hybrid": {
+     "correct": 4665,
+     "total": 10000
+    },
+    "independent": {
+     "correct": 6117,
+     "total": 10000
+    }
+   },
+   "prediction_hash": "7d6da9c96153a1e648a6f7ca40596a2ba6f468be97e15834aecec62f174fbf08"
+  },
+  {
+   "dataset": "kmnist",
+   "labels": 80,
+   "seed": 46,
+   "train_hash": "d3e7ee633c9595fe784dcbb7197752d7dbb1fc1a93e6279c63a8ba040fd88a74",
+   "evaluation_hash": "9e1c19b3fdc185411bd1a987deb6a9fda2531116aac060a84c4d878854d1c099",
+   "metrics": {
+    "ridge": {
+     "test_error": 0.7085972001426187,
+     "correct": 5400,
+     "total": 10000
+    },
+    "matched": {
+     "test_error": 0.7028555538620173,
+     "correct": 5455,
+     "total": 10000
+    },
+    "shuffled": {
+     "test_error": 0.7687919992396048,
+     "correct": 4998,
+     "total": 10000
+    },
+    "hybrid": {
+     "correct": 4789,
+     "total": 10000
+    },
+    "independent": {
+     "correct": 6108,
+     "total": 10000
+    }
+   },
+   "prediction_hash": "479732722cfffa39645f68abeee4bb81cb57c91077392430bb0fc37a1b8c3817"
+  },
+  {
+   "dataset": "kmnist",
+   "labels": 80,
+   "seed": 47,
+   "train_hash": "8310dad14856e2304cd0192f918f085c503e4d20156b32bd6093149b28c87d54",
+   "evaluation_hash": "9e1c19b3fdc185411bd1a987deb6a9fda2531116aac060a84c4d878854d1c099",
+   "metrics": {
+    "ridge": {
+     "test_error": 0.7077880457066237,
+     "correct": 5444,
+     "total": 10000
+    },
+    "matched": {
+     "test_error": 0.7229788389344033,
+     "correct": 5236,
+     "total": 10000
+    },
+    "shuffled": {
+     "test_error": 0.7249833592040079,
+     "correct": 5271,
+     "total": 10000
+    },
+    "hybrid": {
+     "correct": 4965,
+     "total": 10000
+    },
+    "independent": {
+     "correct": 6166,
+     "total": 10000
+    }
+   },
+   "prediction_hash": "82052939f8859cf11b919224c683de8d499edc926833248c79e5d77239ddee2d"
+  },
+  {
+   "dataset": "kmnist",
+   "labels": 640,
+   "seed": 40,
+   "train_hash": "f52570abe602c43aa07b2b556f631230ec8b4550cfabe41e73724ba617ca2f2d",
+   "evaluation_hash": "9e1c19b3fdc185411bd1a987deb6a9fda2531116aac060a84c4d878854d1c099",
+   "metrics": {
+    "ridge": {
+     "test_error": 0.5162113805410417,
+     "correct": 7323,
+     "total": 10000
+    },
+    "matched": {
+     "test_error": 0.5988251985447318,
+     "correct": 6276,
+     "total": 10000
+    },
+    "shuffled": {
+     "test_error": 0.6473987288153129,
+     "correct": 5835,
+     "total": 10000
+    },
+    "hybrid": {
+     "correct": 6004,
+     "total": 10000
+    },
+    "independent": {
+     "correct": 7754,
+     "total": 10000
+    }
+   },
+   "prediction_hash": "c8cc4e71c7e8c19909c2c1a5c8960f66c8c55b5dd31ac33ebe5c4bd17b9bc61b"
+  },
+  {
+   "dataset": "kmnist",
+   "labels": 640,
+   "seed": 41,
+   "train_hash": "40268e9db7e34353e4ba4723de64cd586caf6db6f3c3f67a755e7be9917e462a",
+   "evaluation_hash": "9e1c19b3fdc185411bd1a987deb6a9fda2531116aac060a84c4d878854d1c099",
+   "metrics": {
+    "ridge": {
+     "test_error": 0.5192177737387705,
+     "correct": 7144,
+     "total": 10000
+    },
+    "matched": {
+     "test_error": 0.5892793125580668,
+     "correct": 6093,
+     "total": 10000
+    },
+    "shuffled": {
+     "test_error": 0.6493960124399393,
+     "correct": 5575,
+     "total": 10000
+    },
+    "hybrid": {
+     "correct": 5867,
+     "total": 10000
+    },
+    "independent": {
+     "correct": 7783,
+     "total": 10000
+    }
+   },
+   "prediction_hash": "558bbf14e48153c53d89c870d4fb6c325963899519cdaebe4e460061d7b2fd1a"
+  },
+  {
+   "dataset": "kmnist",
+   "labels": 640,
+   "seed": 42,
+   "train_hash": "567f85c942349b6467eb7193a6345a982876290f366769086d1a724f1b4aeb3b",
+   "evaluation_hash": "9e1c19b3fdc185411bd1a987deb6a9fda2531116aac060a84c4d878854d1c099",
+   "metrics": {
+    "ridge": {
+     "test_error": 0.5201967960799077,
+     "correct": 7212,
+     "total": 10000
+    },
+    "matched": {
+     "test_error": 0.5925412217459877,
+     "correct": 6232,
+     "total": 10000
+    },
+    "shuffled": {
+     "test_error": 0.6542274765403577,
+     "correct": 5774,
+     "total": 10000
+    },
+    "hybrid": {
+     "correct": 5861,
+     "total": 10000
+    },
+    "independent": {
+     "correct": 7825,
+     "total": 10000
+    }
+   },
+   "prediction_hash": "66a3b1a3b384fb260bfa41b2b408c466d4e5c6b3427d51361d8ae4e134b7210b"
+  },
+  {
+   "dataset": "kmnist",
+   "labels": 640,
+   "seed": 43,
+   "train_hash": "cb18ad4e4a2a612c18f9f77486a80d4302820aca9fa781b77079358673498b94",
+   "evaluation_hash": "9e1c19b3fdc185411bd1a987deb6a9fda2531116aac060a84c4d878854d1c099",
+   "metrics": {
+    "ridge": {
+     "test_error": 0.49567351780365754,
+     "correct": 7450,
+     "total": 10000
+    },
+    "matched": {
+     "test_error": 0.5640717590383137,
+     "correct": 6467,
+     "total": 10000
+    },
+    "shuffled": {
+     "test_error": 0.6343220927271241,
+     "correct": 5929,
+     "total": 10000
+    },
+    "hybrid": {
+     "correct": 6279,
+     "total": 10000
+    },
+    "independent": {
+     "correct": 7933,
+     "total": 10000
+    }
+   },
+   "prediction_hash": "e83d15619cd2cb463cca2fc27ab4d596a7f5e7280e80b61118de681d3d9e7729"
+  },
+  {
+   "dataset": "kmnist",
+   "labels": 640,
+   "seed": 44,
+   "train_hash": "7d82106d2cd337577e3171e869357f96ce1297c4a0cce21d4d537b2bf4a4624b",
+   "evaluation_hash": "9e1c19b3fdc185411bd1a987deb6a9fda2531116aac060a84c4d878854d1c099",
+   "metrics": {
+    "ridge": {
+     "test_error": 0.5146217311413902,
+     "correct": 7276,
+     "total": 10000
+    },
+    "matched": {
+     "test_error": 0.5961646568698152,
+     "correct": 6374,
+     "total": 10000
+    },
+    "shuffled": {
+     "test_error": 0.6482480316925039,
+     "correct": 5503,
+     "total": 10000
+    },
+    "hybrid": {
+     "correct": 5933,
+     "total": 10000
+    },
+    "independent": {
+     "correct": 7952,
+     "total": 10000
+    }
+   },
+   "prediction_hash": "ddaf981fb457f2b45c3eb4fe90133718f69f4e765213e026175055f6b4110556"
+  },
+  {
+   "dataset": "kmnist",
+   "labels": 640,
+   "seed": 45,
+   "train_hash": "86b2e8d9fbf6542be7ea05f42696c2fec1dca7ce00a992bc18ee82a3be323ae6",
+   "evaluation_hash": "9e1c19b3fdc185411bd1a987deb6a9fda2531116aac060a84c4d878854d1c099",
+   "metrics": {
+    "ridge": {
+     "test_error": 0.5217183747410413,
+     "correct": 7171,
+     "total": 10000
+    },
+    "matched": {
+     "test_error": 0.5936883541154626,
+     "correct": 6059,
+     "total": 10000
+    },
+    "shuffled": {
+     "test_error": 0.6465237390608551,
+     "correct": 5608,
+     "total": 10000
+    },
+    "hybrid": {
+     "correct": 6017,
+     "total": 10000
+    },
+    "independent": {
+     "correct": 7992,
+     "total": 10000
+    }
+   },
+   "prediction_hash": "481ada22d77edd0e3f3905e2df3ed2acd66125d4f64b04c186596b4c242c974a"
+  },
+  {
+   "dataset": "kmnist",
+   "labels": 640,
+   "seed": 46,
+   "train_hash": "fb114ed3ee0a85028f6bc48e489e6b92e8288253ea39f6efebe3d76c6a7747e0",
+   "evaluation_hash": "9e1c19b3fdc185411bd1a987deb6a9fda2531116aac060a84c4d878854d1c099",
+   "metrics": {
+    "ridge": {
+     "test_error": 0.5225945804472726,
+     "correct": 7219,
+     "total": 10000
+    },
+    "matched": {
+     "test_error": 0.5889779558908302,
+     "correct": 6275,
+     "total": 10000
+    },
+    "shuffled": {
+     "test_error": 0.655966413295132,
+     "correct": 5453,
+     "total": 10000
+    },
+    "hybrid": {
+     "correct": 5869,
+     "total": 10000
+    },
+    "independent": {
+     "correct": 7910,
+     "total": 10000
+    }
+   },
+   "prediction_hash": "995dcce0037abec8d70f4901e36daeda4f1505f117489b23f82f73d0e2cbd651"
+  },
+  {
+   "dataset": "kmnist",
+   "labels": 640,
+   "seed": 47,
+   "train_hash": "a504a20276a954667a298c32dc3e15e10f7c72af958070cddbfac11d22200491",
+   "evaluation_hash": "9e1c19b3fdc185411bd1a987deb6a9fda2531116aac060a84c4d878854d1c099",
+   "metrics": {
+    "ridge": {
+     "test_error": 0.513514623294535,
+     "correct": 7213,
+     "total": 10000
+    },
+    "matched": {
+     "test_error": 0.5901032661895874,
+     "correct": 6285,
+     "total": 10000
+    },
+    "shuffled": {
+     "test_error": 0.6642612868445662,
+     "correct": 5424,
+     "total": 10000
+    },
+    "hybrid": {
+     "correct": 6088,
+     "total": 10000
+    },
+    "independent": {
+     "correct": 7950,
+     "total": 10000
+    }
+   },
+   "prediction_hash": "aa073278f37c208cdd6a95b07870c5198a11bc559ec07d3fc412e488c5168c8a"
+  }
+ ]
+}

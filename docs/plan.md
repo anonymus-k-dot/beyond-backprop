@@ -30,6 +30,7 @@ Last updated December 12, 2026.
 | First-neuron generalization | The original lost 1.33 points at 80 labels in the initial diagnostic. Flat prototypes gained 1.13 points in the subsequent replication and 1.39 on the additional pools. |
 | Recursive prototypes | Seven methods, 532 fits. On the new pools the flat graph reached 74.27% versus 73.36% with parents. Keep the flat reference. [Results](RESULTS.md#did-recursion-improve-the-prototype) |
 | Random input features | On the P36 split, switching them off at 80 labels gained 2.34 points. Keep them at 640. [Results and next experiment](next.md) |
+| Pixel and patch representations | The joint pixel model improved accuracy but missed the shuffled-request criterion. A direct ridge readout on local features beat the 32-unit patch graph in all six setting means. [P37–P40](hybrid.md) |
 | Repo | Local Git repository with [origin](https://github.com/anonymus-k-dot/beyond-backprop). P8 covers only the initial publication. |
 | LinkedIn posts | Drafted in a chat session only. Not posted, not saved in the repo. |
 | Active work | None. |
@@ -52,6 +53,28 @@ to win somewhere: higher accuracy, less compute, or something backprop can't do"
 ## Plan log
 
 Newest first.
+
+### P40 — Can NCN use the stronger patch representation?
+
+Post-hoc diagnostic after P39. Reuse its 80- and 640-label pools and evaluation rows. Freeze the independent patch templates from the existing baseline. Center the raw local similarities on training means and normalize each example. Grow up to 32 flat NCN prototypes on those vectors with no direct random inputs. Compare matched residuals with shuffled requests, ordinary ridge on the same normalized vectors (sum-loss penalty 0.6), the P39 hybrid and the original quantile-expanded patch classifier. Extract each pool's similarities once for all new methods. Treat all results as exploratory.
+
+Completed 48 paired pools. Matched requests beat shuffled ones in 42 pairs and direct ridge in only two. The patch graph improved over the pixel hybrid on MNIST and KMNIST at both budgets. [Results and limitations](hybrid.md) · [Records](../results/ncn/local/results.json)
+
+### P37–P39 — Separate construction from prediction, build a rule and test transfer
+
+P37 uses P35 development pools at 80, 160, 320 and 640 labels. Grow flat prototypes with random inputs off and on. Freeze each graph and refit the classifier at both strengths. Compare intermediate strengths and a pooled-pixel ridge baseline. Check the endpoint runs against P35. Cache the graph responses for repeated readouts.
+
+P38 will use these development results to choose a gradient-free replacement for the exact-80 exception. P39 will freeze the rule before evaluating held-out images and a different digit or character dataset, include matched controls and a CNN, and verify checkpoint replay. Keep earlier experiments intact.
+
+P37 finished 128 graph fits on the P35 pools. All 64 endpoint checks matched. Without random columns during growth, final unit pixels scaled by 2 at 80 labels and by 4 at 320 improved the development means. Use a continuous square-root scale to keep the total pixel penalty constant.
+
+#### P38 and P39 frozen specification
+
+Grow a flat graph with strength zero, then refit a ridge readout on intercept, frozen responses and centered unit pooled pixels scaled by sqrt(n/20). Test 80, 160, 320 and 640 labels. Reuse P36 training pools with evaluation on all 6,300 rows per dataset outside the P14 pools and admission reserve, reporting micro and macro accuracy. For character transfer use KMNIST official test data and eight new balanced pools (first 512 rows per class of the P14 permutation, seeds 40–47). All comparisons share each pool. Record the original full graph, zero strength, pixel-only ridge, hybrid and shuffled-request hybrid. Derive P36's budget rule from the two graph runs. Include the existing 200-step CNN and independent patches at 80 and 640 labels.
+
+For adoption require the P36 criteria against full strength on the original two datasets (micro accuracy), a positive four-budget mean versus the budget rule on each of the three datasets and a positive mean versus pixel-only ridge and shuffling on each. Report transfer separately and keep previous APIs available regardless of outcome.
+
+P38–39 completed 576 fits. The hybrid gained 2.75 points at 80 labels and at least 0.65 at 640 on the two original datasets, but missed the shuffled-request criterion on Fashion-MNIST and KMNIST. Keep it experimental. The independent patch baseline won at both budgets on all three datasets.
 
 ### P36 — Can training labels choose the strength of the random input features?
 
@@ -388,7 +411,7 @@ Anyone continuing should know these before quoting results:
 
 ## Next steps (prioritised)
 
-1. **Find where random features start helping.** Test intermediate label counts and separate growth effects from readout effects using the [P36 follow-up](next.md#next-experiment). Then expand the [external comparisons](RESULTS.md#research-claim-and-next-experiment).
+1. **Check what the learned graph adds to local features.** Compare a direct patch readout with and without NCN neurons at matched feature scales and widths. [Proposed follow-up](hybrid.md#next-experiment)
 2. **Literature check for MCN**, especially DeepAFL and SAFLe (arXiv 2512.03336), before any
    novelty claim.
 3. **Raise MCN's accuracy ceiling** (~94% at H=256): add a diversity term to direction choice;

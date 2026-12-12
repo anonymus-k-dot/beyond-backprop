@@ -7,3 +7,5 @@ from .core import (
     removable, rms, scaffold, scores, scores_from_base, select_parents, solve_birth,
 )
 from .adaptive import fit_adaptive, fit_budgeted
+from .hybrid import fit_hybrid
+from .local import fit_patches

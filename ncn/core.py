@@ -258,18 +258,28 @@ def construct(model, base, y, noise, seed, node_cost=NODE_COST, *, pixels_base=N
                        parent_edges=sum(len(n["parents"]) for n in nodes))
 
 
+def prototype_design(model, images):
+    pixel_chart = prototype_chart(images, model["pixel_mean"])
+    cache = {}
+    for node in model["nodes"]:
+        chart = pixel_chart
+        if node["parents"]:
+            responses = torch.cat([cache[p] for p in node["parents"]], dim=1)
+            chart = joint_chart(pixel_chart, responses, node["parent_mean"])
+        cache[node["id"]] = crossing(chart @ node["a"], chart @ node["d"]) / node["scale"]
+    if "pixel_strength" in model:
+        pixels_block = pixel_chart[:, 1:] * model["pixel_strength"]
+        return torch.cat([pixel_chart[:, :1], *cache.values(), pixels_block], 1)
+    return chart_for(scaffold(images, model), cache, list(cache))
+
+
 @torch.inference_mode()
 def scores(model, images):
+    if model.get("variant") == "patch_prototype":
+        from .local import predict_features, similarities
+        return predict_features(model, similarities(images, model["templates"]))
     if "pixel_mean" in model:
-        pixel_chart = prototype_chart(images, model["pixel_mean"])
-        cache = {}
-        for node in model["nodes"]:
-            chart = pixel_chart
-            if node["parents"]:
-                responses = torch.cat([cache[p] for p in node["parents"]], dim=1)
-                chart = joint_chart(pixel_chart, responses, node["parent_mean"])
-            cache[node["id"]] = crossing(chart @ node["a"], chart @ node["d"]) / node["scale"]
-        return chart_for(scaffold(images, model), cache, list(cache)) @ model["weights"]
+        return prototype_design(model, images) @ model["weights"]
     return scores_from_base(model, scaffold(images, model))
 
 

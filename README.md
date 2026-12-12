@@ -6,6 +6,8 @@ The strongest NCN in the [final image comparison](docs/RESULTS.md#did-recursion-
 
 [Results and limitations](docs/RESULTS.md) · [Research paper](docs/NCN_PAPER.md) · [Experiment log](docs/plan.md)
 
+**Latest experiments** — [P37–P40](docs/hybrid.md) separate neuron growth from classification, test two new NCN models and add KMNIST character recognition. The joint pixel and prototype model improved on the budget rule across all three datasets on average. It failed the shuffled-request check on two. Independent patches remain the strongest overall comparison in that study.
+
 **Low-label update** — In a [separate comparison](docs/next.md), disabling the random input features at 80 labels improved mean accuracy from **68.01% to 70.35%**. At 640 labels the same policy retains the full model and its **80.71%** accuracy. Compare methods within each study because the partitions differ.
 
 ## Quick start
@@ -15,6 +17,7 @@ From the repository root, check the P32 graph comparison and P36 input-strength 
 ```powershell
 python verify_ncn_results.py
 python -m benchmarks.verify_adaptive
+python -m benchmarks.verify_hybrid --local results/ncn/local
 ```
 
 For the models and tests, use Python 3.11 and install the dependencies in a virtual environment.

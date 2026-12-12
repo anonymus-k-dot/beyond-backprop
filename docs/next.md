@@ -65,9 +65,9 @@ Run `python -m benchmarks.ncn_scaffold` with CUDA and both torchvision training 
 
 This is an exploratory comparison on the reused P31 replication partition, seeds 10–17. Each dataset shares 10,240 evaluation images across pools, and the 80-label sets are nested in the 640-label sets. Win counts are descriptive. Compare methods within this table. The 74.27% headline uses a different partition.
 
-## Next experiment
+## Follow-up
 
-Use the P35 development pools at 80, 160, 320 and 640 labels. Grow each graph with random features on or off, then freeze its neurons and refit the final ridge classifier both ways. These four combinations will show whether the features change which neurons survive, the final predictions, or both. Fix any proposed rule before evaluating it on a separate dataset. Keep the current 80-label exception until that evidence exists.
+[P37–P40](hybrid.md) completed the growth and readout comparison, tested a continuous alternative, and evaluated patch inputs on MNIST, Fashion-MNIST and KMNIST. The new rule missed the shuffled-request criterion. Keep the existing budget model as the reference while testing whether a compact graph can retain the predictive information in local similarities.
 
 ## Goal
 
