@@ -54,6 +54,18 @@ to win somewhere: higher accuracy, less compute, or something backprop can't do"
 
 Newest first.
 
+### P45 — Continual NCN and recursive self-improvement
+
+Keep the P44 checkpoint frozen. Add a persistent, opt-in learner for incoming user messages with trusted reply targets. Grow sparse crossing units only for residual next-token errors. Support previously unseen words and protect earlier teaching inputs and explicitly locked base inputs from later interference. Use bounded recursive self-improvement (RSI) of the growth policy. Test neighboring policies on future examples before fitting those examples. Allow a winning policy to propose the next challengers. Never treat the model's own generated answers as ground truth.
+
+Measure pre-update loss, retention after multiple streams, transfer to unseen prompts and drift on unrelated base messages. Compare the adaptive policy against fixed growth and the frozen network. Verify that saved state survives restart, conflicting corrections are handled explicitly, and updates never modify the original checkpoint. Report storage overhead and the limits of retention and self-improvement.
+
+Use three blocks of 256 distinct validation conversation starters as a natural stream. Score new replies before fitting and replay every teaching prompt after reload. Reserve 32 test starters as locked anchors and 128 as unprotected drift probes. Separately introduce 48 fictitious exhibit names with randomized destinations, two labeled phrasings and one unseen phrasing each. Compare fixed and adaptive growth with identical ordering. The synthetic stream isolates local transfer and does not establish general language ability.
+
+Follow-up from a manual failure. Equally close exemplars could cause an unrelated exhibit name to be emitted. Abstain from the learned update on ties between incompatible nearest active centers. Add 48 unseen names plus incomplete and ambiguous queries as negative controls. Keep these separate from the original base probes.
+
+Completed [P45](continual.md). The adaptive layer added 9,692 crossing units and recalled 768/768 tokenized replies after restart. All locked and unprotected base probes were unchanged. On the synthetic stream both growth policies got 48/48 unseen phrasings right and activated on zero of 51 negative controls. Adaptive growth improved probability assignment there but failed to beat the frozen listener on new natural dialogue. Keep the learner opt-in. Next measure generalization per stored byte against a nearest-neighbor memory and test learned semantic features on harder paraphrases.
+
 ### P44 — Learn event effects and reactions without authored response rules
 
 Use annotated event consequences as additional training data. Learn mappings from event text to likely effects and reactions, then condition listener generation on those predictions. Keep the 500,000-scalar budget and P43 as a control. Use analytical construction only. No authored word lists for event recognition, sentiment, questions or reply selection. Keep evaluation prompts out of fitting and select strengths on validation.

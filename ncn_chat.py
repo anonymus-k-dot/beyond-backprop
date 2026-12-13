@@ -45,6 +45,11 @@ def event_chat():
     return EventChat()
 
 
+def rsi_chat(state=None):
+    from demos.continual_ncn import ContinualChat, DEFAULT_STATE
+    return ContinualChat(state or DEFAULT_STATE)
+
+
 def completion():
     from demos.word_generation import Completion
     return Completion()
@@ -71,6 +76,7 @@ def dictionary():
 
 
 MODELS = {
+    "rsi-chat": ModelSpec("Continual NCN. /teach message => reply | /correct reply | /protect message | /stats. Teaching persists across resets.", rsi_chat),
     "event-chat": ModelSpec("Experimental 500k NCN listener with learned effects and reactions.", event_chat),
     "context-chat": ModelSpec("Experimental NCN listener using up to three earlier messages. /reset clears memory.", context_chat),
     "ncn-chat": ModelSpec("500k NCN listener. Tell me about your day, or use /reset for a new conversation.", reply_chat),
@@ -126,6 +132,11 @@ class Interface:
             return self.select(self.active)
         if command == "/quit":
             return None
+        handler = getattr(self.sessions[self.active], "command", None)
+        if handler:
+            result = handler(line)
+            if result is not None:
+                return result
         return HELP
 
 
@@ -138,8 +149,12 @@ if __name__ == "__main__":
     parser.add_argument("--model", choices=MODELS, default="ncn-chat")
     parser.add_argument("--say", action="append", help="Run a turn and exit. Repeat for a conversation.")
     parser.add_argument("--show-source", action="store_true", help="Label generated replies and session operations")
+    parser.add_argument("--state", help="Local SQLite file used only by rsi-chat")
     args = parser.parse_args()
-    ui = Interface(args.model)
+    registry = MODELS.copy()
+    if args.state:
+        registry["rsi-chat"] = ModelSpec(MODELS["rsi-chat"].description, lambda: rsi_chat(args.state))
+    ui = Interface(args.model, registry)
     try:
         if not args.say:
             print(HELP)

@@ -12,6 +12,20 @@ The strongest NCN in the [final image comparison](docs/RESULTS.md#did-recursion-
 
 ## Quick start
 
+### Teach NCN as you go
+
+Run `python ncn_chat.py --model rsi-chat --show-source` after installing the dependencies. Type the following lines in chat.
+
+```text
+I was rejected by the college.
+/correct I'm sorry. Are you applying somewhere else?
+/reset
+I was rejected by the college.
+/stats
+```
+
+Each correction grows local next-token neurons alongside the frozen Event NCN. Only explicit feedback teaches it. The learner keeps its state in `data/continual_ncn.sqlite` across restarts. Use `--state` to separate experiments. The adaptive policy changes how far future corrections generalize. [Usage, retention tests and limits of recursive self-improvement](docs/continual.md)
+
 ### Chat with the offline NCN
 
 Run the [500,000-parameter listener](results/reply_ncn/model.pt) after installing the dependencies. The model uses your message to predict a new reply one word at a time. It works best on short personal experiences and can misunderstand questions or miss the tone.
