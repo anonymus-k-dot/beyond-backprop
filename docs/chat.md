@@ -20,10 +20,87 @@ This small English word model works best on short personal experiences. It can m
 
 ```powershell
 python ncn_chat.py --show-source
-python ncn_chat.py --show-source --say "My name is Ali." --say "I have a job interview tomorrow." --say "What is my name?"
+python ncn_chat.py --say "I have a job interview tomorrow." --say "I got the job!"
+python ncn_chat.py --model learned-chat --show-source --say "My name is Ali." --say "What is my name?"
 ```
 
-The CLI opens the learned listener. Type `/use text` for sentence completion, `/use learned-chat` to return, `/reset` to clear the active session, and `/quit` to exit. `--show-source` labels neural replies as `generated` and authored operations as `session`. Explicit names, locations, preferences, corrections and greetings use the existing dialogue parser and session-local facts. Facts disappear on reset or exit. The network's weights do not change during a conversation. The Python `Interface()` constructor retains its weather default for compatibility.
+The CLI opens `ncn-chat`. Use `/use text` for sentence completion, `/use ncn-chat` to return, `/reset` to clear the active session and `/quit` to exit. The older `/use learned-chat` route includes authored handling of names, locations, preferences, corrections and greetings. Only that route uses the session parser in these examples. The flag `--show-source` labels generated replies and session operations. The Python `Interface()` constructor retains its weather default for compatibility.
+
+### Context and outcomes
+
+Run the experimental 500,000-scalar model with `python ncn_chat.py --model context-chat` or type `/use context-chat` during a session. Use `/reset` to forget earlier turns. The default remains `ncn-chat`.
+
+The [P43 trainer](../benchmarks/train_context.py) uses the same 36,629 training turns as P42. It uses the dataset's 32 emotion categories as extra supervision. The [chatbot](../demos/context_ncn.py) sees only conversation text. It receives neither the category nor the dataset's situation description at inference. It has no hand-written sentiment or tense preferences. It shares the earlier decoder's punctuation, question, repetition and beam search rules.
+
+- The [checkpoint](../results/context_ncn/model.pt) keeps 8,192 token priors, 150,000 local word transitions and 71,904 direct message connections. A further 16,000 crossing units associate user words and word pairs with emotion categories. Another 8,000 raise or lower the likelihood of reply words given the inferred category. Each unit stores two scalars. Vocabulary, categories, sparse destinations and calibration settings are extra state.
+- The new units use smoothed log ratios from counts. The trainer selects strong associations and writes displacements via the NCN preimage. This is a closed-form construction without backpropagation. The experiment does not establish an advantage over implementing the same mappings with tables.
+- At runtime the model combines evidence from the current message and up to three earlier user messages, each limited to 64 tokens. Evidence decays by 0.7 per turn. The model normalizes the category scores, averages their signed effects on reply words and scales that contribution by 0.5. Direct topical cues use the strongest decayed value for each word. The previous assistant reply supplies separate cues. The [validation grid](../results/context_ncn/training.json) selected decay and category strength.
+
+#### What improved
+
+The [evaluation](../benchmarks/evaluate_context.py) uses the previously examined test split. Lower bits per token means higher probability for the real next word, given the real preceding reply words. These scores precede generation and any authored steering.
+
+| Configuration | All 5,242 replies | 2,702 replies with user history | 174 replies with two or more earlier user turns |
+|---|---:|---:|---:|
+| P42 | 5.823 | 6.150 | 6.429 |
+| P43 without the emotion layer | 5.815 | 6.135 | 6.406 |
+| P43 without earlier user messages | 5.807 | 6.139 | 6.411 |
+| P43 with exchanged user histories of the same length | 5.821 | 6.165 | 6.436 |
+| P43 with one earlier user message | 5.798 | 6.122 | 6.408 |
+| P43 with up to three earlier user messages | **5.798** | **6.121** | **6.394** |
+
+Earlier user turns raised exact emotion classification on later turns from 19.5% to 35.2%. This is limited short-term context. Only 40 test replies had three prior user turns.
+
+For a harder matching check, we formed 778 disjoint pairs of conversation starters with differing labels and overlapping vocabulary. We matched greedily by decreasing binary TF-IDF cosine similarity, requiring at least 0.25. We compared the joint likelihood of each pair of real replies against the swapped assignment. Ties count half. P43 scored **76.7%**, compared with **73.3%** for P42 and **73.1%** for P43 with its intermediate layer disabled. Word overlap is an imperfect proxy for shared subject matter.
+
+#### Where it still fails
+
+On [16 manually written outcome pairs](../benchmarks/context_probes.py) both P42 and P43 assigned 12 pairs correctly. P43 without the emotion layer got 13. With each outcome moved to the previous user turn, the current input fixed to “It happened yesterday.” and no intervening listener text, P43 got 13 correct while P42 tied on all 16. Direct history cues alone also got 13. The extra layer has yet to show a gain on this small challenge.
+
+P43 produced different text on 12 of 16 direct pairs and 11 of 16 history-only pairs. A different answer can still be inappropriate. The model congratulated the speaker after “I got the job.” but asked “What kind of job is it?” after “I lost the job.” It congratulated a parent for both graduation and expulsion. See [all generated examples and scores](../results/context_ncn/results.json). There was no independent human rating.
+
+Rebuild with the original EmpatheticDialogues archive mentioned below. The evaluator also needs the bundled P42 baseline.
+
+```powershell
+python -m benchmarks.train_context
+python -m benchmarks.evaluate_context --model scratch/context_ncn/model.pt
+python -m unittest tests.test_context_ncn
+```
+
+### Reply model
+
+The [new listener](../demos/reply_ncn.py) starts a fresh answer on each turn. In a local run the two job messages above produced “I hope you get the job!” and “Congratulations! What kind of job is it?” On a fresh session “I just got a new puppy!” produced “What kind of puppy did you get?” The model also misses direct questions. It answered “What is your name?” with “I can relate to that.”
+
+The [trainer](../benchmarks/train_reply.py) uses 36,629 listener turns from the EmpatheticDialogues training split. It learns two kinds of sparse connections without gradients.
+
+1. **Word order.** A distribution over 8,192 tokens supplies the starting probabilities. Another 150,000 crossing units capture transitions after the last one, two or three listener tokens, with shorter histories taking over for rare sequences. Each reply begins with three start markers.
+2. **Message context.** For each response word the initial residual is its presence in a training reply minus its average presence. The trainer scores how well individual user words, adjacent pairs and earlier listener words predict positive residuals. It selects 95,904 connections by regularized squared-error reduction scaled by word frequency. It solves a joint scale per output word to account for cues firing together, then writes the resulting lifts into crossing units using the NCN preimage. These residuals measure word presence across a turn, independently of next-token error.
+
+The [checkpoint](../results/reply_ncn/model.pt) holds 8,192 priors plus a center and displacement for each of 245,904 units, totaling **500,000 frozen scalars**. The vocabulary, integer destinations and validation-selected strength of 0.75 are additional state. At each step the model multiplies the local distribution by `(1 + summed lift)^0.75` and normalizes. Sparse lookup evaluates only matching integer centers, where the crossing equals the absolute displacement. This is a sparse word model with a closed-form residual fit. The experiment does not isolate an advantage of the crossing activation over a lookup table.
+
+The context contains up to 64 current user tokens and 16 tokens from the previous assistant turn. The last four generated replies are kept for repetition checks. There is no transcript search, stored response bank or persistent fact memory. The decoder uses beam search, punctuation and repetition constraints, an optional one-word exclamation and hand-written word preferences for tone and tense. Use `ReplyChat(steer=False)` from `demos.reply_ncn` to disable the tone and tense rules. Both modes generate from the same weights.
+
+#### What the tests measure
+
+The [single-pass fit](../results/reply_ncn/results.json) beat a [four-round fit](../results/reply_ncn/four_rounds.json) at the same size. Validation loss was 5.792 versus 5.805 bits per token. The four-round fit reduced training squared error more. Updating residuals after each batch did not improve generalization here.
+
+| Model | Correct context | No context | Swapped context | Correct pair assignments |
+|---|---:|---:|---:|---:|
+| One round | 5.823 | 5.911 | 5.965 | 2,256 / 2,621 |
+| Four rounds | 5.838 | 5.911 | 5.979 | 2,191 / 2,621 |
+
+The first three columns report bits per token over 78,835 targets in 5,242 test turns. Lower is better. Both versions received the real preceding reply tokens. We exchanged complete contexts between halves of the split and compared the total log probability of the two real replies under each assignment. The **86.1%** single-pass result measures context matching before decoding. It gives no percentage of appropriate generated answers. Randomly paired contexts often differ in subject, making this easier than distinguishing good and bad news on the same topic.
+
+The [generation check](../results/reply_ncn/generation.json) used the first 64 test conversation starters with fresh sessions and deterministic decoding. The default produced 53 distinct replies, including 25 exact tokenized training turns. Disabling word preferences gave 54 distinct and 24 exact matches. In both modes every reply changed when prompts rotated by one, none began with the complete user message and none repeated a word pair. Exact matching misses partial copies. These are development comparisons on previously examined splits. Relevance and tone still need independent human evaluation.
+
+To rebuild, place the original archive at `data/empatheticdialogues.tar.gz` using the download command below. These commands write separate results and generated examples in scratch.
+
+```powershell
+python -m benchmarks.train_reply
+python -m benchmarks.train_reply --rounds 4 --out scratch/reply_four
+python -m benchmarks.evaluate_reply --model scratch/reply_ncn/model.pt
+python -m unittest tests.test_reply_ncn
+```
 
 ### Training and evaluation
 

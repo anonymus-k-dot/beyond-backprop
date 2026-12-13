@@ -30,6 +30,16 @@ def learned_chat():
     return LearnedChat()
 
 
+def reply_chat():
+    from demos.reply_ncn import ReplyChat
+    return ReplyChat()
+
+
+def context_chat():
+    from demos.context_ncn import ContextChat
+    return ContextChat()
+
+
 def completion():
     from demos.word_generation import Completion
     return Completion()
@@ -56,6 +66,8 @@ def dictionary():
 
 
 MODELS = {
+    "context-chat": ModelSpec("Experimental NCN listener using up to three earlier messages. /reset clears memory.", context_chat),
+    "ncn-chat": ModelSpec("500k NCN listener. Tell me about your day, or use /reset for a new conversation.", reply_chat),
     "noise-chat": ModelSpec("500k weight-scripted English chat. Say hello or tell me about yourself.", noise_chat),
     "learned-chat": ModelSpec("500k English dialogue. Tell me about your day or type /use text.", learned_chat),
     "text": ModelSpec("500k English completion. Enter a sentence beginning, e.g. I went to the park", completion),
@@ -117,7 +129,7 @@ if __name__ == "__main__":
     if not sys.stdin.isatty():
         sys.stdin.reconfigure(encoding="utf-8")
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--model", choices=MODELS, default="learned-chat")
+    parser.add_argument("--model", choices=MODELS, default="ncn-chat")
     parser.add_argument("--say", action="append", help="Run a turn and exit. Repeat for a conversation.")
     parser.add_argument("--show-source", action="store_true", help="Label generated replies and session operations")
     args = parser.parse_args()

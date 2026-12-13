@@ -1,0 +1,66 @@
+{
+  "parameters": 500000,
+  "situation_inputs": 16000,
+  "situation_outputs": 8000,
+  "growth": [
+    {
+      "added": 71904,
+      "squared_error_drop": 12038.883335336937
+    }
+  ],
+  "corpus_sha256": "56f234d77b7dd1f005fd365bb17769cfe346c3c84295b69bc069c8ccb83be03d",
+  "train_turns": 36629,
+  "validation_turns": 5712,
+  "grid": [
+    {
+      "memory": 0.0,
+      "tone": 0.0,
+      "bits": 5.790751993945659
+    },
+    {
+      "memory": 0.0,
+      "tone": 0.5,
+      "bits": 5.774462680542374
+    },
+    {
+      "memory": 0.0,
+      "tone": 1.0,
+      "bits": 5.780954427537199
+    },
+    {
+      "memory": 0.35,
+      "tone": 0.0,
+      "bits": 5.78491196204148
+    },
+    {
+      "memory": 0.35,
+      "tone": 0.5,
+      "bits": 5.765510562242119
+    },
+    {
+      "memory": 0.35,
+      "tone": 1.0,
+      "bits": 5.771442261844586
+    },
+    {
+      "memory": 0.7,
+      "tone": 0.0,
+      "bits": 5.781619889068388
+    },
+    {
+      "memory": 0.7,
+      "tone": 0.5,
+      "bits": 5.762360665327883
+    },
+    {
+      "memory": 0.7,
+      "tone": 1.0,
+      "bits": 5.771301238033119
+    }
+  ],
+  "settings": {
+    "strength": 0.75,
+    "memory": 0.7,
+    "tone": 0.5
+  }
+}

@@ -12,6 +12,19 @@ The strongest NCN in the [final image comparison](docs/RESULTS.md#did-recursion-
 
 ## Quick start
 
+### Chat with the offline NCN
+
+Run the [500,000-parameter listener](results/reply_ncn/model.pt) after installing the dependencies. The model uses your message to predict a new reply one word at a time. It works best on short personal experiences and can misunderstand questions or miss the tone.
+
+```powershell
+python ncn_chat.py
+python ncn_chat.py --say "I have a job interview tomorrow." --say "I got the job!"
+```
+
+The second command produced “I hope you get the job!” followed by “Congratulations! What kind of job is it?” Use `/reset` to clear recent replies. See [how the listener was trained and tested](docs/chat.md#reply-model).
+
+Try `python ncn_chat.py --model context-chat` for the [experimental listener](docs/chat.md#context-and-outcomes). It uses up to three earlier user messages and infers emotion without hand-written tone rules. It improved reply prediction but still confuses opposite outcomes on the same subject.
+
 ### Generate English text offline
 
 With the dependencies installed, run the 500,000-parameter speaker model from the repository root. The [checkpoint](results/word_completion/model.pt) is included.

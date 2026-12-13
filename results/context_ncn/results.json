@@ -1,0 +1,299 @@
+{
+  "turns": 5242,
+  "later_turns": 2702,
+  "targets": 78835,
+  "later_targets": 42861,
+  "deeper_turns": 174,
+  "deeper_targets": 2542,
+  "likelihood": {
+    "p42": {
+      "bits": 5.8232122488646425,
+      "later_bits": 6.1500677512248245,
+      "deeper_bits": 6.4285700268204335
+    },
+    "direct": {
+      "bits": 5.821742594397232,
+      "later_bits": 6.148405081247626,
+      "deeper_bits": 6.418089583147369
+    },
+    "no_situation": {
+      "bits": 5.814503578777245,
+      "later_bits": 6.135090231001441,
+      "deeper_bits": 6.406291937724555
+    },
+    "no_history": {
+      "bits": 5.807449267597683,
+      "later_bits": 6.139054249043797,
+      "deeper_bits": 6.411296963244518
+    },
+    "swapped_history": {
+      "bits": 5.821357650376965,
+      "later_bits": 6.164636184985672,
+      "deeper_bits": 6.435933484187736
+    },
+    "last_only": {
+      "bits": 5.798308695945097,
+      "later_bits": 6.122241832949175,
+      "deeper_bits": 6.408304423260091
+    },
+    "full": {
+      "bits": 5.797835734497707,
+      "later_bits": 6.121371906542768,
+      "deeper_bits": 6.393636478450894
+    }
+  },
+  "same_topic": {
+    "p42": {
+      "pairs": 778,
+      "correct": 569,
+      "ties": 3,
+      "accuracy": 0.7332904884318766
+    },
+    "direct": {
+      "pairs": 778,
+      "correct": 567,
+      "ties": 3,
+      "accuracy": 0.730719794344473
+    },
+    "no_situation": {
+      "pairs": 778,
+      "correct": 567,
+      "ties": 3,
+      "accuracy": 0.730719794344473
+    },
+    "full": {
+      "pairs": 778,
+      "correct": 595,
+      "ties": 3,
+      "accuracy": 0.7667095115681234
+    }
+  },
+  "outcomes": {
+    "p42": {
+      "pairs": 16,
+      "correct": 12,
+      "ties": 0,
+      "accuracy": 0.75
+    },
+    "direct": {
+      "pairs": 16,
+      "correct": 13,
+      "ties": 0,
+      "accuracy": 0.8125
+    },
+    "no_situation": {
+      "pairs": 16,
+      "correct": 13,
+      "ties": 0,
+      "accuracy": 0.8125
+    },
+    "full": {
+      "pairs": 16,
+      "correct": 12,
+      "ties": 0,
+      "accuracy": 0.75
+    }
+  },
+  "earlier_outcomes": {
+    "p42": {
+      "pairs": 16,
+      "correct": 0,
+      "ties": 16,
+      "accuracy": 0.5
+    },
+    "direct": {
+      "pairs": 16,
+      "correct": 0,
+      "ties": 16,
+      "accuracy": 0.5
+    },
+    "no_situation": {
+      "pairs": 16,
+      "correct": 13,
+      "ties": 0,
+      "accuracy": 0.8125
+    },
+    "full": {
+      "pairs": 16,
+      "correct": 13,
+      "ties": 0,
+      "accuracy": 0.8125
+    }
+  },
+  "emotion": {
+    "0.0": {
+      "first": 0.3578740157480315,
+      "later": 0.19467061435973354
+    },
+    "0.7": {
+      "first": 0.3578740157480315,
+      "later": 0.35233160621761656
+    }
+  },
+  "examples": [
+    {
+      "prompt": "I got the job.",
+      "reply": "Congratulations! What kind of job is it?",
+      "history_only": "What kind of job is it?"
+    },
+    {
+      "prompt": "I lost the job.",
+      "reply": "What kind of job is it?",
+      "history_only": "I am sorry to hear that."
+    },
+    {
+      "prompt": "I passed my exam.",
+      "reply": "Congratulations! Did you study hard for it?",
+      "history_only": "Did you study hard for it?"
+    },
+    {
+      "prompt": "I failed my exam.",
+      "reply": "Did you study hard for it?",
+      "history_only": "Did you tell him about it?"
+    },
+    {
+      "prompt": "I bought a new car.",
+      "reply": "What kind of car is it?",
+      "history_only": "What kind of car is it?"
+    },
+    {
+      "prompt": "I crashed my new car.",
+      "reply": "What kind of car is it?",
+      "history_only": "What kind of car is it?"
+    },
+    {
+      "prompt": "My dog had puppies.",
+      "reply": "I'm sorry to hear about your dog.",
+      "history_only": "I am sorry to hear that."
+    },
+    {
+      "prompt": "My dog died.",
+      "reply": "I'm sorry to hear that.",
+      "history_only": "I am sorry to hear that."
+    },
+    {
+      "prompt": "I found my wallet.",
+      "reply": "I bet it brought back memories.",
+      "history_only": "Did you tell him about it?"
+    },
+    {
+      "prompt": "I lost my wallet.",
+      "reply": "Did you find out what it was?",
+      "history_only": "I am sorry to hear that."
+    },
+    {
+      "prompt": "I got married yesterday.",
+      "reply": "How long have you been married?",
+      "history_only": "How long have you been married?"
+    },
+    {
+      "prompt": "My marriage ended yesterday.",
+      "reply": "Congratulations! That must have been married for you.",
+      "history_only": "Did you tell him about it?"
+    },
+    {
+      "prompt": "My mother came home from the hospital.",
+      "reply": "Aww I'm sorry to hear that.",
+      "history_only": "Did you tell him about it?"
+    },
+    {
+      "prompt": "My mother went to the hospital.",
+      "reply": "I'm sorry to hear about your grandmother.",
+      "history_only": "I am sorry to hear that."
+    },
+    {
+      "prompt": "My team won the game.",
+      "reply": "Awesome! What team does he play?",
+      "history_only": "What team does he play?"
+    },
+    {
+      "prompt": "My team lost the game.",
+      "reply": "What team does he play?",
+      "history_only": "Did you tell him about it?"
+    },
+    {
+      "prompt": "I loved my birthday party.",
+      "reply": "What kind of pet was it?",
+      "history_only": "Was it a birthday party?"
+    },
+    {
+      "prompt": "I hated my birthday party.",
+      "reply": "That is a nice surprise.",
+      "history_only": "That is a nice surprise."
+    },
+    {
+      "prompt": "My son graduated from school.",
+      "reply": "Congratulations! I am so proud of him!",
+      "history_only": "Congratulations! I am so proud of him!"
+    },
+    {
+      "prompt": "My son was expelled from school.",
+      "reply": "Congratulations! I am so proud of him!",
+      "history_only": "Congratulations! You must be so proud!"
+    },
+    {
+      "prompt": "I got a raise at work.",
+      "reply": "Congratulations! That sounds like a great career.",
+      "history_only": "Did you tell him about it?"
+    },
+    {
+      "prompt": "I got fired at work.",
+      "reply": "I'm sorry to hear that.",
+      "history_only": "Did you tell him about it?"
+    },
+    {
+      "prompt": "I enjoyed my vacation.",
+      "reply": "Where are you headed?",
+      "history_only": "Where are you headed?"
+    },
+    {
+      "prompt": "My vacation was cancelled.",
+      "reply": "Where are you headed?",
+      "history_only": "Where are you headed?"
+    },
+    {
+      "prompt": "My friend remembered my birthday.",
+      "reply": "That sounds like a nice surprise.",
+      "history_only": "Did you tell him about it?"
+    },
+    {
+      "prompt": "My friend forgot my birthday.",
+      "reply": "That sounds like a nice surprise.",
+      "history_only": "Did you tell him about it?"
+    },
+    {
+      "prompt": "I am excited about my flight.",
+      "reply": "I hope you enjoy the flight!",
+      "history_only": "Did you tell him about it?"
+    },
+    {
+      "prompt": "I am scared about my flight.",
+      "reply": "I would be scared too.",
+      "history_only": "I would be scared too."
+    },
+    {
+      "prompt": "I was accepted into college.",
+      "reply": "Congratulations! That is a huge accomplishment.",
+      "history_only": "Congratulations! Did you tell him about it?"
+    },
+    {
+      "prompt": "I was rejected by the college.",
+      "reply": "That is a huge accomplishment.",
+      "history_only": "Did you tell him about it?"
+    },
+    {
+      "prompt": "My interview went really well.",
+      "reply": "Congrats! What kind of job is it?",
+      "history_only": "I hope you get the job!"
+    },
+    {
+      "prompt": "My interview went really badly.",
+      "reply": "What kind of job is it?",
+      "history_only": "Did you tell him about it?"
+    }
+  ],
+  "different_answers": {
+    "reply": 12,
+    "history_only": 11
+  }
+}

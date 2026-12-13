@@ -1,0 +1,22 @@
+{
+  "unsteered": {
+    "count": 64,
+    "distinct": 54,
+    "ended": 64,
+    "repeated_bigram": 0,
+    "exact_train_turn": 24,
+    "median_ms": 62.36,
+    "changed_on_rotation": 64,
+    "starts_with_user_turn": 0
+  },
+  "default": {
+    "count": 64,
+    "distinct": 53,
+    "ended": 64,
+    "repeated_bigram": 0,
+    "exact_train_turn": 25,
+    "median_ms": 66.58,
+    "changed_on_rotation": 64,
+    "starts_with_user_turn": 0
+  }
+}

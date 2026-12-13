@@ -7,7 +7,7 @@ still open**, so someone can take over without the chat history.
 **Rule: every new plan gets added here before work starts** (a new entry at the top of
 [Plan log](#plan-log)), and its outcome gets filled in when it finishes.
 
-Last updated December 12, 2026.
+Last updated December 13, 2026.
 
 ---
 
@@ -53,6 +53,24 @@ to win somewhere: higher accuracy, less compute, or something backprop can't do"
 ## Plan log
 
 Newest first.
+
+### P43 — Distinguish outcomes and remember earlier user turns
+
+Build a separate 500,000-scalar listener that infers the speaker's situation from words and word pairs. Use the dataset's emotion labels only for fitting on the training partition and for evaluation. Construct a sparse intermediate layer and its connections to response words analytically. Allow up to three earlier user turns, with decreasing influence. Disable P42's authored tone and tense preferences. Select strengths on validation.
+
+Compare with P42 on reply likelihood, on test starters with overlapping vocabulary but different emotion labels, and on fixed same-topic outcome contrasts. For later replies compare intact, missing and exchanged user history with the latest message and previous listener held fixed. Check the intermediate layer separately and inspect generation. These are development tests on previously used data. Keep P42 available and use a separate command for the candidate until it demonstrates better behavior.
+
+Follow-up after inspecting P43. Only 174 test replies have multiple earlier user messages. Compare all available history against just the last user message on this subset. Measure generated replies as well as likelihood on the outcome contrasts. Prevent the model from reusing a recent question just by adding an exclamation.
+
+Completed [P43](chat.md#context-and-outcomes). Matching on 778 pairs improved from 73.3% to 76.7%. The 16 direct outcome probes stayed at 12 correct. Holding the current input constant and putting the outcome in history gave 13 correct versus 16 ties for P42. On the 174 deeper turns, full history scored 6.394 bits/token versus 6.408 with one prior user message. Keep `context-chat` experimental. Next, isolate event words from subject words and test whether changing only the outcome changes the generated reply appropriately.
+
+### P42 — Generate the other speaker's turn from residuals
+
+Build a separate 500,000-scalar NCN chatbot. Use only training conversations to learn local listener transitions and grow connections from user words and adjacent word pairs to underpredicted reply words. Begin each answer with an empty prefix. Keep previous dialogue separate from the new answer. Use no scripted answers or retrieval in the new route. Choose conditioning strength on validation. Compare true, swapped and absent messages on the existing test conversations, with reply prefixes held fixed. Check generated turns for repetition, training matches and whether the answer changes with the message. These are development checks on a previously examined dataset.
+
+Follow-up control after inspecting the four-round model. Fit the same number of prompt connections in a single pass and calibrate it independently to check the contribution of updating residuals between batches.
+
+Completed. Use the [single-pass model](../results/reply_ncn/model.pt) as the terminal default. It scored 5.823 bits/token and assigned 86.1% of reply pairs correctly. Recomputing residuals over four batches reduced training error further but worsened both evaluation measures. Of 64 generated replies, 53 were distinct and 25 matched whole training replies. Next test whether the model distinguishes different outcomes on the same topic and can use prior user turns. [Method and limitations](chat.md#reply-model)
 
 ### P41 — Make the 500,000-parameter English generator usable
 

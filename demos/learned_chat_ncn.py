@@ -39,7 +39,7 @@ def surface(tokens):
     return re.sub(r"(^|[.!?] )([a-z])", lambda m: m[1]+m[2].upper(), s)
 
 
-def load_splits(path):
+def load_splits(path, *, include_context=False):
     if hashlib.sha256(path.read_bytes()).hexdigest() != DIGEST:
         raise ValueError("Expected the original EmpatheticDialogues archive")
     splits, seen = {}, set()
@@ -48,7 +48,8 @@ def load_splits(path):
             conversations = defaultdict(list)
             with archive.extractfile(f"empatheticdialogues/{split}.csv") as stream:
                 for row in csv.DictReader(io.TextIOWrapper(stream, encoding="utf8")):
-                    conversations[row["conv_id"]].append((int(row["utterance_idx"]), words(row["utterance"])))
+                    conversations[row["conv_id"]].append(
+                        (int(row["utterance_idx"]), words(row["utterance"]), row["context"]))
             if seen.intersection(conversations):
                 raise ValueError("Conversation leakage between partitions")
             seen.update(conversations)
@@ -56,7 +57,11 @@ def load_splits(path):
             for turns in conversations.values():
                 ordered = sorted(turns, key=lambda t:t[0])
                 for i in range(1, len(ordered), 2):
-                    pairs.append((ordered[i-2][1] if i>=2 else [], ordered[i-1][1], ordered[i][1]))
+                    pair = (ordered[i-2][1] if i>=2 else [], ordered[i-1][1], ordered[i][1])
+                    if include_context:
+                        earlier = [turn[1] for turn in ordered[:i-1:2]]
+                        pair += (earlier, ordered[i-1][2])
+                    pairs.append(pair)
             splits[split] = pairs
     return splits
 
@@ -379,11 +384,19 @@ class LearnedChat:
 
 def tilted_event_prob(decoder, keys, y, ends, pairs, vocab):
     """Normalize the lexical tilt exactly, using the sparse backoff sum."""
+    def boosts():
+        for old, user, _ in pairs:
+            history, prompt = ([vocab.get(w,UNK) for w in seq] for seq in (old,user))
+            yield decoder.lexical_boost(history, prompt)
+    return reweighted_event_prob(decoder, keys, y, ends, boosts())
+
+
+def reweighted_event_prob(decoder, keys, y, ends, boosts):
+    """Score with one vector of log probability adjustments per turn."""
     result = decoder.event_prob(keys,y)
     start = 0
-    for (old,user,_), end in zip(pairs,ends):
-        history, prompt = ([vocab.get(w,UNK) for w in seq] for seq in (old,user))
-        multiplier = np.exp(decoder.lexical_boost(history,prompt))
+    for boost, end in zip(boosts, ends, strict=True):
+        multiplier = np.exp(boost)
         norm = np.full(end-start,decoder.prior @ multiplier)
         for level, all_keys in enumerate(keys):
             k, reverse = np.unique(all_keys[start:end],return_inverse=True)
