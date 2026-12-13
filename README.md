@@ -25,6 +25,13 @@ The second command produced “I hope you get the job!” followed by “Congrat
 
 Try `python ncn_chat.py --model context-chat` for the [experimental listener](docs/chat.md#context-and-outcomes). It uses up to three earlier user messages and infers emotion without hand-written tone rules. It improved reply prediction but still confuses opposite outcomes on the same subject.
 
+[Event NCN](docs/events.md) also predicts words associated with likely consequences and reactions. Try a conversation or compare what changes between two events. The experimental model uses no scripted event responses.
+
+```powershell
+python ncn_chat.py --model event-chat
+python -m demos.event_ncn "I bought a new car." --compare "I crashed my new car."
+```
+
 ### Generate English text offline
 
 With the dependencies installed, run the 500,000-parameter speaker model from the repository root. The [checkpoint](results/word_completion/model.pt) is included.

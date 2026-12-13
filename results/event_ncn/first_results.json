@@ -1,0 +1,815 @@
+{
+  "graph": {
+    "test_events": 2413,
+    "retained": 2366,
+    "effects": {
+      "random": {
+        "event": {
+          "pairs": 1084,
+          "correct": 950,
+          "ties": 35,
+          "accuracy": 0.8925276752767528
+        },
+        "shuffled": {
+          "pairs": 1084,
+          "correct": 523,
+          "ties": 87,
+          "accuracy": 0.5226014760147601
+        },
+        "overlap": {
+          "pairs": 1084,
+          "correct": 555,
+          "ties": 473,
+          "accuracy": 0.7301660516605166
+        },
+        "listener": {
+          "pairs": 1084,
+          "correct": 774,
+          "ties": 9,
+          "accuracy": 0.7181734317343174
+        }
+      },
+      "similar": {
+        "event": {
+          "pairs": 1012,
+          "correct": 560,
+          "ties": 221,
+          "accuracy": 0.6625494071146245
+        },
+        "shuffled": {
+          "pairs": 1012,
+          "correct": 461,
+          "ties": 90,
+          "accuracy": 0.5
+        },
+        "overlap": {
+          "pairs": 1012,
+          "correct": 215,
+          "ties": 741,
+          "accuracy": 0.5785573122529645
+        },
+        "listener": {
+          "pairs": 1012,
+          "correct": 436,
+          "ties": 281,
+          "accuracy": 0.5696640316205533
+        }
+      },
+      "similar_no_copy": {
+        "event": {
+          "pairs": 1011,
+          "correct": 515,
+          "ties": 262,
+          "accuracy": 0.6389713155291791
+        },
+        "shuffled": {
+          "pairs": 1011,
+          "correct": 462,
+          "ties": 99,
+          "accuracy": 0.5059347181008902
+        },
+        "overlap": {
+          "pairs": 1011,
+          "correct": 0,
+          "ties": 1011,
+          "accuracy": 0.5
+        },
+        "listener": {
+          "pairs": 1011,
+          "correct": 401,
+          "ties": 282,
+          "accuracy": 0.5361028684470821
+        }
+      }
+    },
+    "reactions": {
+      "random": {
+        "event": {
+          "pairs": 1099,
+          "correct": 803,
+          "ties": 89,
+          "accuracy": 0.7711555959963603
+        },
+        "shuffled": {
+          "pairs": 1099,
+          "correct": 472,
+          "ties": 186,
+          "accuracy": 0.5141037306642402
+        },
+        "overlap": {
+          "pairs": 1099,
+          "correct": 190,
+          "ties": 856,
+          "accuracy": 0.5623293903548681
+        },
+        "listener": {
+          "pairs": 1099,
+          "correct": 647,
+          "ties": 79,
+          "accuracy": 0.6246587807097361
+        }
+      },
+      "similar": {
+        "event": {
+          "pairs": 1024,
+          "correct": 458,
+          "ties": 337,
+          "accuracy": 0.61181640625
+        },
+        "shuffled": {
+          "pairs": 1024,
+          "correct": 418,
+          "ties": 187,
+          "accuracy": 0.49951171875
+        },
+        "overlap": {
+          "pairs": 1024,
+          "correct": 66,
+          "ties": 917,
+          "accuracy": 0.51220703125
+        },
+        "listener": {
+          "pairs": 1024,
+          "correct": 370,
+          "ties": 351,
+          "accuracy": 0.53271484375
+        }
+      },
+      "similar_no_copy": {
+        "event": {
+          "pairs": 1017,
+          "correct": 446,
+          "ties": 354,
+          "accuracy": 0.6125860373647984
+        },
+        "shuffled": {
+          "pairs": 1017,
+          "correct": 412,
+          "ties": 193,
+          "accuracy": 0.5
+        },
+        "overlap": {
+          "pairs": 1017,
+          "correct": 0,
+          "ties": 1017,
+          "accuracy": 0.5
+        },
+        "listener": {
+          "pairs": 1017,
+          "correct": 359,
+          "ties": 353,
+          "accuracy": 0.5265486725663717
+        }
+      }
+    }
+  },
+  "bits_per_token": {
+    "disabled": 5.813208825706186,
+    "event": 5.807119211373304
+  },
+  "topic": {
+    "context": {
+      "pairs": 778,
+      "correct": 595,
+      "ties": 3,
+      "accuracy": 0.7667095115681234
+    },
+    "disabled": {
+      "pairs": 778,
+      "correct": 575,
+      "ties": 3,
+      "accuracy": 0.7410025706940874
+    },
+    "event": {
+      "pairs": 778,
+      "correct": 585,
+      "ties": 3,
+      "accuracy": 0.7538560411311054
+    }
+  },
+  "outcomes": {
+    "context": {
+      "pairs": 16,
+      "correct": 12,
+      "ties": 0,
+      "accuracy": 0.75
+    },
+    "disabled": {
+      "pairs": 16,
+      "correct": 13,
+      "ties": 0,
+      "accuracy": 0.8125
+    },
+    "event": {
+      "pairs": 16,
+      "correct": 11,
+      "ties": 0,
+      "accuracy": 0.6875
+    }
+  },
+  "earlier": {
+    "context": {
+      "pairs": 16,
+      "correct": 13,
+      "ties": 0,
+      "accuracy": 0.8125
+    },
+    "disabled": {
+      "pairs": 16,
+      "correct": 13,
+      "ties": 0,
+      "accuracy": 0.8125
+    },
+    "event": {
+      "pairs": 16,
+      "correct": 14,
+      "ties": 0,
+      "accuracy": 0.875
+    }
+  },
+  "examples": [
+    {
+      "prompt": "I got the job.",
+      "reply": "Congratulations! What kind of job is it?",
+      "effects": [
+        "job",
+        "hire",
+        "interview",
+        "escort",
+        "career"
+      ],
+      "reactions": [
+        "overjoyed",
+        "job",
+        "god",
+        "come",
+        "bite"
+      ]
+    },
+    {
+      "prompt": "I lost the job.",
+      "reply": "Congratulations! What kind of job is it?",
+      "effects": [
+        "harder",
+        "job",
+        "directions",
+        "interview",
+        "consult"
+      ],
+      "reactions": [
+        "disappoint",
+        "sad",
+        "defeat",
+        "overjoyed",
+        "scare"
+      ]
+    },
+    {
+      "prompt": "I passed my exam.",
+      "reply": "Sorry to hear that.",
+      "effects": [
+        "exam",
+        "pass",
+        "grade",
+        "pencil",
+        "level"
+      ],
+      "reactions": [
+        "anxious",
+        "nervous",
+        "off",
+        "relieve",
+        "worry"
+      ]
+    },
+    {
+      "prompt": "I failed my exam.",
+      "reply": "Did you study hard for it?",
+      "effects": [
+        "exam",
+        "grade",
+        "study",
+        "class",
+        "pass"
+      ],
+      "reactions": [
+        "disappoint",
+        "defeat",
+        "sad",
+        "upset",
+        "anxious"
+      ]
+    },
+    {
+      "prompt": "I bought a new car.",
+      "reply": "What kind of car is it?",
+      "effects": [
+        "car",
+        "drive",
+        "new",
+        "insurance",
+        "purchase"
+      ],
+      "reactions": [
+        "car",
+        "purchase",
+        "excite",
+        "of",
+        "new"
+      ]
+    },
+    {
+      "prompt": "I crashed my new car.",
+      "reply": "What kind of car is it?",
+      "effects": [
+        "car",
+        "drive",
+        "insurance",
+        "bleed",
+        "bone"
+      ],
+      "reactions": [
+        "car",
+        "hurt",
+        "pain",
+        "shock",
+        "injure"
+      ]
+    },
+    {
+      "prompt": "My dog had puppies.",
+      "reply": "Oh no, what happened?",
+      "effects": [
+        "dog",
+        "pet",
+        "me",
+        "bark",
+        "feed"
+      ],
+      "reactions": [
+        "dog",
+        "touch",
+        "impress",
+        "heroic",
+        "appreciative"
+      ]
+    },
+    {
+      "prompt": "My dog died.",
+      "reply": "Sorry to hear that.",
+      "effects": [
+        "dog",
+        "funeral",
+        "die",
+        "heaven",
+        "family"
+      ],
+      "reactions": [
+        "nothing",
+        "dead",
+        "dog",
+        "touch",
+        "impress"
+      ]
+    },
+    {
+      "prompt": "I found my wallet.",
+      "reply": "Oh no, what happened?",
+      "effects": [
+        "wallet",
+        "my",
+        "steal",
+        "card",
+        "example"
+      ],
+      "reactions": [
+        "victorious",
+        "generous",
+        "find",
+        "money",
+        "wealthy"
+      ]
+    },
+    {
+      "prompt": "I lost my wallet.",
+      "reply": "Sorry to hear that.",
+      "effects": [
+        "wallet",
+        "steal",
+        "directions",
+        "me",
+        "owner"
+      ],
+      "reactions": [
+        "generous",
+        "victorious",
+        "sad",
+        "scare",
+        "upset"
+      ]
+    },
+    {
+      "prompt": "I got married yesterday.",
+      "reply": "Congrats! How long have you been married?",
+      "effects": [
+        "wed",
+        "status",
+        "spouse",
+        "ring",
+        "legal"
+      ],
+      "reactions": [
+        "love",
+        "drive",
+        "old",
+        "down",
+        "in"
+      ]
+    },
+    {
+      "prompt": "My marriage ended yesterday.",
+      "reply": "Oh no, what happened?",
+      "effects": [
+        "there",
+        "me",
+        "end",
+        "contribute",
+        "only"
+      ],
+      "reactions": [
+        "use",
+        "drive",
+        "action",
+        "pay",
+        "she"
+      ]
+    },
+    {
+      "prompt": "My mother came home from the hospital.",
+      "reply": "Aww, I'm sorry to hear that.",
+      "effects": [
+        "mother",
+        "hospital",
+        "cure",
+        "family",
+        "traffic"
+      ],
+      "reactions": [
+        "worry",
+        "concern",
+        "come",
+        "home",
+        "friendly"
+      ]
+    },
+    {
+      "prompt": "My mother went to the hospital.",
+      "reply": "She sounds like a lot of fun!",
+      "effects": [
+        "mother",
+        "hospital",
+        "cure",
+        "doctor",
+        "me"
+      ],
+      "reactions": [
+        "worry",
+        "concern",
+        "sociable",
+        "friendly",
+        "job"
+      ]
+    },
+    {
+      "prompt": "My team won the game.",
+      "reply": "Awesome! How much did you win?",
+      "effects": [
+        "game",
+        "team",
+        "play",
+        "win",
+        "celebrate"
+      ],
+      "reactions": [
+        "competitive",
+        "victorious",
+        "elate",
+        "play",
+        "lucky"
+      ]
+    },
+    {
+      "prompt": "My team lost the game.",
+      "reply": "Oh no! Did you play?",
+      "effects": [
+        "game",
+        "harder",
+        "team",
+        "play",
+        "directions"
+      ],
+      "reactions": [
+        "disappoint",
+        "sad",
+        "defeat",
+        "competitive",
+        "scare"
+      ]
+    },
+    {
+      "prompt": "I loved my birthday party.",
+      "reply": "What kind of cake was it?",
+      "effects": [
+        "party",
+        "cake",
+        "invite",
+        "sing",
+        "serve"
+      ],
+      "reactions": [
+        "excite",
+        "love",
+        "friend",
+        "success",
+        "thankful"
+      ]
+    },
+    {
+      "prompt": "I hated my birthday party.",
+      "reply": "What kind of cake was it?",
+      "effects": [
+        "party",
+        "cake",
+        "serve",
+        "protest",
+        "grimace"
+      ],
+      "reactions": [
+        "negative",
+        "angry",
+        "evil",
+        "excite",
+        "desire"
+      ]
+    },
+    {
+      "prompt": "My son graduated from school.",
+      "reply": "Congratulations! You must be proud.",
+      "effects": [
+        "diploma",
+        "son",
+        "school",
+        "degree",
+        "me"
+      ],
+      "reactions": [
+        "accomplish",
+        "learn",
+        "exhaust",
+        "relax",
+        "love"
+      ]
+    },
+    {
+      "prompt": "My son was expelled from school.",
+      "reply": "Congratulations! How old is he?",
+      "effects": [
+        "son",
+        "school",
+        "me",
+        "my",
+        "homework"
+      ],
+      "reactions": [
+        "learn",
+        "exhaust",
+        "relax",
+        "educate",
+        "love"
+      ]
+    },
+    {
+      "prompt": "I got a raise at work.",
+      "reply": "Congratulations! What kind of car did you get a raise too?",
+      "effects": [
+        "status",
+        "raise",
+        "human",
+        "paperwork",
+        "fire"
+      ],
+      "reactions": [
+        "work",
+        "hard",
+        "pay",
+        "gracious",
+        "overjoyed"
+      ]
+    },
+    {
+      "prompt": "I got fired at work.",
+      "reply": "Why is that?",
+      "effects": [
+        "fire",
+        "burn",
+        "smoke",
+        "hot",
+        "warm"
+      ],
+      "reactions": [
+        "work",
+        "hard",
+        "pay",
+        "gracious",
+        "alarm"
+      ]
+    },
+    {
+      "prompt": "I enjoyed my vacation.",
+      "reply": "Where are you going anywhere special?",
+      "effects": [
+        "relax",
+        "me",
+        "laugh",
+        "travel",
+        "blush"
+      ],
+      "reactions": [
+        "relax",
+        "refresh",
+        "rest",
+        "amaze",
+        "calm"
+      ]
+    },
+    {
+      "prompt": "My vacation was cancelled.",
+      "reply": "Where are you going?",
+      "effects": [
+        "me",
+        "travel",
+        "relax",
+        "hotel",
+        "hours"
+      ],
+      "reactions": [
+        "relax",
+        "refresh",
+        "rest",
+        "amaze",
+        "calm"
+      ]
+    },
+    {
+      "prompt": "My friend remembered my birthday.",
+      "reply": "I am happy for you!",
+      "effects": [
+        "past",
+        "cake",
+        "friend",
+        "birthday",
+        "field"
+      ],
+      "reactions": [
+        "friend",
+        "compassionate",
+        "friendly",
+        "thankful",
+        "open"
+      ]
+    },
+    {
+      "prompt": "My friend forgot my birthday.",
+      "reply": "Oh no, what happened?",
+      "effects": [
+        "cake",
+        "friend",
+        "birthday",
+        "memory",
+        "me"
+      ],
+      "reactions": [
+        "forgetful",
+        "friend",
+        "embarrased",
+        "friendly",
+        "bad"
+      ]
+    },
+    {
+      "prompt": "I am excited about my flight.",
+      "reply": "Oh no, what happened?",
+      "effects": [
+        "flight",
+        "relief",
+        "bag",
+        "fast",
+        "joy"
+      ],
+      "reactions": [
+        "excite",
+        "elate",
+        "thrill",
+        "fine",
+        "helpful"
+      ]
+    },
+    {
+      "prompt": "I am scared about my flight.",
+      "reply": "Oh no, why were you scared?",
+      "effects": [
+        "tremble",
+        "flight",
+        "relief",
+        "bag",
+        "heart"
+      ],
+      "reactions": [
+        "terrify",
+        "frighten",
+        "afraid",
+        "scare",
+        "fearful"
+      ]
+    },
+    {
+      "prompt": "I was accepted into college.",
+      "reply": "Congratulations!",
+      "effects": [
+        "tuition",
+        "attend",
+        "college",
+        "job",
+        "class"
+      ],
+      "reactions": [
+        "grateful",
+        "successful",
+        "welcome",
+        "as",
+        "smart"
+      ]
+    },
+    {
+      "prompt": "I was rejected by the college.",
+      "reply": "Congratulations! What kind of job is it?",
+      "effects": [
+        "tuition",
+        "attend",
+        "college",
+        "job",
+        "class"
+      ],
+      "reactions": [
+        "successful",
+        "as",
+        "charge",
+        "smart",
+        "proud"
+      ]
+    },
+    {
+      "prompt": "My interview went really well.",
+      "reply": "Congrats! What kind of job is it?",
+      "effects": [
+        "interview",
+        "rich",
+        "hire",
+        "request",
+        "write"
+      ],
+      "reactions": [
+        "hopeful",
+        "anxious",
+        "start",
+        "special",
+        "event"
+      ]
+    },
+    {
+      "prompt": "My interview went really badly.",
+      "reply": "What kind of job is it?",
+      "effects": [
+        "interview",
+        "hire",
+        "bleed",
+        "history",
+        "me"
+      ],
+      "reactions": [
+        "hurt",
+        "hopeful",
+        "depress",
+        "pain",
+        "anxious"
+      ]
+    }
+  ],
+  "changed_on_contrast": 13,
+  "generation": {
+    "count": 64,
+    "distinct": 38,
+    "training_matches": 40,
+    "punctuated": 64
+  }
+}

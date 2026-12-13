@@ -54,6 +54,18 @@ to win somewhere: higher accuracy, less compute, or something backprop can't do"
 
 Newest first.
 
+### P44 — Learn event effects and reactions without authored response rules
+
+Use annotated event consequences as additional training data. Learn mappings from event text to likely effects and reactions, then condition listener generation on those predictions. Keep the 500,000-scalar budget and P43 as a control. Use analytical construction only. No authored word lists for event recognition, sentiment, questions or reply selection. Keep evaluation prompts out of fitting and select strengths on validation.
+
+Test effect and reaction assignment on unseen events, including pairs that share words. Compare with shuffled evidence, lexical overlap and the previous listener. Check the 16 existing contrasts, the dialogue benchmark and actual generations separately. Treat these as tests of plausible associations, with no implication that a reply establishes causality.
+
+The first fit improved effect matching over lexical overlap but scored 11/16 on direct reply contrasts. Try keeping the P43 situation connections in the same budget and predicting reply differences between similar messages. Choose the version by dialogue validation loss. Record both runs as exploratory since the earlier probes were inspected. Check generation for overuse of generic continuations.
+
+Preliminary generation motivated transferring predicted reaction evidence directly through shared vocabulary between the two datasets. Select its coefficient by validation loss including zero. No manually assigned event categories.
+
+Completed [P44](events.md). A collision between the new transfer weight and the crossing distance scale invalidated preliminary likelihoods. Separated them, added a distribution check and rebuilt and reevaluated both versions. With overlapping input terms excluded from targets, effect matching scored 63.9% and reaction matching 61.3%. The chosen listener matched 13 of 16 direct outcome pairs and 14 of 16 history-only pairs. Only 10 of 16 produced different answers. Keep it experimental. Next investigate why the generator ignores some correct consequence distinctions.
+
 ### P43 — Distinguish outcomes and remember earlier user turns
 
 Build a separate 500,000-scalar listener that infers the speaker's situation from words and word pairs. Use the dataset's emotion labels only for fitting on the training partition and for evaluation. Construct a sparse intermediate layer and its connections to response words analytically. Allow up to three earlier user turns, with decreasing influence. Disable P42's authored tone and tense preferences. Select strengths on validation.

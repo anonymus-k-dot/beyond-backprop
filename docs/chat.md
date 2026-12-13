@@ -26,6 +26,10 @@ python ncn_chat.py --model learned-chat --show-source --say "My name is Ali." --
 
 The CLI opens `ncn-chat`. Use `/use text` for sentence completion, `/use ncn-chat` to return, `/reset` to clear the active session and `/quit` to exit. The older `/use learned-chat` route includes authored handling of names, locations, preferences, corrections and greetings. Only that route uses the session parser in these examples. The flag `--show-source` labels generated replies and session operations. The Python `Interface()` constructor retains its weather default for compatibility.
 
+### Predicting event consequences
+
+Run `python ncn_chat.py --model event-chat` or type `/use event-chat`. This experimental listener adds two predictions to P43, one for likely effects and one for reactions. Both influence the generated answer. To inspect the predictions independently, run `python -m demos.event_ncn "My team won the game." --compare "My team lost the game."`. See [training, comparisons and failure cases](events.md).
+
 ### Context and outcomes
 
 Run the experimental 500,000-scalar model with `python ncn_chat.py --model context-chat` or type `/use context-chat` during a session. Use `/reset` to forget earlier turns. The default remains `ncn-chat`.

@@ -40,6 +40,11 @@ def context_chat():
     return ContextChat()
 
 
+def event_chat():
+    from demos.event_ncn import EventChat
+    return EventChat()
+
+
 def completion():
     from demos.word_generation import Completion
     return Completion()
@@ -66,6 +71,7 @@ def dictionary():
 
 
 MODELS = {
+    "event-chat": ModelSpec("Experimental 500k NCN listener with learned effects and reactions.", event_chat),
     "context-chat": ModelSpec("Experimental NCN listener using up to three earlier messages. /reset clears memory.", context_chat),
     "ncn-chat": ModelSpec("500k NCN listener. Tell me about your day, or use /reset for a new conversation.", reply_chat),
     "noise-chat": ModelSpec("500k weight-scripted English chat. Say hello or tell me about yourself.", noise_chat),
