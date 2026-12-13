@@ -61,7 +61,7 @@ def mean_loss(chat, rows):
 
 
 def run(path, adaptive, stream, probes, base_answers, transfer):
-    chat = ContinualChat(path, adaptive=adaptive)
+    chat = ContinualChat(path, adaptive=adaptive, reuse=False)
     try:
         for x in probes[:32]:
             chat.learn(x)
@@ -86,7 +86,7 @@ def run(path, adaptive, stream, probes, base_answers, transfer):
                                update_seconds=round(elapsed, 3)))
     finally:
         chat.close()
-    chat = ContinualChat(path, adaptive=adaptive)
+    chat = ContinualChat(path, adaptive=adaptive, reuse=False)
     try:
         drift = [independent(chat, x) != expected for x, expected in zip(probes, base_answers, strict=True)]
         report = dict(blocks=blocks, decisions=decisions, state=chat.status(),
@@ -115,7 +115,7 @@ def benchmark(archive):
     report = dict(checkpoint=fingerprint, archive=DIGEST, locked=32, unlocked=128)
     with TemporaryDirectory() as tmp:
         for name, (stream, transfer) in (("dialogue", (natural, [])), ("exhibits", fixtures())):
-            frozen = ContinualChat(":memory:")
+            frozen = ContinualChat(":memory:", reuse=False)
             try:
                 initial = dict(before_bits=float(np.mean([loss(frozen.base_targets(words(x), words(y)))
                                                           for x,y in stream])))

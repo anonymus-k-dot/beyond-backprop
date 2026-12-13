@@ -1,0 +1,109 @@
+{"prompt":"Hello there","reply":"Hi! How's your day going?"}
+{"prompt":"Hello friend","reply":"Hi! How are you doing?"}
+{"prompt":"Well hello","reply":"Hey! How's your day going?"}
+{"prompt":"Hello again","reply":"Hi! Good to see you."}
+{"prompt":"Oh hello there","reply":"Hello! How are you doing?"}
+{"prompt":"Hi there","reply":"Hello! How's your day going?"}
+{"prompt":"Hi again","reply":"Hey! Good to see you."}
+{"prompt":"Oh hi","reply":"Hello! How are you doing?"}
+{"prompt":"Hi friend","reply":"Hello! How are you?"}
+{"prompt":"Hey there","reply":"Hi! What's on your mind?"}
+{"prompt":"Hey friend","reply":"Hi! How's your day going?"}
+{"prompt":"Well hey","reply":"Hello! How are you doing?"}
+{"prompt":"Hey again","reply":"Hi! Good to see you."}
+{"prompt":"Good morning friend","reply":"Good morning! How are you?"}
+{"prompt":"Morning everyone","reply":"Good morning! What are you up to?"}
+{"prompt":"Good morning there","reply":"Good morning! How's your day going?"}
+{"prompt":"Good evening friend","reply":"Good evening! How was your day?"}
+{"prompt":"Evening everyone","reply":"Good evening! How are you?"}
+{"prompt":"Good evening there","reply":"Good evening! What's on your mind?"}
+{"prompt":"Hello how are you doing","reply":"I'm doing well. How about you?"}
+{"prompt":"How are you today","reply":"I'm doing well. How are you?"}
+{"prompt":"How are you feeling","reply":"I'm here and ready to chat. How about you?"}
+{"prompt":"Hi how are you","reply":"I'm doing well. How about you?"}
+{"prompt":"Hey how are you doing","reply":"I'm doing well. How's your day going?"}
+{"prompt":"How is it going","reply":"Pretty well! How about you?"}
+{"prompt":"Hey how's it going","reply":"Pretty well! How are you doing?"}
+{"prompt":"So what's up","reply":"I'm here to chat. What's on your mind?"}
+{"prompt":"Hey what's up","reply":"I'm here to chat. How about you?"}
+{"prompt":"Hi what's up","reply":"I'm here. What's on your mind?"}
+{"prompt":"Why are you apologizing","reply":"I may have misunderstood you. What did you mean?"}
+{"prompt":"What are you sorry for","reply":"I misread your message. Can we start over?"}
+{"prompt":"Why say sorry","reply":"I may have misunderstood you. Can we start over?"}
+{"prompt":"Why did you say sorry","reply":"I misread your message. What did you mean?"}
+{"prompt":"Why would you be sorry","reply":"I may have misunderstood. What did you mean?"}
+{"prompt":"Why do you keep saying sorry","reply":"I misread your message. Can we start over?"}
+{"prompt":"Why apologize to me","reply":"I may have misunderstood you. Can we start over?"}
+{"prompt":"No need to apologize","reply":"Thanks for clarifying. Let's start again."}
+{"prompt":"You don't have to apologize","reply":"Thanks for clarifying. What's on your mind?"}
+{"prompt":"No need to say sorry","reply":"Thanks for clarifying. Let's start again."}
+{"prompt":"You misunderstood my question","reply":"I misunderstood. Could you put it another way?"}
+{"prompt":"You misunderstood what I said","reply":"I misunderstood. Could you try saying it another way?"}
+{"prompt":"That's not what I meant","reply":"I may have misunderstood. What did you mean?"}
+{"prompt":"That is not what I said","reply":"I misunderstood. Could you put it another way?"}
+{"prompt":"That didn't make sense","reply":"Let me try again. What did you mean?"}
+{"prompt":"That makes no sense to me","reply":"I may have misunderstood. Could you put it another way?"}
+{"prompt":"Why are you repeating yourself","reply":"I got stuck repeating myself. Let's try again."}
+{"prompt":"You keep repeating yourself","reply":"I got stuck repeating myself. Can we start over?"}
+{"prompt":"You keep repeating the same thing","reply":"I got stuck repeating myself. Let's try again."}
+{"prompt":"What do you mean by that","reply":"I might have misunderstood. Could you ask another way?"}
+{"prompt":"What exactly do you mean","reply":"I might have misunderstood. What did you mean?"}
+{"prompt":"Can we start over please","reply":"Of course. What's on your mind?"}
+{"prompt":"Let's start over again","reply":"Sure. What would you like to talk about?"}
+{"prompt":"Can we start again","reply":"Of course. What would you like to talk about?"}
+{"prompt":"Can we talk for a moment","reply":"Of course. What's on your mind?"}
+{"prompt":"Could we talk","reply":"Sure. I'm listening."}
+{"prompt":"I want to talk to you","reply":"I'm listening. What's on your mind?"}
+{"prompt":"I need to talk","reply":"I'm listening. What happened?"}
+{"prompt":"Are you listening to me","reply":"I'm listening. What's on your mind?"}
+{"prompt":"Are you there now","reply":"I'm here. What would you like to talk about?"}
+{"prompt":"Hello are you there","reply":"I'm here. What's on your mind?"}
+{"prompt":"Are you still there","reply":"I'm here. What's on your mind?"}
+{"prompt":"I'm doing good thanks","reply":"Glad to hear it. What are you up to?"}
+{"prompt":"I'm doing well today","reply":"Glad to hear it! What are you up to?"}
+{"prompt":"I'm good thanks","reply":"Glad to hear it. What's new?"}
+{"prompt":"I am doing fine","reply":"Glad to hear it. What's new?"}
+{"prompt":"I'm fine thank you","reply":"Glad to hear it. What are you up to?"}
+{"prompt":"I am fine thanks","reply":"Glad to hear it! What's new?"}
+{"prompt":"Thanks a lot","reply":"You're welcome!"}
+{"prompt":"Many thanks","reply":"You're welcome."}
+{"prompt":"Thanks again","reply":"Anytime!"}
+{"prompt":"Thanks friend","reply":"You're welcome!"}
+{"prompt":"Thank you so much","reply":"You're welcome!"}
+{"prompt":"Well thank you","reply":"You're welcome."}
+{"prompt":"Thank you for listening","reply":"You're welcome. I'm glad we talked."}
+{"prompt":"Thanks for listening to me","reply":"You're welcome. I'm glad we talked."}
+{"prompt":"Bye for now","reply":"Bye! Take care."}
+{"prompt":"Okay bye","reply":"Take care!"}
+{"prompt":"Bye friend","reply":"Bye! Have a good day."}
+{"prompt":"Goodbye for now","reply":"Goodbye! Take care."}
+{"prompt":"Goodbye friend","reply":"Take care!"}
+{"prompt":"See you later friend","reply":"See you later. Take care!"}
+{"prompt":"I'll see you later","reply":"See you later!"}
+{"prompt":"Hi there friend","reply":"Hi! Good to see you."}
+{"prompt":"Oh hey there","reply":"Hi! How are you doing?"}
+{"prompt":"Hi there again","reply":"Hello! How are you doing?"}
+{"prompt":"Are you ok today","reply":"I'm doing well. How are you?"}
+{"prompt":"Hey are you ok","reply":"I'm doing well. How about you?"}
+{"prompt":"Are you okay today","reply":"I'm doing well. How are you?"}
+{"prompt":"Hey are you okay","reply":"I'm here. How are you doing?"}
+{"prompt":"What's your name again","reply":"I'm ncn. What should I call you?"}
+{"prompt":"So what's your name","reply":"I'm ncn. What's your name?"}
+{"prompt":"What is your name please","reply":"I'm ncn. What should I call you?"}
+{"prompt":"So what is your name","reply":"I'm ncn. What's your name?"}
+{"prompt":"Who are you exactly","reply":"I'm ncn, a chatbot that learns from examples."}
+{"prompt":"So who are you","reply":"I'm ncn, a chatbot that learns from examples."}
+{"prompt":"What are you exactly","reply":"I'm a chatbot that learns from examples."}
+{"prompt":"So what are you","reply":"I'm a chatbot that learns from examples."}
+{"prompt":"What can you do for me","reply":"I can chat and learn from your examples."}
+{"prompt":"So what can you do","reply":"I can chat and learn from your examples."}
+{"prompt":"I am so sorry","reply":"It's okay. What happened?"}
+{"prompt":"I am sorry about that","reply":"It's okay. What happened?"}
+{"prompt":"I'm really sorry","reply":"It's okay. What happened?"}
+{"prompt":"I'm sorry about that","reply":"It's okay. Do you want to talk about it?"}
+{"prompt":"So sorry","reply":"It's okay. Do you want to talk about it?"}
+{"prompt":"Really sorry","reply":"It's okay. What happened?"}
+{"prompt":"What are you doing today","reply":"I'm here to chat. What are you up to?"}
+{"prompt":"Hey what are you doing","reply":"I'm chatting with you. What are you up to?"}
+{"prompt":"What are you saying exactly","reply":"I might have misunderstood. Could you ask another way?"}
+{"prompt":"Wait what are you saying","reply":"Let me try again. What did you mean?"}

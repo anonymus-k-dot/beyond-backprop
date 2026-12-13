@@ -17,12 +17,15 @@ The strongest NCN in the [final image comparison](docs/RESULTS.md#did-recursion-
 Run `python ncn_chat.py --model rsi-chat --show-source` after installing the dependencies. Type the following lines in chat.
 
 ```text
-I was rejected by the college.
-/correct I'm sorry. Are you applying somewhere else?
+hello
+/teach My callsign is lina. => Welcome aboard, lina!
+/teach My callsign is omar. => Welcome aboard, omar!
 /reset
-I was rejected by the college.
+My callsign is nova.
 /stats
 ```
+
+With a fresh state, the last message should produce `[composed] Welcome aboard, nova!` The two corrections establish which word changes in the reply. P46 also uses past observations to predict a new outcome for objects that share a learned property. [Try the experiment and see what transferred](docs/reuse.md).
 
 Each correction grows local next-token neurons alongside the frozen Event NCN. Only explicit feedback teaches it. The learner keeps its state in `data/continual_ncn.sqlite` across restarts. Use `--state` to separate experiments. The adaptive policy changes how far future corrections generalize. [Usage, retention tests and limits of recursive self-improvement](docs/continual.md)
 

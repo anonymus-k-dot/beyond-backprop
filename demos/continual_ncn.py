@@ -12,11 +12,14 @@ import numpy as np
 from demos.event_ncn import EventChat, MEMORY, OUT
 from demos.learned_chat_ncn import ROOT, START, UNK, surface, words
 from ncn.continual import (CONFIDENCE, END, START as BOS, GrowthPolicy,
-                           Layer, distance, loss, mix_targets, propose)
+                           Layer, contexts, distance, loss, mix_targets, propose)
+from ncn.reuse import Bindings, SharedReadout
 
 
 DEFAULT_STATE = ROOT / "data/continual_ncn.sqlite"
-FORMAT = "ncn-online-1"
+LEGACY = "ncn-online-1"
+FORMAT = "ncn-online-2"
+READOUT = ROOT / "results/reuse_ncn/readout.json"
 
 
 def digest(tokens):
@@ -36,8 +39,15 @@ class ContinualChat(EventChat):
     """SQLite stores learned parameters and protection centers, never base weights."""
     last_source = "generated"
 
-    def __init__(self, state=DEFAULT_STATE, *, path=OUT/"model.pt", adaptive=True):
+    def __init__(self, state=DEFAULT_STATE, *, path=OUT/"model.pt", adaptive=True,
+                 reuse=True, readout=READOUT):
         super().__init__(path)
+        self.shared = SharedReadout.unpack(json.loads(readout.read_text(encoding="utf8"))) if reuse else None
+        self.bindings = Bindings()
+        self.personal = SharedReadout()
+        self.labels = []
+        self.locked = {}
+        self.nodes = {}
         self.adaptive = adaptive
         self.layers = {}
         self.policy = GrowthPolicy()
@@ -46,7 +56,7 @@ class ContinualChat(EventChat):
         self.state = Path(state)
         self.state.parent.mkdir(parents=True, exist_ok=True)
         self.db = sqlite3.connect(str(state), timeout=15.)
-        identity = (FORMAT, hashlib.sha256(Path(path).read_bytes()).hexdigest(), int(adaptive))
+        identity = (FORMAT if reuse else LEGACY, hashlib.sha256(Path(path).read_bytes()).hexdigest(), int(adaptive))
         try:
             with self.db:
                 self.db.execute("BEGIN IMMEDIATE")
@@ -54,7 +64,7 @@ class ContinualChat(EventChat):
                 saved = self.db.execute("SELECT * FROM model").fetchone()
                 if saved is None:
                     self.db.execute("INSERT INTO model VALUES(?,?,?)", identity)
-                elif saved != identity:
+                elif saved != identity and saved != (LEGACY, *identity[1:]):
                     raise ValueError("State belongs to a different checkpoint, format or growth policy")
                 self.db.execute("""CREATE TABLE IF NOT EXISTS births(
                     id INTEGER PRIMARY KEY, prompt TEXT UNIQUE, target TEXT, center TEXT,
@@ -67,10 +77,68 @@ class ContinualChat(EventChat):
     def close(self):
         self.db.close()
 
+    def store_transitions(self, layer, y):
+        # Keep each common suffix/word transition once. The ordered links
+        # preserve the individual displacements and any skipped positions.
+        links = []
+        for state, key, word in zip(contexts(y, 2), contexts(y, layer.order), [*y, END], strict=True):
+            edge = (json.dumps(state), word)
+            self.db.execute("INSERT OR IGNORE INTO nodes(context,token) VALUES(?,?)", edge)
+            idx, = self.db.execute("SELECT id FROM nodes WHERE context=? AND token=?", edge).fetchone()
+            links.append((idx, layer.units.get(key, (word, 0.))[1]))
+        return links
+
+    @staticmethod
+    def recover_legacy(key, target, layer):
+        # v1 stored unordered features and sparse transitions. Recover only
+        # examples whose original token sequences can be verified by hash.
+        x = [w for w in layer.center if not w.startswith("=") and " " not in w]
+        if digest(x) != key:
+            return None
+        y = []
+        for _ in range(65):
+            suffix = tuple(([BOS]*layer.order + y)[-layer.order:])
+            token, _ = layer.units.get(suffix, (None, 0.))
+            if token == END and digest(y) == target:
+                return x, y
+            if not token or token == END:
+                break
+            y.append(token)
+        return None
+
     def sync(self):
         for row in self.db.execute("SELECT * FROM births WHERE id>? ORDER BY id", (self.version,)):
             idx, key, target, vec, cap, width, depth, units, policy, _ = row
-            layer = Layer.unpack(json.loads(vec), cap, width, depth, json.loads(units))
+            x, links = json.loads(vec), json.loads(units)
+            example = None
+            if isinstance(x, dict):
+                layer = Layer.unpack(x, cap, width, depth, links)
+                if target and self.shared:
+                    example = self.recover_legacy(key, target, layer)
+            elif not self.shared:
+                raise ValueError("Newer format requires reuse enabled")
+            elif target is None:
+                layer = Layer(self.center(x), cap, width, depth, {})
+                if links:
+                    self.locked[key] = tuple(links)
+            else:
+                if links and any(n not in self.nodes for n, _ in links):
+                    self.nodes.update(self.db.execute("SELECT id, token FROM nodes WHERE id>?",
+                                                      (max(self.nodes, default=0),)))
+                path = [self.nodes[n] for n, _ in links]
+                y = path[:-1]
+                if not path or path[-1] != END or digest(x) != key or digest(y) != target:
+                    raise ValueError("Damaged transition path")
+                weights = {k: (w, h) for k, w, (_, h) in zip(contexts(y, depth), path, links, strict=True)
+                           if h > 0}
+                layer = Layer(self.center(x), cap, width, depth, weights)
+                example = x, y
+            if example:
+                prompt, answer = example
+                answer = tuple(answer)
+                self.bindings.add(prompt, answer)
+                self.personal.add(prompt, answer)
+                self.labels.append(answer)
             self.layers[key] = (target, layer)
             self.policy = GrowthPolicy(**json.loads(policy))
             self.version = idx
@@ -78,6 +146,10 @@ class ContinualChat(EventChat):
     def status(self):
         self.sync()
         return dict(observations=self.version,
+                    indexed_examples=len(self.labels),
+                    shared_nodes=len(self.personal.edges),
+                    transition_links=sum(map(len, self.personal.edges.values())),
+                    supported_frames=self.bindings.reusable(),
                     protected=sum(target is None for target, _ in self.layers.values()),
                     neurons=sum(len(layer.units) for _, layer in self.layers.values()),
                     policy=asdict(self.policy))
@@ -202,10 +274,28 @@ class ContinualChat(EventChat):
                               for width in policy.challengers()]
                     decision = policy.observe(trials)
                 result.update(before_bits=loss(old), after_bits=loss(new))
+            if self.shared:
+                self.db.execute("UPDATE model SET format=? WHERE format=?", (FORMAT, LEGACY))
+                self.db.execute("""CREATE TABLE IF NOT EXISTS nodes(
+                    id INTEGER PRIMARY KEY, context TEXT, token TEXT, UNIQUE(context,token))""")
+                if y is not None:
+                    links = self.store_transitions(layer, y)
+                else:
+                    # Snapshot the fresh-session prediction without changing
+                    # the active conversation or the last correctable prompt.
+                    previous, recent, last, source = self.previous, self.recent, self.last_prompt, self.last_source
+                    self.previous, self.recent = [], []
+                    try:
+                        links = words(self.reply(prompt))
+                    finally:
+                        self.previous, self.recent, self.last_prompt, self.last_source = previous, recent, last, source
+                stored = x
+            else:
+                stored, links = vector, layer.pack()
             self.db.execute("""INSERT INTO births(prompt,target,center,clearance,radius,depth,
                             units,policy,decision) VALUES(?,?,?,?,?,?,?,?,?)""",
-                            (key, target, json.dumps(vector), clearance, layer.radius, layer.order,
-                             json.dumps(layer.pack()), json.dumps(asdict(policy)), json.dumps(decision)))
+                            (key, target, json.dumps(stored), clearance, layer.radius, layer.order,
+                             json.dumps(links), json.dumps(asdict(policy)), json.dumps(decision)))
         self.sync()
         return dict(status="protected" if y is None else "learned", added=len(layer.units),
                     radius=layer.radius, decision=decision, **result)
@@ -251,12 +341,28 @@ class ContinualChat(EventChat):
         self.sync()
         self.last_prompt = message
         prompt = words(message)[-64:]
-        active = self.active(self.nearby(self.center(prompt))) if prompt else []
-        tokens = self.generate_online(prompt, active) if active else None
+        key = digest(prompt)
+        transfer = self.shared is not None and key not in self.layers
+        blocked = False
+        tokens = self.locked.get(key)
+        self.last_source = "protected"
+        if not tokens and transfer:
+            tokens, blocked = self.bindings.resolve(prompt)
+            self.last_source = "composed"
+            if not tokens and not blocked:
+                tokens = self.personal.generate(prompt, labels=self.labels)
+                self.last_source = "pooled"
+        if not tokens and not blocked:
+            active = self.active(self.nearby(self.center(prompt))) if prompt else []
+            tokens = self.generate_online(prompt, active) if active else None
+            self.last_source = "continual"
+        if not tokens and transfer and not blocked:
+            recent = [tuple(self.decoder.tokens[i] for i in row) for row in self.recent]
+            tokens = self.shared.generate(prompt, recent)
+            self.last_source = "shared"
         if not tokens:
             self.last_source = "generated"
             return super().reply(message)
-        self.last_source = "continual"
         self.previous = (self.previous + [prompt])[-MEMORY:]
         self.recent = (self.recent + [tuple(self.decoder.vocab.get(t, UNK) for t in tokens)])[-4:]
         return surface(tokens)

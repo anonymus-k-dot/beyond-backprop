@@ -54,6 +54,14 @@ to win somewhere: higher accuracy, less compute, or something backprop can't do"
 
 Newest first.
 
+### P46 — Consolidate recurring transitions and transfer learned relationships
+
+Reproduced the report in a clean RSI session. Both “hello” and “why are you sorry?” fell through to generic apologies. Keep the frozen checkpoint and existing corrections. Fit shared next-token transitions across related examples without gradients. Include separate training data for short conversation, excluding the reported prompts from the new training examples. Learn which changing input words are copied into the reply and when different phrasings express the same association. Give explicit corrections and protected prompts priority. Do not add greeting branches or event-specific templates.
+
+Compare P45 and nearest-neighbor memory with the new learner on unseen values, unobserved combinations of facts and phrasings, negative controls, and the reported exchange. Count merged transitions separately from retained local weights. Check retention, restart and data size. Treat manual test examples as development diagnostics.
+
+**Outcome.** [P46](reuse.md) now runs in `rsi-chat`. Added a test of predicting a second outcome from a related, observed property. Across the three controlled tasks it produced 144/144 expected replies after restart and retained 138/138 corrections. P45 and word/bigram nearest neighbor both scored 0/144. The 712 local displacements share 272 transition nodes. The personal database shrank from 147,456 to 118,784 bytes in this experiment. The additional conversation readout takes 31,234 bytes. Its nearest-neighbor control also fixed the reported exchange. No advantage on general dialogue has been established. Next test independent natural paraphrases, counterexamples and multiple changing words.
+
 ### P45 — Continual NCN and recursive self-improvement
 
 Keep the P44 checkpoint frozen. Add a persistent, opt-in learner for incoming user messages with trusted reply targets. Grow sparse crossing units only for residual next-token errors. Support previously unseen words and protect earlier teaching inputs and explicitly locked base inputs from later interference. Use bounded recursive self-improvement (RSI) of the growth policy. Test neighboring policies on future examples before fitting those examples. Allow a winning policy to propose the next challengers. Never treat the model's own generated answers as ground truth.

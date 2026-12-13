@@ -1,5 +1,7 @@
 # Continual learning and bounded recursive self-improvement
 
+**P46 update.** The current `rsi-chat` adds [shared transitions and learned relationships](reuse.md). The P45 measurements below describe the original local learner, reproduced with `reuse=False`. Its token losses still govern individual updates. They do not score the additional reply paths.
+
 P45 adds an optional online learner to [Event NCN](events.md). It learns English prompt/reply examples individually, including words outside the base vocabulary. It can reproduce a correction immediately and across restarts. The current evidence supports persistent local learning. It does not establish general reasoning improvements.
 
 ## Teach a correction
@@ -23,7 +25,7 @@ What is lumora?
 
 - `/correct` teaches the last user message in the current session. It requires a desired answer. The model never treats its own output as a label.
 - `/teach` adds a pair directly. Feedback applies to the message alone, independent of earlier conversation. The English tokenizer normalizes capitalization, retains limited punctuation and accepts 1–64 tokens per side. Check the result before relying on precise names or numbers.
-- `/protect` freezes the existing behavior at that prompt for future updates. An identical example is a no-op. A different target for a previously taught or protected prompt is rejected. Use a separate state for conflicting experiments.
+- `/protect` saves the fresh-session answer for a new prompt. An identical example is a no-op. A different target for a previously taught or protected prompt is rejected. Use a separate state for conflicting experiments.
 - `/stats` reports protected prompts, neuron count and policy decisions. The policy's observation count is the current unfinished challenge window. Ordinary chat never updates it.
 - `/reset` forgets the current conversation, including the prompt available to `/correct`. It keeps the learned network. The source label `continual` indicates an active correction and `generated` indicates fallback to Event NCN.
 
@@ -48,7 +50,7 @@ The [learner](../demos/continual_ncn.py) reads the frozen 500,000-scalar checkpo
 2. Choose a suffix length sufficient to disambiguate repeated phrases. For a target of probability `p` below 0.97, the required displacement at the new center is `h = (0.97 - p) / (1 - p)`. Skip positions already at or above the threshold. The [NCN construction](../ncn/continual.py) uses the crossing preimage and checks the requested activation. Existing units are left intact.
 3. For a matching suffix, a unit's activation is `a = max(0, h - distance/radius)` where distance is one minus cosine similarity to the prompt center. Combine the current distribution with the target unit vector using `P' = (1 - a) P + a one_hot(target)`. Mismatched suffixes have zero activation. The model can emit a new word even if its frozen probability was zero.
 4. Cap the radius by the distance to the closest earlier teaching or protection center. Because every displacement is below one, the new unit has exactly zero influence there. A collision of distinct prompts in feature space rejects the update. The admission check requires the requested confidence at every target and no increase in the new example's loss. Neither fitting nor the guard requires backpropagation, gradient descent, revisiting historical reply targets or rebuilding the base network.
-5. At inference the new units modify next-token probabilities and decode greedily. If there is no applicable initial transition, the original Event NCN beam search runs. Equally close active centers with incompatible labels cancel the ambiguous prefix of the update sequence. A later, closer correction can resolve it.
+5. During local inference the new units modify next-token probabilities and decode greedily. Equally close active centers with incompatible labels cancel the ambiguous prefix of the update sequence. A later, closer correction can resolve it. If neither local inference nor the P46 transfer paths supply an answer, the original Event NCN beam search runs.
 
 The radius bound protects **specific input centers**. It cannot guarantee identical behavior on every unregistered input or after changes to conversation history. Nearby unrelated messages may still activate a correction. Memory grows with the data. The current implementation scans stored centers on each update and query. It is suited to small local streams, and scaling remains open.
 

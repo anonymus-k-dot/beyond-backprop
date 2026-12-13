@@ -30,6 +30,8 @@ The CLI opens `ncn-chat`. Use `/use text` for sentence completion, `/use ncn-cha
 
 Use `/use rsi-chat` for the persistent [continual NCN](continual.md). Enter `/correct desired reply` after a message or `/teach message => desired reply` to teach an example directly. Use `/protect message` to preserve its current behavior and `/stats` to inspect growth. Resetting clears conversation context only. The other chat models keep their original weights and do not read the corrections.
 
+The [reuse experiment](reuse.md) runs automatically in `rsi-chat`. Use `--show-source` to distinguish transfer across experiences (`composed`), agreement across personal examples (`pooled`), short conversational replies (`shared`), corrections (`continual`), protected snapshots (`protected`) and the original Event NCN (`generated`).
+
 ### Predicting event consequences
 
 Run `python ncn_chat.py --model event-chat` or type `/use event-chat`. This experimental listener adds two predictions to P43, one for likely effects and one for reactions. Both influence the generated answer. To inspect the predictions independently, run `python -m demos.event_ncn "My team won the game." --compare "My team lost the game."`. See [training, comparisons and failure cases](events.md).
