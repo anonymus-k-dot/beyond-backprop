@@ -4,7 +4,9 @@ Can a network turn its prediction errors directly into the weights of a new neur
 
 The strongest NCN in the [final image comparison](docs/RESULTS.md#did-recursion-improve-the-prototype) used **flat residual-weighted prototypes**. It averaged **74.27%** over MNIST and Fashion-MNIST at 80 and 640 labels. Adding parent connections scored 73.36%. The original inverse-based NCN scored 61.40%. The prototype uses a different construction rule, so its improvement leaves the value of the original inverse open.
 
-[Results and limitations](docs/RESULTS.md) · [Research paper](docs/NCN_PAPER.md) · [Experiment log](docs/plan.md)
+[Research manuscript covering PCTK, MCN, patch classifiers and NCN](docs/LEARNING_WITHOUT_BACKPROP.md) · [Original NCN paper](docs/NCN_PAPER.md) · [Results and limitations](docs/RESULTS.md) · [Experiment log](docs/plan.md)
+
+The [paired patch analysis](docs/LEARNING_WITHOUT_BACKPROP.md#9-why-the-comparison-with-ridge-changes-the-conclusion) follows the same 24 training pools from 80 to 640 labels. Patch NCN beat shuffled requests in 42 of 48 comparisons. Direct ridge beat patch NCN in 46 of 48, and its relative accuracy improved in every pool as the budget grew. Run `python -m benchmarks.paper_analysis` to check the archived counts and split hashes offline.
 
 **Latest experiments** — [P37–P40](docs/hybrid.md) separate neuron growth from classification, test two new NCN models and add KMNIST character recognition. The joint pixel and prototype model improved on the budget rule across all three datasets on average. It failed the shuffled-request check on two. Independent patches remain the strongest overall comparison in that study.
 
