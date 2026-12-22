@@ -4,6 +4,12 @@ NCN builds a new image feature from the examples the classifier currently gets w
 
 Read the [learning rule](theory/rule.md), [implementation](src/core.py) and [evidence](research_log.md).
 
+## Phase 1 · Learning from errors
+
+The [report and reproduction guide](results/phase1/README.md) compares NCN with frozen errors, shuffled errors, random directions and direct ridge across three datasets. At 32 rounds the mean held-out accuracy was 72.99%. The [protocol](experiments/phase1/protocol.md) required four comparisons to pass. Two passed. The reference rule remains unchanged.
+
+The [follow-up study](results/redundancy/README.md) reproduces the reversal at 128 features, measures how often NCN repeats earlier responses and tests five changes after feature 32. See the [intervention protocol](experiments/redundancy/protocol.md) and [measurements](results/redundancy/tables.md).
+
 ## Fit a model
 
 The example uses 80 balanced training examples and reserves a separate batch for prediction. Images must be floating point tensors of shape `[N, 28, 28]` scaled to [0, 1]. Use integer labels 0 through 9.

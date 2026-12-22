@@ -2,6 +2,10 @@
 
 The current question is whether a model can turn its prediction errors into useful new features. Start with [NCN](ncn/README.md).
 
+[Phase 1 results](ncn/results/phase1/README.md) show that pairing errors with the right images helped at 32 rounds. Updating those errors improved accuracy by 0.52 percentage points over freezing them, short of the one-point target.
+
+The [feature redundancy study](ncn/results/redundancy/README.md) found that NCN kept proposing similar features in later rounds. Changing the candidates after 32 features helped more than penalizing repeated ones.
+
 | Method | Status | Where to start |
 |---|---|---|
 | NCN · Neural Crystallization Network | Active. The reference rule grows flat prototypes from errors. | [Rule](ncn/theory/rule.md) · [Research log](ncn/research_log.md) |

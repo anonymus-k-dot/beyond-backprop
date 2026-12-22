@@ -47,6 +47,11 @@ def propose(chart, residual, noise):
     contrasts = noise(classes, PROPOSALS - classes)
     requests = torch.cat((residual, residual @ contrasts), 1).relu()
     direction = F.normalize(chart[:, 1:].T @ requests, dim=0)
+    return from_directions(chart, direction)
+
+
+def from_directions(chart, direction):
+    """Apply the same crossing and training RMS scaling to any unit directions."""
     bias = chart.new_ones(1, direction.shape[1])
     a = torch.cat((bias, -direction))
     d = torch.cat((bias, torch.zeros_like(direction)))
@@ -55,9 +60,15 @@ def propose(chart, residual, noise):
     return a, d, raw / scale, scale
 
 
-@torch.inference_mode()
 def fit(images, labels, seed=0, *, max_births=MAX_BIRTHS, sketch_strength=None):
     """Fit NCN. By default, suppress random input features at exactly 80 labels."""
+    return _fit(images, labels, seed, max_births=max_births, sketch_strength=sketch_strength)
+
+
+@torch.inference_mode()
+def _fit(images, labels, seed, *, max_births=MAX_BIRTHS, sketch_strength=None,
+         proposal=propose, snapshot=None, fixed_width=False):
+    """Shared training loop. Experiments may vary proposals and capture fitted prefixes."""
     x = pixels(images)
     if labels.shape != (len(x),) or len(x) == 0 or labels.device != x.device:
         raise ValueError("Expected a nonempty batch and one label per image on the same device")
@@ -88,14 +99,16 @@ def fit(images, labels, seed=0, *, max_births=MAX_BIRTHS, sketch_strength=None):
     target = F.one_hot(labels.long(), 10).double()
     design = base
     weights, residual, inv = readout(design, target)
+    if snapshot is not None:
+        snapshot(0, model, weights)
     for step in range(max_births):
-        a, d, candidates, scale = propose(chart, residual, noise)
+        a, d, candidates, scale = proposal(chart, residual, noise)
         gains = gain(design, candidates, residual, inv)
         j = int(gains.argmax())
         improvement = float(gains[j])
         entry = dict(proposals=PROPOSALS, gain=improvement, accepted=False, removed=[])
         trace.append(entry)
-        if improvement <= NODE_COST:
+        if not fixed_width and improvement <= NODE_COST:
             break
         nodes.append(dict(id=step, a=a[:, j:j+1].clone(), d=d[:, j:j+1].clone(), scale=scale[j].clone()))
         design = torch.cat([design, candidates[:, j:j+1]], 1)
@@ -103,7 +116,7 @@ def fit(images, labels, seed=0, *, max_births=MAX_BIRTHS, sketch_strength=None):
         entry["accepted"] = True
 
         # Only learned columns can be pruned. Refit after each removal.
-        while nodes:
+        while nodes and not fixed_width:
             offset = base.shape[1]
             costs = weights[offset:].square().sum(1) / inv.diagonal()[offset:]
             pos = int(costs.argmin())
@@ -115,6 +128,8 @@ def fit(images, labels, seed=0, *, max_births=MAX_BIRTHS, sketch_strength=None):
             weights, residual, inv = readout(design, target)
         entry["objective"] = float(residual.square().sum() / len(x)
                                    + READOUT * weights[1:].square().sum() + NODE_COST * len(nodes))
+        if snapshot is not None:
+            snapshot(step + 1, model, weights)
     model["weights"] = weights
     return model, dict(trace=trace, live=len(nodes), sketch_strength=float(sketch_strength))
 

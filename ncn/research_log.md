@@ -15,6 +15,18 @@ These are mean accuracies for eight training pools per dataset. Each 80-example 
 
 **Reproduction.** The [32 reference rows](results/reference.csv) and [indices](experiments/indices.json) preserve the selected rule from commit `013c5f1`. The cleaned implementation reproduced all 32 class prediction hashes on CUDA. Replaying these known splits checks implementation consistency.
 
-## Open question
+## Phase 1 · Error feedback
 
-Do updated errors improve generalization over fixed initial errors and simpler classifiers? Use a fresh evaluation partition for that study. Define the comparison and success criteria before looking at its results.
+**Question.** Does updating the errors used to construct features improve held-out accuracy? The [protocol](experiments/phase1/protocol.md) fixed the primary endpoint at 32 rounds. Each control comparison required at least a one-point gain overall, positive means on all three datasets and a positive lower interval endpoint.
+
+**Finding.** Across 60 disjoint blocks with two nested budgets, NCN beat shuffled errors by 1.99 percentage points and random directions by 9.59. The gain over frozen errors was 0.52 points. The 1.58-point average gain over tuned ridge included a loss on Fashion-MNIST. The shuffled control overtook NCN at 128 rounds. A separate exploratory check with exactly 128 features reproduced that reversal.
+
+**Decision.** Two of four comparisons passed. Keep the reference learner unchanged. Test whether later proposals repeat existing features before changing the growth rule. See the [full report](results/phase1/README.md), [measurements](results/phase1/tables.md) and [code](experiments/phase1/run.py).
+
+## Phase 1 follow-up · Repeated features
+
+**Question.** Why does shuffled construction overtake NCN at large widths? The [protocol](experiments/redundancy/protocol.md) separated evidence of repetition from a test of whether penalizing it improves accuracy.
+
+**Finding.** All 720 earlier prediction hashes matched. On 36 fresh blocks, NCN moved from a 1.82-point lead at 32 features to a 1.29-point deficit at 128. Of features 33–128, 32.87% closely matched an earlier response on evaluation images, compared with 1.20% for shuffled construction. The penalty reduced repetition without improving accuracy. Switching to shuffled or covariance proposals after feature 32 gained 1.39 and 1.30 points respectively. In an exploratory follow-up the ten class-based slots had 0.9965 mean absolute correlation with their own previous-round responses.
+
+**Decision.** Repetition replicated. The predeclared causal test failed. Keep the default unchanged and test a broader candidate generator with normal stopping on separate data. [Report](results/redundancy/README.md) · [Detailed tables](results/redundancy/tables.md) · [Experiment code](experiments/redundancy/run.py)
