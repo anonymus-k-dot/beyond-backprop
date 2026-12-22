@@ -1,0 +1,27 @@
+{
+  "BP": {
+    "lr": 0.1,
+    "B": 512,
+    "decay": true,
+    "wd": 0.001
+  },
+  "TK": {
+    "sigma": 4.0,
+    "k": 64,
+    "B": 8192,
+    "decay": false,
+    "wd": 0.0
+  },
+  "TKSeq": {
+    "sigma": 0.5,
+    "B": 16384,
+    "decay": false,
+    "wd": 0.0
+  },
+  "PCTK": {
+    "sigma": 0.1,
+    "B": 16384,
+    "decay": false,
+    "wd": 0.0
+  }
+}

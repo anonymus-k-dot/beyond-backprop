@@ -1,9 +1,13 @@
-# MNIST is downloaded automatically by common.load_mnist()
-data/
-
-# working files, smoke tests and superseded runs
-scratch/
-results/tune_old_120s/
+# Local data, personal state and disposable runs
+/shared/datasets/cache/
+/archive/local/
+/scratch/
+*.sqlite*
+*.pt
+*.pth
+*.onnx
+*.safetensors
+**/results/runs/
 
 # Python
 __pycache__/
@@ -17,7 +21,7 @@ htmlcov/
 venv/
 .ipynb_checkpoints/
 
-# OS / editor
+# OS and editors
 .DS_Store
 Thumbs.db
 .vscode/

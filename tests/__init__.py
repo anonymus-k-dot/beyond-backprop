@@ -1,1 +1,0 @@
-"""Regression and mechanism tests."""
