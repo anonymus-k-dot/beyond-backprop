@@ -30,3 +30,11 @@ These are mean accuracies for eight training pools per dataset. Each 80-example 
 **Finding.** All 720 earlier prediction hashes matched. On 36 fresh blocks, NCN moved from a 1.82-point lead at 32 features to a 1.29-point deficit at 128. Of features 33–128, 32.87% closely matched an earlier response on evaluation images, compared with 1.20% for shuffled construction. The penalty reduced repetition without improving accuracy. Switching to shuffled or covariance proposals after feature 32 gained 1.39 and 1.30 points respectively. In an exploratory follow-up the ten class-based slots had 0.9965 mean absolute correlation with their own previous-round responses.
 
 **Decision.** Repetition replicated. The predeclared causal test failed. Keep the default unchanged and test a broader candidate generator with normal stopping on separate data. [Report](results/redundancy/README.md) · [Detailed tables](results/redundancy/tables.md) · [Experiment code](experiments/redundancy/run.py)
+
+## Construction redesign · Error-weighted rotation
+
+**Question.** Can variation within an error request create distinct features and improve accuracy while preserving useful feedback? The [protocol](experiments/construction/protocol.md) follows a six-variant development screen. It separates ordinary growth, matched-width comparisons and historical replay.
+
+**Finding.** On 30 new blocks, rotating familiar directions increased accuracy by 0.62 points at cap 32 and 1.71 points at cap 128. At exactly 128 features the proportion of late features matching an earlier one at absolute correlation ≥0.95 fell from 33.13% to 3.13%. The accuracy and feature diversity criteria passed. The proposal error assignment and update criteria failed. In a separate exploratory experiment, using current errors for ranking beat using initial errors for ranking by 4.40 points at width 128.
+
+**Decision.** Expose the experimental method through `ncn.fit_rotated`. Keep the default unchanged. Prioritize evaluating simpler proposal sources with current-error ranking at matched training cost. [Report](results/construction/README.md) · [Tables](results/construction/tables.md) · [Rule](theory/rotation.md)

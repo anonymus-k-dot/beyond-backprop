@@ -2,6 +2,8 @@
 
 The current question is whether a model can turn its prediction errors into useful new features. Start with [NCN](ncn/README.md).
 
+**Latest experiment.** [Error-weighted rotation](ncn/results/construction/README.md) increased accuracy from 71.87% to 73.58% at the 128-round cap. At equal width, close matches to existing features fell from 33.13% to 3.13%. Current errors helped most when ranking proposals. Try the experimental `ncn.fit_rotated` alongside the original `ncn.fit`.
+
 [Phase 1 results](ncn/results/phase1/README.md) show that pairing errors with the right images helped at 32 rounds. Updating those errors improved accuracy by 0.52 percentage points over freezing them, short of the one-point target.
 
 The [feature redundancy study](ncn/results/redundancy/README.md) found that NCN kept proposing similar features in later rounds. Changing the candidates after 32 features helped more than penalizing repeated ones.
