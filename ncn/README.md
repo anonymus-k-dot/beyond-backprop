@@ -4,6 +4,12 @@ NCN builds a new image feature from the examples the classifier currently gets w
 
 Read the [learning rule](theory/rule.md), [implementation](src/core.py) and [evidence](research_log.md).
 
+## Building stronger early neurons
+
+[`fit_prototypes`](src/prototypes.py) discounts image directions that vary widely within each class, then increases the rotation of each prototype gradually. All candidates depend only on the training images, labels, seed and round. Current errors choose the winner.
+
+The [comparison](results/prototypes/README.md) found a 0.65-point gain over the fixed label bank at 32 rounds with 640 labels. The gain came from the two digit tasks. CIFAR-10 lost ground. The method trailed the fixed bank by 0.44 points at 128 rounds, so it remains a short-run experiment. See the [rule and equations](theory/prototypes.md).
+
 ## Can NCN use prediction errors only to rank neurons?
 
 The [ranking study](results/ranking/README.md) found that a fixed list of proposals came within 0.12 percentage points of both current and frozen construction on three new tasks at 640 labels and 128 allowed rounds. Current-error proposals helped more in short runs. Changing only the selector on a fixed label-based list showed that current ranking beat initial-error ranking by 2.73 points at exactly 128 features.
@@ -79,6 +85,15 @@ for name, fit, options in [
     model, trace = fit(x, y, seed=3, max_births=128, **options)
     pred = ncn.scores(model, data.data[5000:5064].float() / 255).argmax(1)
     print(name, trace["live"], (pred == data.targets[5000:5064]).sum().item(), "of 64")
+```
+
+Use the same data and a 32-round cap to compare the new early proposals with the previous fixed label bank.
+
+```python
+for fit in (ncn.fit_bank, ncn.fit_prototypes):
+    model, trace = fit(x, y, seed=3, max_births=32)
+    pred = ncn.scores(model, data.data[5000:5064].float() / 255).argmax(1)
+    print(fit.__name__, trace["live"], (pred == data.targets[5000:5064]).sum().item(), "of 64")
 ```
 
 `fit` and `fit_budgeted` now use the same rule. The old variant selector has been removed. Set `max_births` to cap growth or `sketch_strength` to override the input policy. Scores are raw class scores.

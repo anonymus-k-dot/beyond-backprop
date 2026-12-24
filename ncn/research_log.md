@@ -56,3 +56,11 @@ These are mean accuracies for eight training pools per dataset. Each 80-example 
 **Finding.** All six comparisons passed on 35 new blocks across Optical Digits, Pen Digits and CIFAR-10. The fixed label bank reached 69.47% versus 69.56% for current and 69.59% for frozen. The image-only lower bound against current was close to the threshold at −0.493. With identical label-based proposals and exactly 128 features, current ranking beat initial ranking by 2.73 points and random choice by 1.18. At 50 ms the fixed label bank still trailed current construction by 0.61 points. All 360 earlier baseline hashes matched.
 
 **Decision.** Keep current ranking and retain the original default. Use `fit_bank` as an experimental control with no feedback into construction and `fit_labels` for label prototypes with adaptive rotation. Test early learning efficiency separately. [Report and reproduction](results/ranking/README.md) · [Measurements](results/ranking/tables.md) · [Code](src/ranking.py)
+
+## Building stronger early neurons without prediction errors
+
+**Question.** Can a fixed candidate sequence learn faster while preserving later accuracy? A [six-variant screen](experiments/prototypes/screen.md) selected class prototypes adjusted for within-class variation with gradual rotation. The [validation plan](experiments/prototypes/protocol.md) specified two early tests and one late test on 28 blocks with new evaluation images.
+
+**Finding.** With 640 labels the new rule reached 66.343% at 32 rounds. It gained 0.645 points over the old fixed bank and met the competitiveness criterion against current-error construction. Mean class separation rose from 32.94% to 39.04% relative to the bank. At 128 rounds the rule trailed by 0.438 points and failed the retention test. Gains at the 50 ms checkpoint were uncertain. An exploratory follow-up found that gradual rotation alone gained 0.503 points over the bank at 128 rounds with 80 labels.
+
+**Decision.** Offer `fit_prototypes` as an experimental short-run method. Keep current-error ranking and the original default. Check the gradual schedule on independent low-label tasks. [Report](results/prototypes/README.md) · [Tables](results/prototypes/tables.md) · [Follow-up](results/prototypes/followup.md) · [Rule](theory/prototypes.md)
