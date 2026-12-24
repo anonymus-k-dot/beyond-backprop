@@ -64,3 +64,11 @@ These are mean accuracies for eight training pools per dataset. Each 80-example 
 **Finding.** With 640 labels the new rule reached 66.343% at 32 rounds. It gained 0.645 points over the old fixed bank and met the competitiveness criterion against current-error construction. Mean class separation rose from 32.94% to 39.04% relative to the bank. At 128 rounds the rule trailed by 0.438 points and failed the retention test. Gains at the 50 ms checkpoint were uncertain. An exploratory follow-up found that gradual rotation alone gained 0.503 points over the bank at 128 rounds with 80 labels.
 
 **Decision.** Offer `fit_prototypes` as an experimental short-run method. Keep current-error ranking and the original default. Check the gradual schedule on independent low-label tasks. [Report](results/prototypes/README.md) · [Tables](results/prototypes/tables.md) · [Follow-up](results/prototypes/followup.md) · [Rule](theory/prototypes.md)
+
+## Independent replication of gradual rotation
+
+**Question.** Does the earlier 0.503-point gain at 80 labels and 128 rounds persist outside the development tasks? The [protocol](experiments/gradual/protocol.md) required at least 0.50 points, a positive lower paired interval endpoint and positive means on all three new tasks.
+
+**Finding.** Across 45 blocks of notMNIST, EuroSAT and SVHN, the 80-label lead over immediate rotation shrank from 1.010 points at 32 rounds to 0.096 at 128 [−0.124, +0.313]. The late gain failed all three criteria. The test at exactly 256 neurons gave −0.102 points. At 640 labels and cap 128 the difference was −0.145. Both schedules outperformed current-error construction there, largely on SVHN.
+
+**Decision.** Keep `fit_gradual` experimental and retain the default. In the exploratory comparison at 640 labels, forcing 256 neurons without pruning improved both schedules by about 1.8 points over ordinary growth on the same first seed. Investigate stopping and pruning separately at matched cost. [Report](results/gradual/README.md) · [Tables](results/gradual/tables.md) · [Rule](src/gradual.py)

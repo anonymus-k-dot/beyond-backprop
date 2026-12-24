@@ -2,7 +2,9 @@
 
 The current question is whether a model can turn its prediction errors into useful new features. Start with [NCN](ncn/README.md).
 
-**Latest experiment.** [Building stronger early neurons](ncn/results/prototypes/README.md) starts with class prototypes adjusted for variation within each class, then increases rotation gradually. Current errors still rank candidates. At 640 labels the new method gained 0.65 percentage points over the previous fixed bank at 32 rounds, then trailed by 0.44 at 128. The default stays unchanged.
+**Latest experiment.** [Gradual rotation on independent datasets](ncn/results/gradual/README.md) gave NCN an early lead with 80 labels. The gain over immediate rotation fell from 1.01 percentage points at 32 rounds to 0.10 at 128. The earlier half-point improvement did not replicate. At 640 labels, both schedules benefited from forced growth to 256 neurons. The default stays unchanged.
+
+[Building stronger early neurons](ncn/results/prototypes/README.md) starts with class prototypes adjusted for variation within each class, then increases rotation gradually. Current errors still rank candidates. At 640 labels the new method gained 0.65 percentage points over the previous fixed bank at 32 rounds, then trailed by 0.44 at 128.
 
 [Does NCN need prediction errors to construct neurons?](ncn/results/ranking/README.md) On three new tasks at 640 labels and 128 allowed rounds, ranking a fixed list of label-based proposals reached 69.47% accuracy. Current-error construction reached 69.56% and frozen construction 69.59%. Current-error proposals learned faster early on. Using current errors to rank the same list beat random selection by 1.18 points at equal width.
 

@@ -4,6 +4,10 @@ NCN builds a new image feature from the examples the classifier currently gets w
 
 Read the [learning rule](theory/rule.md), [implementation](src/core.py) and [evidence](research_log.md).
 
+## Does gradual rotation help as the network grows?
+
+[`fit_gradual`](src/gradual.py) uses raw class prototypes. It gradually increases the rotation sine to 0.90 by round 21. Current errors select the winners. On [three independent datasets](results/gradual/README.md) the gain over immediate rotation at 80 labels shrank from 1.01 points at 32 rounds to 0.10 at 128. At 640 labels the immediate schedule had a slightly higher mean throughout. The late gain did not replicate.
+
 ## Building stronger early neurons
 
 [`fit_prototypes`](src/prototypes.py) discounts image directions that vary widely within each class, then increases the rotation of each prototype gradually. All candidates depend only on the training images, labels, seed and round. Current errors choose the winner.
@@ -92,6 +96,15 @@ Use the same data and a 32-round cap to compare the new early proposals with the
 ```python
 for fit in (ncn.fit_bank, ncn.fit_prototypes):
     model, trace = fit(x, y, seed=3, max_births=32)
+    pred = ncn.scores(model, data.data[5000:5064].float() / 255).argmax(1)
+    print(fit.__name__, trace["live"], (pred == data.targets[5000:5064]).sum().item(), "of 64")
+```
+
+To isolate gradual rotation, compare it with immediate rotation on the same 80 training rows. The cap limits the number of accepted additions. The learner may stop earlier or prune neurons.
+
+```python
+for fit in (ncn.fit_bank, ncn.fit_gradual):
+    model, trace = fit(data.data[ids].float() / 255, data.targets[ids], seed=3, max_births=128)
     pred = ncn.scores(model, data.data[5000:5064].float() / 255).argmax(1)
     print(fit.__name__, trace["live"], (pred == data.targets[5000:5064]).sum().item(), "of 64")
 ```
