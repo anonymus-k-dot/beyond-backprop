@@ -38,3 +38,21 @@ These are mean accuracies for eight training pools per dataset. Each 80-example 
 **Finding.** On 30 new blocks, rotating familiar directions increased accuracy by 0.62 points at cap 32 and 1.71 points at cap 128. At exactly 128 features the proportion of late features matching an earlier one at absolute correlation ≥0.95 fell from 33.13% to 3.13%. The accuracy and feature diversity criteria passed. The proposal error assignment and update criteria failed. In a separate exploratory experiment, using current errors for ranking beat using initial errors for ranking by 4.40 points at width 128.
 
 **Decision.** Expose the experimental method through `ncn.fit_rotated`. Keep the default unchanged. Prioritize evaluating simpler proposal sources with current-error ranking at matched training cost. [Report](results/construction/README.md) · [Tables](results/construction/tables.md) · [Rule](theory/rotation.md)
+
+## Feedback in neuron construction
+
+**Question.** Why could initial errors beat current errors? The [diagnostic plan](experiments/feedback/diagnosis.md) varies the prototype and probe separately. All variants rank with current errors.
+
+**Finding.** As the prototype drifted, NCN rotated less and later neurons responded more like earlier ones. Stable anchors raised participation from 8.14 to 10.38 at exactly 128 features on separate images. The earlier 0.535-point frozen advantage fell to 0.010 with ordinary stopping. The [stable anchor test](experiments/feedback/validation.md) passed neither accuracy comparison.
+
+**Follow-up.** A switch to initial anchors after 32 rounds led on the reused validation blocks over three seeds. On [24 additional blocks](experiments/feedback/delay.md) it beat continuous updates by 0.579 points but lost to frozen construction by 0.633. The gain over current passed the test. The comparison against frozen failed.
+
+**Decision.** Keep the default. Provide `fit_anchored` and `fit_delayed` for experiments. Treat frozen construction with current ranking as a required baseline for the next comparison. [Report and replay](results/feedback/README.md) · [Tables](results/feedback/tables.md)
+
+## Construction without prediction errors
+
+**Question.** Can proposals be generated before learning begins if current errors choose the winner? The [plan](experiments/ranking/protocol.md) allowed a loss of half a percentage point against each rotated baseline at 640 labels and 128 rounds. It tested centered labels with live overlap, a fixed label bank and an image-only bank.
+
+**Finding.** All six comparisons passed on 35 new blocks across Optical Digits, Pen Digits and CIFAR-10. The fixed label bank reached 69.47% versus 69.56% for current and 69.59% for frozen. The image-only lower bound against current was close to the threshold at −0.493. With identical label-based proposals and exactly 128 features, current ranking beat initial ranking by 2.73 points and random choice by 1.18. At 50 ms the fixed label bank still trailed current construction by 0.61 points. All 360 earlier baseline hashes matched.
+
+**Decision.** Keep current ranking and retain the original default. Use `fit_bank` as an experimental control with no feedback into construction and `fit_labels` for label prototypes with adaptive rotation. Test early learning efficiency separately. [Report and reproduction](results/ranking/README.md) · [Measurements](results/ranking/tables.md) · [Code](src/ranking.py)

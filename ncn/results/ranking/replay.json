@@ -1,0 +1,264 @@
+{
+  "python": "3.11.0",
+  "torch": "2.14.0+cu130",
+  "numpy": "2.4.4",
+  "pillow": "13.0.0",
+  "device": "cpu",
+  "threads": 1,
+  "sources": {
+    "ncn/experiments/ranking/protocol.md": "56558e4ba90f8a0871170ac63e13d7e7c14b66dd62c2ca4d8e705e6499e3f6fd",
+    "ncn/experiments/ranking/run.py": "9c4981ceb72a2253e70d9925d1bdd46740aee01c976d9c3c20fefada44ad022b",
+    "ncn/experiments/ranking/data.py": "871b63972c28578bfabdb00bb183f312dab542087e6804c297af0aae45737b48",
+    "ncn/src/core.py": "c4d2109e047bd17c737c1509c8be78cb2c27444ed9f4a4c91fba74c015383784",
+    "ncn/src/ranking.py": "6ce1732f961c53eecd3d93d23b86dc556ed711838ea733fa5e3619257a44e195",
+    "ncn/src/rotation.py": "be4c46f8b4eac0634215cdc62ee052d4a57f6d252ab1f880b066ceca3d046176",
+    "ncn/experiments/feedback/blocks.py": "25fdded39ed1e6292896e0c110bad1b58ef2346447dc1ebc3b0d309773d10682",
+    "ncn/experiments/construction/run.py": "49df3852a8e8c6bcfcd6f42ab89df014cf26ff885c7835e34541e51b7121b3c4",
+    "ncn/experiments/phase1/run.py": "055ad0b661d0aba255bf4db67dd0a5d7cd104c1a00e957c33247897cf857b522",
+    "ncn/experiments/feedback/diagnose.py": "996410021d9744cea291403ca6d8d33fd62974aae18c2ce2eac7d9a05f98b0b0"
+  },
+  "blocks": [
+    {
+      "dataset": "qmnist",
+      "block": 0,
+      "seed": 874000,
+      "pixels": "c23766323268117b6cdb0acc2e5727fc77ddd3e53be83a35521881a031c7102d",
+      "labels": "4fb9072506dd890577e2126bc6855a76a99359d8d7cefd04b675667d19390987",
+      "indices": "f2727e4a624e71e51e0a2490be5bb47ecc1283ed50fc6644119335e0cc3d0ab0"
+    },
+    {
+      "dataset": "qmnist",
+      "block": 1,
+      "seed": 874001,
+      "pixels": "dc7453df89f18c940e721399ffab1dd76d95c923a00e2a5270d1ff4a720035e1",
+      "labels": "4fb9072506dd890577e2126bc6855a76a99359d8d7cefd04b675667d19390987",
+      "indices": "b7ca1fc0f83dd53791be4178c8738a77366bd2e1780c1e129c9ec9b1cd17a68a"
+    },
+    {
+      "dataset": "qmnist",
+      "block": 2,
+      "seed": 874002,
+      "pixels": "d10bf60e3a7051fa850074cc8b321b505208947b299953d995ac3dad5034a670",
+      "labels": "4fb9072506dd890577e2126bc6855a76a99359d8d7cefd04b675667d19390987",
+      "indices": "4df8d8aa871c4142b7cf091bb55bb9b354140b04c737fae02d8955e9fa8e68ae"
+    },
+    {
+      "dataset": "qmnist",
+      "block": 3,
+      "seed": 874003,
+      "pixels": "a18445cdce545c8e22cb39a23a75dc50cf1dfcfe22de5424deea44b09134b917",
+      "labels": "4fb9072506dd890577e2126bc6855a76a99359d8d7cefd04b675667d19390987",
+      "indices": "1f4dbc1099986931b0f734f2a12840b70d34f33bd815313d430638e0d723d3f5"
+    },
+    {
+      "dataset": "qmnist",
+      "block": 4,
+      "seed": 874004,
+      "pixels": "8891a4e4e64fbc847440689ea3f80c47809f472009b0964e961cfe51973d1800",
+      "labels": "4fb9072506dd890577e2126bc6855a76a99359d8d7cefd04b675667d19390987",
+      "indices": "f95cb9485fed2e44215ee0eafe4b8f4ee806fe966a40ca82e7483a1a9bdde184"
+    },
+    {
+      "dataset": "qmnist",
+      "block": 5,
+      "seed": 874005,
+      "pixels": "c00bb9a5f582fed61d81cbb8662a81972136e1b79d8ecec24fe8f967c7ea712c",
+      "labels": "4fb9072506dd890577e2126bc6855a76a99359d8d7cefd04b675667d19390987",
+      "indices": "33fceaf1ad3cb6d7de42fd2abced1e34ef3419356538f0ea9bf799ed38f8d92f"
+    },
+    {
+      "dataset": "qmnist",
+      "block": 6,
+      "seed": 874006,
+      "pixels": "0b128dba3d8d918c7604f57bbb6f61b21c2b455f2936155cd245682161612b6b",
+      "labels": "4fb9072506dd890577e2126bc6855a76a99359d8d7cefd04b675667d19390987",
+      "indices": "290d36fd6a2dbe9ead8cb1349e687cac7bb43e0ed5e5abe8167b9e021d4a9aa1"
+    },
+    {
+      "dataset": "qmnist",
+      "block": 7,
+      "seed": 874007,
+      "pixels": "11c8f600c4da6d580cd5eef2ce711498f1534659409ddf102e0d9054bda39e58",
+      "labels": "4fb9072506dd890577e2126bc6855a76a99359d8d7cefd04b675667d19390987",
+      "indices": "ac35d5c143f0f140032926e5f524877207da240945673535000af4dd04742eb4"
+    },
+    {
+      "dataset": "qmnist",
+      "block": 8,
+      "seed": 874008,
+      "pixels": "93fe246013bd36e2aaa25e268083c0d1db4bc34649bf8a464cecbfac69ff287b",
+      "labels": "4fb9072506dd890577e2126bc6855a76a99359d8d7cefd04b675667d19390987",
+      "indices": "2c982836aea182b8458afc41fe4462607f792ab5e716d0ce761793e33cb4290c"
+    },
+    {
+      "dataset": "qmnist",
+      "block": 9,
+      "seed": 874009,
+      "pixels": "057be56f9120ccfe1a91015a295228f257e5905afe206c776dc23c3e7d0b60b2",
+      "labels": "4fb9072506dd890577e2126bc6855a76a99359d8d7cefd04b675667d19390987",
+      "indices": "2d9ae3b5c1508f56f7960da106830f3ed08867b5a8879424bf17885ee75e61de"
+    },
+    {
+      "dataset": "qmnist",
+      "block": 10,
+      "seed": 874010,
+      "pixels": "c55ff1dca3400f5a6f7cf727350ed71e563f1680b384c50c7140fc4137b1508f",
+      "labels": "4fb9072506dd890577e2126bc6855a76a99359d8d7cefd04b675667d19390987",
+      "indices": "46f63bc757b44aa4698d613f0338e480ee3e166bac7a0b1f1f285875e1942bbd"
+    },
+    {
+      "dataset": "qmnist",
+      "block": 11,
+      "seed": 874011,
+      "pixels": "58c739b23f7a42c9276629b281a72333b2e07acd5c78f905ef4ee07ceb63f091",
+      "labels": "4fb9072506dd890577e2126bc6855a76a99359d8d7cefd04b675667d19390987",
+      "indices": "703904a5f883e3e2829cf72e5bfaa3a8bacca24c3cffb1c6da01630a68301df5"
+    },
+    {
+      "dataset": "fashion",
+      "block": 0,
+      "seed": 874100,
+      "pixels": "b2347b0b68a10e8b0cd81e807a2e9fc868cf8cda1c16ca4a959ddf0024dda677",
+      "labels": "c357053b59e8fdb5f66686f767de068525d2564f608e6dfa06c8662090b4e22b",
+      "indices": "62f4f6a89afc7d6a3a8c6f3009febe1eaea2076bfa0b8a013ed712d4fdf43839"
+    },
+    {
+      "dataset": "fashion",
+      "block": 1,
+      "seed": 874101,
+      "pixels": "0779fa30ba6b239d97a527733818134d8ee9e2f380f292a77ed0ac7a0d8d69c5",
+      "labels": "c357053b59e8fdb5f66686f767de068525d2564f608e6dfa06c8662090b4e22b",
+      "indices": "41cdd0eb5847e9b7b5e73bc74f05a9a4d2e7a29848f99ea5ba0e06d61bf06009"
+    },
+    {
+      "dataset": "fashion",
+      "block": 2,
+      "seed": 874102,
+      "pixels": "e21b30fd50d32778b636e8b0f93f90341917c1da2f8b8a3c4a0a18a66c878aee",
+      "labels": "c357053b59e8fdb5f66686f767de068525d2564f608e6dfa06c8662090b4e22b",
+      "indices": "c82435e16fba6b68e06b11e78021c47109ef8dd0babd5ef9adfac78d26a109be"
+    },
+    {
+      "dataset": "fashion",
+      "block": 3,
+      "seed": 874103,
+      "pixels": "25963a44b1b597749425fcc432e6231d53305753134fb2d20042cfbeb3c5a745",
+      "labels": "c357053b59e8fdb5f66686f767de068525d2564f608e6dfa06c8662090b4e22b",
+      "indices": "7cd7cd8612b116a8f4db26856ae5e76b6fe1a2f89755cbb63d4ae05634acb06a"
+    },
+    {
+      "dataset": "fashion",
+      "block": 4,
+      "seed": 874104,
+      "pixels": "9a92ad3969068e59e64795c5aa7c3e41570f8567ecceafb0d034c7e31f8c649a",
+      "labels": "c357053b59e8fdb5f66686f767de068525d2564f608e6dfa06c8662090b4e22b",
+      "indices": "61dc2c3ede74c6af64cce7bc81ad7f112d68f260fe878e9b2fc381c7968e1d81"
+    },
+    {
+      "dataset": "fashion",
+      "block": 5,
+      "seed": 874105,
+      "pixels": "7446acd6007c1c75252336adc09764f83e0dc99f0091a8c875d6bb4ecffc74b3",
+      "labels": "c357053b59e8fdb5f66686f767de068525d2564f608e6dfa06c8662090b4e22b",
+      "indices": "c2a12f73a28809b02e4d5bc261b8246183878ade99e9de13e275a22fa7f43145"
+    },
+    {
+      "dataset": "kmnist",
+      "block": 0,
+      "seed": 874200,
+      "pixels": "fab844a94aae99639f90c5af6bf737be62a0964a9e8706597777b08a31fc5b13",
+      "labels": "c357053b59e8fdb5f66686f767de068525d2564f608e6dfa06c8662090b4e22b",
+      "indices": "624d74850e2d699ab8e6264e12e03994172624240b63c08f002ae54748585b37"
+    },
+    {
+      "dataset": "kmnist",
+      "block": 1,
+      "seed": 874201,
+      "pixels": "3194e31d2d0d5307cb96a9cf1dd5fb067e7bf21da5d7aeae7812fa71caf8c061",
+      "labels": "c357053b59e8fdb5f66686f767de068525d2564f608e6dfa06c8662090b4e22b",
+      "indices": "a305752154a6d35efb216b98d685adaa308e5cad299dfdb733f266d23a5b30f5"
+    },
+    {
+      "dataset": "kmnist",
+      "block": 2,
+      "seed": 874202,
+      "pixels": "22472df2af422a7fd263b7de71524109b3f12933b8cdc5c97725187d86e56502",
+      "labels": "c357053b59e8fdb5f66686f767de068525d2564f608e6dfa06c8662090b4e22b",
+      "indices": "4fe81338b5aecf34d73ffe7bf5baef94c9993c1889148623945aef25adad8f04"
+    },
+    {
+      "dataset": "kmnist",
+      "block": 3,
+      "seed": 874203,
+      "pixels": "09e75e5d9ef0b06425a7a0f24ad087ca8d6558bf6e143658b7d8379aa25eeebf",
+      "labels": "c357053b59e8fdb5f66686f767de068525d2564f608e6dfa06c8662090b4e22b",
+      "indices": "a8db7908e8b480360220bfa019dd44427c1d70f066b4e82d34e531bb26dd30da"
+    },
+    {
+      "dataset": "kmnist",
+      "block": 4,
+      "seed": 874204,
+      "pixels": "bd4fe07cb96dd10870e63041e26c9735bebbfcebe25ad1b62cf655e672ec8253",
+      "labels": "c357053b59e8fdb5f66686f767de068525d2564f608e6dfa06c8662090b4e22b",
+      "indices": "0f69d749efd0361633ca66ecf492dbe75e19b0b4d7738c7ce23c67d2ad646743"
+    },
+    {
+      "dataset": "kmnist",
+      "block": 5,
+      "seed": 874205,
+      "pixels": "68ecce90f2c340ebcfd054143ec6ab9026573fd1c65da51425fb5a447429fe97",
+      "labels": "c357053b59e8fdb5f66686f767de068525d2564f608e6dfa06c8662090b4e22b",
+      "indices": "73a92fea383935aebec9eba52743c92ae8a572ef98fb77a9381d4b8c48177ff8"
+    },
+    {
+      "dataset": "usps",
+      "block": 0,
+      "seed": 874300,
+      "pixels": "d16c6dc8aef04cfbb1b1f28b45ebc549f02862c140d525b59f5ffe2952e21c8c",
+      "labels": "c357053b59e8fdb5f66686f767de068525d2564f608e6dfa06c8662090b4e22b",
+      "indices": "8ba5758d78dbef444e7df3c753fcd1c9dbf1f145d35e1e4aee0969bd0026501f"
+    },
+    {
+      "dataset": "usps",
+      "block": 1,
+      "seed": 874301,
+      "pixels": "3d2c2f735f612211d45d05cbe1f4c71b53da6b2f18643f3ad650e3e561b70eb8",
+      "labels": "c357053b59e8fdb5f66686f767de068525d2564f608e6dfa06c8662090b4e22b",
+      "indices": "045a3d9a0dfa35d90480d4588121240adad8b083b09fe37570590aa47bbd937a"
+    },
+    {
+      "dataset": "usps",
+      "block": 2,
+      "seed": 874302,
+      "pixels": "e969bec9f708aa3c0709f8805ce78a39539632ded350d887fb31d5b8d6ea3d29",
+      "labels": "c357053b59e8fdb5f66686f767de068525d2564f608e6dfa06c8662090b4e22b",
+      "indices": "db00b89a0ab0714236d71ecd8385f84336628d35be539604d9c7e559a0c40c0e"
+    },
+    {
+      "dataset": "usps",
+      "block": 3,
+      "seed": 874303,
+      "pixels": "8d2217521f5ada09d0b9de66ec29feee8bf5e7962fc30cbf1b6e749cf17b7329",
+      "labels": "c357053b59e8fdb5f66686f767de068525d2564f608e6dfa06c8662090b4e22b",
+      "indices": "553d085d1a97ba35b2351624b5fb4fd66d3afc03749299c06dab8324a8ec5e82"
+    },
+    {
+      "dataset": "usps",
+      "block": 4,
+      "seed": 874304,
+      "pixels": "7eac6b1849bd475f87c3075d303f04e55bea275d76e1aad70847c59837e9b3c5",
+      "labels": "c357053b59e8fdb5f66686f767de068525d2564f608e6dfa06c8662090b4e22b",
+      "indices": "642914c1b6f4984307ade30f1911c428c58ae89306b5514e778bbb1a0edead3d"
+    },
+    {
+      "dataset": "usps",
+      "block": 5,
+      "seed": 874305,
+      "pixels": "9d76005a9b34c1e93c085d0d8de67e2b62181152fa64da5226f1eba36e191f59",
+      "labels": "c357053b59e8fdb5f66686f767de068525d2564f608e6dfa06c8662090b4e22b",
+      "indices": "295537bd960507e97592983722030a8ea538a8b354cb0f827dd261cb279920e5"
+    }
+  ],
+  "unique_images": 27600,
+  "csv_sha256": "867f6417c860ea84a9de5069f9095f7d67685e67091f71aceee7dc90cecfb4ff"
+}

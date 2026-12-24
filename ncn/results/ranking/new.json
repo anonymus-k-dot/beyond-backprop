@@ -1,0 +1,304 @@
+{
+  "python": "3.11.0",
+  "torch": "2.14.0+cu130",
+  "numpy": "2.4.4",
+  "pillow": "13.0.0",
+  "device": "cpu",
+  "threads": 1,
+  "sources": {
+    "ncn/experiments/ranking/protocol.md": "56558e4ba90f8a0871170ac63e13d7e7c14b66dd62c2ca4d8e705e6499e3f6fd",
+    "ncn/experiments/ranking/run.py": "9c4981ceb72a2253e70d9925d1bdd46740aee01c976d9c3c20fefada44ad022b",
+    "ncn/experiments/ranking/data.py": "871b63972c28578bfabdb00bb183f312dab542087e6804c297af0aae45737b48",
+    "ncn/src/core.py": "c4d2109e047bd17c737c1509c8be78cb2c27444ed9f4a4c91fba74c015383784",
+    "ncn/src/ranking.py": "6ce1732f961c53eecd3d93d23b86dc556ed711838ea733fa5e3619257a44e195",
+    "ncn/src/rotation.py": "be4c46f8b4eac0634215cdc62ee052d4a57f6d252ab1f880b066ceca3d046176",
+    "ncn/experiments/feedback/blocks.py": "25fdded39ed1e6292896e0c110bad1b58ef2346447dc1ebc3b0d309773d10682",
+    "ncn/experiments/construction/run.py": "49df3852a8e8c6bcfcd6f42ab89df014cf26ff885c7835e34541e51b7121b3c4",
+    "ncn/experiments/phase1/run.py": "055ad0b661d0aba255bf4db67dd0a5d7cd104c1a00e957c33247897cf857b522",
+    "ncn/experiments/feedback/diagnose.py": "996410021d9744cea291403ca6d8d33fd62974aae18c2ce2eac7d9a05f98b0b0"
+  },
+  "blocks": [
+    {
+      "dataset": "optdigits",
+      "block": 0,
+      "seed": 522000,
+      "pixels": "8ed22a8d85d47e2ab36810f7267580bb86d7e63ea662aa3ad75b2c83f767f513",
+      "labels": "2ebcae83a43a13dbc07e5f62f80d871d3f150dcb10d5b01d1b1203605bf09f03",
+      "indices": "ca8096f69eebb3ed277aadacc3bc0594f5f8b1e85a550d8b04a4948a22be10dc"
+    },
+    {
+      "dataset": "optdigits",
+      "block": 1,
+      "seed": 522001,
+      "pixels": "47ee6b42d8244c6b3473a0eb324dcc8da1551d4b9926e2b76fc037f20a130567",
+      "labels": "2ebcae83a43a13dbc07e5f62f80d871d3f150dcb10d5b01d1b1203605bf09f03",
+      "indices": "9ebe7613cec5b70dc6b35f541e83da151571020011665cb4a02eab812738eea2"
+    },
+    {
+      "dataset": "optdigits",
+      "block": 2,
+      "seed": 522002,
+      "pixels": "5e6b63f09f0d664168c6319c42d1ab526f79e62c0189d6de7df6a19eb8a5c802",
+      "labels": "2ebcae83a43a13dbc07e5f62f80d871d3f150dcb10d5b01d1b1203605bf09f03",
+      "indices": "a6282657ba4e5da39d0ad38789219d0156a12e99466bee041e2b0108131f2ef8"
+    },
+    {
+      "dataset": "optdigits",
+      "block": 3,
+      "seed": 522003,
+      "pixels": "e110f548e5935b258eb9b26ec758db1f0ddbe27ba9c62a2adee0127835d6d337",
+      "labels": "2ebcae83a43a13dbc07e5f62f80d871d3f150dcb10d5b01d1b1203605bf09f03",
+      "indices": "f3c01c49c7d8d0f6cf139897a3a90f2cc7cad35d5ebc29a57e53226613aab4b1"
+    },
+    {
+      "dataset": "optdigits",
+      "block": 4,
+      "seed": 522004,
+      "pixels": "07ed4acaca903e5b48d7a6d9f1398410fe4d14bf67a6738f1e33c08c3b3cb23f",
+      "labels": "2ebcae83a43a13dbc07e5f62f80d871d3f150dcb10d5b01d1b1203605bf09f03",
+      "indices": "462cd5fbdca62db2347fe11cb0d1c1928329ae6cf62605eb8a992daaef0ffec8"
+    },
+    {
+      "dataset": "pendigits",
+      "block": 0,
+      "seed": 522100,
+      "pixels": "47a7236866d4072703b16fa81b8ba9281c3e00a098501531c34b71609dbde242",
+      "labels": "2ebcae83a43a13dbc07e5f62f80d871d3f150dcb10d5b01d1b1203605bf09f03",
+      "indices": "38e7dbfe16ebff2c680bdb7846f2c09ad2683883f8caa97c4915c7685e23f7b7"
+    },
+    {
+      "dataset": "pendigits",
+      "block": 1,
+      "seed": 522101,
+      "pixels": "513d1bcd115303aedeca84389a4300f4f1198908e651ac206ff78dfe31e912fc",
+      "labels": "2ebcae83a43a13dbc07e5f62f80d871d3f150dcb10d5b01d1b1203605bf09f03",
+      "indices": "3fe1ac5f281ebe4b25693198d1002c3810d9be78ef0024f2182c469e5771ac6b"
+    },
+    {
+      "dataset": "pendigits",
+      "block": 2,
+      "seed": 522102,
+      "pixels": "45c259af9b4a5d05ffbb0c820dec0a9d238a8999c40ab1aa5f29a6d00358e65e",
+      "labels": "2ebcae83a43a13dbc07e5f62f80d871d3f150dcb10d5b01d1b1203605bf09f03",
+      "indices": "d7e0c2eb915d23374957880ed73c4ea331d59f0020992759a302e43a8b08e650"
+    },
+    {
+      "dataset": "pendigits",
+      "block": 3,
+      "seed": 522103,
+      "pixels": "6bcf6ea48335bb74137ff7dfabd6d708494ac67950fa902bf04a2f18898a44f1",
+      "labels": "2ebcae83a43a13dbc07e5f62f80d871d3f150dcb10d5b01d1b1203605bf09f03",
+      "indices": "f29a1a5d1c7fe7a04734e550e04c36057205505426805d586cde420ae986737f"
+    },
+    {
+      "dataset": "pendigits",
+      "block": 4,
+      "seed": 522104,
+      "pixels": "0b5dff6f85de66630657caf29a14f6c8383650b91f0965d9d9d81c838462bd35",
+      "labels": "2ebcae83a43a13dbc07e5f62f80d871d3f150dcb10d5b01d1b1203605bf09f03",
+      "indices": "e9b1c8f48b412d9f3eb504aec3c57284da33a2c743e5e9d2cff916c8af8dcfb9"
+    },
+    {
+      "dataset": "pendigits",
+      "block": 5,
+      "seed": 522105,
+      "pixels": "0e52d2fc31a692d58bac0ba91e401df697140c104ac4b3c65cd0ab47e0056734",
+      "labels": "2ebcae83a43a13dbc07e5f62f80d871d3f150dcb10d5b01d1b1203605bf09f03",
+      "indices": "838e5b62a0482ebb7d5ec2d9a399cb51be2db5e516f30a9ee4dff8f06cd67539"
+    },
+    {
+      "dataset": "pendigits",
+      "block": 6,
+      "seed": 522106,
+      "pixels": "12e3795fd704a47b386725522dbd4cbd4cfa627f8481e5a6b6a177ce1fc808ac",
+      "labels": "2ebcae83a43a13dbc07e5f62f80d871d3f150dcb10d5b01d1b1203605bf09f03",
+      "indices": "79b2693866202dd5a25348e64bd4040b4d4f192ff7903d62e0c7ad16a9f2ad10"
+    },
+    {
+      "dataset": "pendigits",
+      "block": 7,
+      "seed": 522107,
+      "pixels": "8cf002246fea11c924f13dd2a2a475b4c1110938f2659c0c02fcac347d19dd80",
+      "labels": "2ebcae83a43a13dbc07e5f62f80d871d3f150dcb10d5b01d1b1203605bf09f03",
+      "indices": "720850f538a7d5cc9a3cd635e490b59d983acba3b7b9b9dcc987ec39e578f72c"
+    },
+    {
+      "dataset": "pendigits",
+      "block": 8,
+      "seed": 522108,
+      "pixels": "414ffff7fd829061417e4e3f967b80c572c5ff0d6a26088d6b9b4e38373d6558",
+      "labels": "2ebcae83a43a13dbc07e5f62f80d871d3f150dcb10d5b01d1b1203605bf09f03",
+      "indices": "148d1841156825827bc48bae5916617ca891787664e85f64f65f6308a9920e1a"
+    },
+    {
+      "dataset": "pendigits",
+      "block": 9,
+      "seed": 522109,
+      "pixels": "54ec5f89b83223f4b8a9f578144eaf119e7e940d42030d512bcf0cf8ad8c8521",
+      "labels": "2ebcae83a43a13dbc07e5f62f80d871d3f150dcb10d5b01d1b1203605bf09f03",
+      "indices": "5de32d7ed08185b8b75ba2b4cdbdb77c946c239dfed41a051b50cded0c073bd3"
+    },
+    {
+      "dataset": "cifar10",
+      "block": 0,
+      "seed": 522200,
+      "pixels": "63bc43f863035c617acdb6b8bf1074841be9434cb2c8289111e96a7c450d0ac2",
+      "labels": "2ebcae83a43a13dbc07e5f62f80d871d3f150dcb10d5b01d1b1203605bf09f03",
+      "indices": "078189a4263b70c453d54b989693ea76ed10482800c0825463402fc3feb30826"
+    },
+    {
+      "dataset": "cifar10",
+      "block": 1,
+      "seed": 522201,
+      "pixels": "b0f14f98561319d128b53409d09bcd0d59f9c0c8fbd0751cf49d483a44e5ed9a",
+      "labels": "2ebcae83a43a13dbc07e5f62f80d871d3f150dcb10d5b01d1b1203605bf09f03",
+      "indices": "72bf2107d1c93541341a40c54b5d3f8c95f6dff4a9894ebf8ff96382882bd207"
+    },
+    {
+      "dataset": "cifar10",
+      "block": 2,
+      "seed": 522202,
+      "pixels": "f5741f4ec37e1164524da10c818afcd9d85de04bc9aed5d124e4d37e3c5004bd",
+      "labels": "2ebcae83a43a13dbc07e5f62f80d871d3f150dcb10d5b01d1b1203605bf09f03",
+      "indices": "31d627d940e1c173ab00dca804147ccd4e87d24260eaf38b48d0f99a1a29d6c4"
+    },
+    {
+      "dataset": "cifar10",
+      "block": 3,
+      "seed": 522203,
+      "pixels": "bb41c72847ea2aff6ffa026657c3821f3babe7402f6482065029ad7f48f5f660",
+      "labels": "2ebcae83a43a13dbc07e5f62f80d871d3f150dcb10d5b01d1b1203605bf09f03",
+      "indices": "87a67df320259ff54888f2e096c4a81e84b7fa3672c3d7ffffd183e9deaf97f9"
+    },
+    {
+      "dataset": "cifar10",
+      "block": 4,
+      "seed": 522204,
+      "pixels": "66cef1d1db9bff08d987662effc922695387945923319a156b997056d4783282",
+      "labels": "2ebcae83a43a13dbc07e5f62f80d871d3f150dcb10d5b01d1b1203605bf09f03",
+      "indices": "fb0e48e69969a9f3e582c69ce4f0fc8a3f547d86b1809baba93307d56a91aaca"
+    },
+    {
+      "dataset": "cifar10",
+      "block": 5,
+      "seed": 522205,
+      "pixels": "04bbcc52f7e91ebb52cc6888626e52b0178cc90e6114cebfe42a72dbd2e8e935",
+      "labels": "2ebcae83a43a13dbc07e5f62f80d871d3f150dcb10d5b01d1b1203605bf09f03",
+      "indices": "47d1a70786763744987c59a27cfbc6a8eb7c2d2d4b2eb1506576c2bfb6982321"
+    },
+    {
+      "dataset": "cifar10",
+      "block": 6,
+      "seed": 522206,
+      "pixels": "cf092a4672d042437994b87703b23bcf341f2856bf051c158cf0f242c1c210e7",
+      "labels": "2ebcae83a43a13dbc07e5f62f80d871d3f150dcb10d5b01d1b1203605bf09f03",
+      "indices": "97d67c9197668e669b09bba024530b699986ed28aac0f5df5a5ee460e4024d82"
+    },
+    {
+      "dataset": "cifar10",
+      "block": 7,
+      "seed": 522207,
+      "pixels": "cf9b5ec811fa8e774b49035b59424c07ead95b0d53ecefc068cbae71be027606",
+      "labels": "2ebcae83a43a13dbc07e5f62f80d871d3f150dcb10d5b01d1b1203605bf09f03",
+      "indices": "5fc34ab39301df0b11eb36d156a089f580c14c184d535217548c368447ee02d7"
+    },
+    {
+      "dataset": "cifar10",
+      "block": 8,
+      "seed": 522208,
+      "pixels": "efe68b1d7ff22776a841cd7d5443785fa2408dedc183c2351797a4afb0ba6094",
+      "labels": "2ebcae83a43a13dbc07e5f62f80d871d3f150dcb10d5b01d1b1203605bf09f03",
+      "indices": "c0f1b08e4fd129d59a549faf8d0ad8f59da50252db68256c5cf50c61bc7b0569"
+    },
+    {
+      "dataset": "cifar10",
+      "block": 9,
+      "seed": 522209,
+      "pixels": "929179bb80759eca21d1ccde8830f1e7a2d2f323e96f864b320b56b10003d12c",
+      "labels": "2ebcae83a43a13dbc07e5f62f80d871d3f150dcb10d5b01d1b1203605bf09f03",
+      "indices": "1637fdedd94868101ef82de1e40fd9ccb8afc5ef906c68cd229173b79ddead54"
+    },
+    {
+      "dataset": "cifar10",
+      "block": 10,
+      "seed": 522210,
+      "pixels": "7c7649ec9eab0992153d2d11a5381052899621c7ace60ae6ff7ade6c92c3204a",
+      "labels": "2ebcae83a43a13dbc07e5f62f80d871d3f150dcb10d5b01d1b1203605bf09f03",
+      "indices": "bcb15cbb9ff69ff28b5560e9e569b79848af03ec327f53e296b332633edc4a9a"
+    },
+    {
+      "dataset": "cifar10",
+      "block": 11,
+      "seed": 522211,
+      "pixels": "e3d0e2b4cc4e07bf0e06ad149412149a6ff0f6020089acb23c123f229dff8bf9",
+      "labels": "2ebcae83a43a13dbc07e5f62f80d871d3f150dcb10d5b01d1b1203605bf09f03",
+      "indices": "a2ba5defdb1d485325840a9fb90a0626bd3c1dd505187d6be674f20da3998c3c"
+    },
+    {
+      "dataset": "cifar10",
+      "block": 12,
+      "seed": 522212,
+      "pixels": "0e55314f7774ebc3e013f238b61ecd9902b01842e556712f1133aaed9f140717",
+      "labels": "2ebcae83a43a13dbc07e5f62f80d871d3f150dcb10d5b01d1b1203605bf09f03",
+      "indices": "9972fa83b38465b15fe7ba9098a1c12449bff0ac5ee837109596f86a050bf766"
+    },
+    {
+      "dataset": "cifar10",
+      "block": 13,
+      "seed": 522213,
+      "pixels": "74ac1c23145febf47254ce80ad20e01278d0163fb5603f8ffb61f43cc991efbb",
+      "labels": "2ebcae83a43a13dbc07e5f62f80d871d3f150dcb10d5b01d1b1203605bf09f03",
+      "indices": "d9b3811e5760f758c258910e1bfc951ee9fef2c5d3a4aa8745e8f2d5303eeddb"
+    },
+    {
+      "dataset": "cifar10",
+      "block": 14,
+      "seed": 522214,
+      "pixels": "588c8bd07e619a996272de6aa9b8a86b26faf79c10147b569c101b61c9a19ed3",
+      "labels": "2ebcae83a43a13dbc07e5f62f80d871d3f150dcb10d5b01d1b1203605bf09f03",
+      "indices": "5fdc629af272b4fde422ddb0f4c75b4c182d6bed5cb3a8d1801c597e53883f90"
+    },
+    {
+      "dataset": "cifar10",
+      "block": 15,
+      "seed": 522215,
+      "pixels": "66842c9f82407c6a1d563c20b3c5c6517556f6aacc6aa8735bd64cc2896c119d",
+      "labels": "2ebcae83a43a13dbc07e5f62f80d871d3f150dcb10d5b01d1b1203605bf09f03",
+      "indices": "f89b18ffcc479a4aded036d6536e5b1c3da827dc89e1660ede185fe6722e016a"
+    },
+    {
+      "dataset": "cifar10",
+      "block": 16,
+      "seed": 522216,
+      "pixels": "4df05386d7f7adf103e9b79d8af501cca77c9691c2f3e9c0470459bdb32afefd",
+      "labels": "2ebcae83a43a13dbc07e5f62f80d871d3f150dcb10d5b01d1b1203605bf09f03",
+      "indices": "febc37e028cd0b8a8f63d6066f1891b28fbec33560a24b1d778d36333afe6701"
+    },
+    {
+      "dataset": "cifar10",
+      "block": 17,
+      "seed": 522217,
+      "pixels": "06b392db4245577d09f7c94e11aa8270b67da0e7af67dd60156f485b4dcaf25d",
+      "labels": "2ebcae83a43a13dbc07e5f62f80d871d3f150dcb10d5b01d1b1203605bf09f03",
+      "indices": "d1c007789c5a214f8a02bfb051b5b0812a362a2ae238ea6f04bed0b183c2db9e"
+    },
+    {
+      "dataset": "cifar10",
+      "block": 18,
+      "seed": 522218,
+      "pixels": "0c16a02a5a08c152e3dfb4b6e374f4ba8f3d282dd54d3382df5c245a305deddd",
+      "labels": "2ebcae83a43a13dbc07e5f62f80d871d3f150dcb10d5b01d1b1203605bf09f03",
+      "indices": "8863b5ecbe5aa081604820f0c224117fa4b5b180fd41556cf29d95278f2ff627"
+    },
+    {
+      "dataset": "cifar10",
+      "block": 19,
+      "seed": 522219,
+      "pixels": "97d18f4c4101772e09e25864965687bc7591c9ab70062d665103f31540f32ef7",
+      "labels": "2ebcae83a43a13dbc07e5f62f80d871d3f150dcb10d5b01d1b1203605bf09f03",
+      "indices": "7a90d492ada1d15fc3b49b60ceba121c91bb214c8458ca7517c993c8acc221b2"
+    }
+  ],
+  "unique_images": 32900,
+  "csv_sha256": "bc6a2347d43ea0c36e7a1a0e2d93392bfc7db2c9820df6866938d8d74e4f4a9d"
+}

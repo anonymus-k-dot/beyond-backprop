@@ -4,6 +4,25 @@ NCN builds a new image feature from the examples the classifier currently gets w
 
 Read the [learning rule](theory/rule.md), [implementation](src/core.py) and [evidence](research_log.md).
 
+## Can NCN use prediction errors only to rank neurons?
+
+The [ranking study](results/ranking/README.md) found that a fixed list of proposals came within 0.12 percentage points of both current and frozen construction on three new tasks at 640 labels and 128 allowed rounds. Current-error proposals helped more in short runs. Changing only the selector on a fixed label-based list showed that current ranking beat initial-error ranking by 2.73 points at exactly 128 features.
+
+Three [experimental options](src/ranking.py) remove prediction errors from construction. `fit_labels` still uses overlap with earlier winners. Both `fit_bank` variants can generate every candidate before the first prediction. All use labels to fit the classifier and current errors to choose neurons.
+
+## Which errors should build neurons?
+
+[The feedback study](results/feedback/README.md) separates the prototype direction from the random variation around it. Using initial directions increased feature diversity. Switching to them after 32 rounds improved accuracy over continuous updates on a separate QMNIST and KMNIST test. Freezing both inputs from the start scored higher there. No variant reliably won across studies, so the default stays unchanged.
+
+| Experimental function | Prototype direction | Probe weights |
+|---|---|---|
+| `fit_rotated` | Current errors | Current errors |
+| [`fit_anchored`](src/anchored.py) | Initial errors | Current errors |
+| `fit_anchored(..., freeze_probes=True)` | Initial errors | Initial errors |
+| [`fit_delayed`](src/delayed.py) | Current for 32 rounds, then initial | Current errors |
+
+All four use current errors to rank proposals. Initial means before adding any neurons. Set `max_births=128` for the comparison below. Only `fit_delayed` defaults to 128 so the switch can take effect.
+
 ## Experimental learner · Error-weighted rotation
 
 [`fit_rotated`](src/rotation.py) rotates familiar prototype directions toward variation among the training examples contributing to each error request. It keeps the existing ridge scorer, pruning rule and prediction API. [Construction rule](theory/rotation.md) · [Comparison and reproduction](results/construction/README.md)
@@ -32,13 +51,34 @@ predictions = ncn.scores(model, data.data[5000:5064].float() / 255).argmax(1)
 print(trace["live"], predictions.tolist())
 ```
 
-To compare the two learners at the study's primary cap, reuse the same images, labels and seed from above.
+To compare the learners at the study's primary cap, reuse the same images, labels and seed from above.
 
 ```python
-for fit in (ncn.fit, ncn.fit_rotated):
+for fit in (ncn.fit, ncn.fit_rotated, ncn.fit_anchored, ncn.fit_delayed):
     model, trace = fit(data.data[ids].float() / 255, data.targets[ids], seed=3, max_births=128)
     scores = ncn.scores(model, data.data[5000:5064].float() / 255)
     print(fit.__name__, trace["live"], scores.argmax(1).tolist())
+
+frozen, _ = ncn.fit_anchored(data.data[ids].float() / 255, data.targets[ids],
+                             seed=3, max_births=128, freeze_probes=True)
+print("frozen", ncn.scores(frozen, data.data[5000:5064].float() / 255).argmax(1).tolist())
+```
+
+To test construction without prediction errors, use 640 examples. At 80 labels the initial model contains only the class prior, making `fit_labels` equivalent to frozen construction.
+
+```python
+ids640 = torch.cat([torch.where(data.targets[:5000] == i)[0][:64] for i in range(10)])
+x, y = data.data[ids640].float() / 255, data.targets[ids640]
+for name, fit, options in [
+    ("current", ncn.fit_rotated, {}),
+    ("frozen", ncn.fit_anchored, {"freeze_probes": True}),
+    ("labels", ncn.fit_labels, {}),
+    ("bank", ncn.fit_bank, {}),
+    ("images", ncn.fit_bank, {"use_labels": False}),
+]:
+    model, trace = fit(x, y, seed=3, max_births=128, **options)
+    pred = ncn.scores(model, data.data[5000:5064].float() / 255).argmax(1)
+    print(name, trace["live"], (pred == data.targets[5000:5064]).sum().item(), "of 64")
 ```
 
 `fit` and `fit_budgeted` now use the same rule. The old variant selector has been removed. Set `max_births` to cap growth or `sketch_strength` to override the input policy. Scores are raw class scores.

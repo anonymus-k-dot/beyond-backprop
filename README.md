@@ -2,7 +2,11 @@
 
 The current question is whether a model can turn its prediction errors into useful new features. Start with [NCN](ncn/README.md).
 
-**Latest experiment.** [Error-weighted rotation](ncn/results/construction/README.md) increased accuracy from 71.87% to 73.58% at the 128-round cap. At equal width, close matches to existing features fell from 33.13% to 3.13%. Current errors helped most when ranking proposals. Try the experimental `ncn.fit_rotated` alongside the original `ncn.fit`.
+**Latest experiment.** [Does NCN need prediction errors to construct neurons?](ncn/results/ranking/README.md) On three new tasks at 640 labels and 128 allowed rounds, ranking a fixed list of label-based proposals reached 69.47% accuracy. Current-error construction reached 69.56% and frozen construction 69.59%. Current-error proposals learned faster early on. Using current errors to rank the same list beat random selection by 1.18 points at equal width.
+
+[Which errors should build neurons?](ncn/results/feedback/README.md) Keeping initial prototype directions reduced repetition. Frozen and current construction tied within uncertainty on four datasets. On a separate two-dataset check, switching to initial directions after 32 rounds beat continuous updates by 0.58 points but lost to freezing from the start by 0.63. All methods kept ranking candidates with current errors.
+
+[Error-weighted rotation](ncn/results/construction/README.md) increased accuracy from 71.87% to 73.58% at the 128-round cap. At equal width, close matches to existing features fell from 33.13% to 3.13%. Try the experimental `ncn.fit_rotated` alongside the original `ncn.fit`.
 
 [Phase 1 results](ncn/results/phase1/README.md) show that pairing errors with the right images helped at 32 rounds. Updating those errors improved accuracy by 0.52 percentage points over freezing them, short of the one-point target.
 
